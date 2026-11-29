@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 29.11.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Sunday, 29. November 2026 &middot; 15:24 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">282 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Schweiz - Knappe Zustimmung bei Volksabstimmungen über Lockerung der Waffenexportregeln und schärfere Auflagen für Böller</h3>
+          <div class="zaehler">
+            <b>7</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/knappe-zustimmung-bei-volksabstimmungen-ueber-lockerung-der-waffenexportregeln-und-schaerfere-auflag-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Schweiz - Knappe Zustimmung bei Volksabstimmungen über Lockerung der Waffenexportregeln und schärfere Auflagen für Böller</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/schweiz-referndum-volksabstimmung-boellerverbot-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Schweizer stimmen für Böllerverbot</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/schweiz-referendung-waffenexport-neutralitaet-boellerverbot-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Schweiz: Mehrheit stimmt für Lockerung von Waffenexportverbot</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/schweizer-abstimmung-nein-zu-hoeheren-steuern-fuer-die-rente-ja-fuer-erleichterte-waffenexporte-accg-201727028.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Volksabstimmung: Schweizer lehnen höhere Steuern zugunsten der Rentenkasse ab</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-11/schweizer-stimmen-fuer-gelockerte-waffenexporte-und-boellerverbot" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Abstimmungen in der Schweiz: Schweizer stimmen für gelockerte Waffenexporte und Böllerverbot</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b0c1b2c39d357ec27be2bb8/volksabstimmung-schweizer-stimmen-fuer-ein-boellerverbot-und-waffenexporte.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Schweizer stimmen für ein „Böllerverbot“ und Waffenexporte</span></a></li><li><a href="https://www.spiegel.de/ausland/schweiz-volksabstimmung-erleichtert-waffenexporte-und-verbietet-privatfeuerwerk-a-c262f408-4b57-4ae7-948b-ee16e8eb8f1b#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Schweiz: Volksabstimmung erleichtert Waffenexporte und verbietet Privatfeuerwerk</span></a></li><li><a href="https://taz.de/Volksabstimmung-in-der-Schweiz/!6230572/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Volksabstimmung in der Schweiz: Kommt das Böllerverbot?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Nach der Parlamentswahl - Israelischer Oppositionsführer Eisenkot und Netanjahu sprechen über Einheitsregierung</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:71%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/israelischer-oppositionsfuehrer-eisenkot-und-netanjahu-sprechen-ueber-einheitsregierung-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach der Parlamentswahl - Israelischer Oppositionsführer Eisenkot und Netanjahu sprechen über Einheitsregierung</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-11/regierungsbildung-israel-gadi-eisenkot-benjamin-netanjahu-einheitsregierung-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Israel: Treffen zwischen Eisenkot und Netanjahu ohne Einigung beendet</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eisenkot-und-netanjahu-gehen-ohne-einigung-auseinander-faz-200583539.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Liveblog Nahost: Eisenkot und Netanjahu gehen nach zwei Stunden ohne Einigung auseinander</span></a></li><li><a href="https://taz.de/Koalitionsverhandlungen-in-Israel/!6234055/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Koalitionsverhandlungen in Israel: Neue Folge der Netanjahu-Telenovela</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Israel: Netanjahu verhandelt mit Eisenkot über Koalition</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>Krieg - In der Nacht erneut ukrainische und russische Angriffe</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:71%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/in-der-nacht-erneut-ukrainische-und-russische-angriffe-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Krieg - In der Nacht erneut ukrainische und russische Angriffe</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li><li><a href="https://taz.de/Krieg-in-Myanmar/!6234070/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Krieg in Myanmar: Etwa 60 Tote bei 3 Luftangriffen</span></a></li><li><a href="https://www.faz.net/video/saudi-gefuehrte-koalition-meldet-luftangriff-auf-ziele-im-jemen-201727210.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Krieg: Saudi-geführte Koalition meldet Luftangriff auf Ziele im Jemen</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Kalifornien - Erdbeben trifft Großraum um Los Angeles - Keine Berichte von Verletzten oder Schäden</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/erdbeben-trifft-grossraum-um-los-angeles-keine-berichte-von-verletzten-oder-schaeden-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Kalifornien - Erdbeben trifft Großraum um Los Angeles - Keine Berichte von Verletzten oder Schäden</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/erdbeben-der-staerke-5-0-erschuettert-grossraum-los-angeles-201726507.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Stärke 5,0: Erdbeben erschüttert Großraum Los Angeles</span></a></li><li><a href="https://www.tagesschau.de/video/video-1691908.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Erdbeben der Stärke 5,0 erschüttert Los Angeles</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Erdbeben in Kalifornien verursacht leichte Schäden</span></a></li><li><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-sturm-stromausfall-ostkueste-erdbeben-li.3578585" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">USA: Los Angeles verzeichnet Erdbeben der Stärke 5.0</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Popmusik - Beach-Boys-Mitgründer Mike Love ist tot</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/beach-boys-mitgruender-mike-love-ist-tot-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Popmusik - Beach-Boys-Mitgründer Mike Love ist tot</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/musik-und-buehne/beach-boys-mitgruender-mike-love-gestorben-accg-201726873.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Nachruf auf Mike Love: Der wütende Beach Boy</span></a></li><li><a href="https://www.tagesschau.de/video/video-1691912.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Beach-Boys-Gründungsmitglied Mike Love stirbt im Alter von 85 Jahren</span></a></li><li><a href="https://www.zdfheute.de/panorama/mike-love-beach-boys-tot-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Sound der 60er: Beach-Boys-Sänger Mike Love mit 85 gestorben</span></a></li><li><a href="https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Beach-Boys-Mitgründer Mike Love ist tot</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>Rentenreform: Warum der Widerstand in der Union gegen Schweitzers Rentenpläne wächst</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sueddeutsche.de/politik/rentenreform-union-alexander-schweitzer-fruehrente-nachhaltigkeitsfaktor-li.3587856" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Rentenreform: Warum der Widerstand in der Union gegen Schweitzers Rentenpläne wächst</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">&quot;Kluger Kompromiss&quot;: Klingbeil verteidigt Rentenkonzept gegen Kritik</span></a></li><li><a href="https://www.tagesschau.de/video/video-1691904.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundesfinanzminister Klingbeil verteidigt Gesetzentwurf zur Rentenreform</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/klingbeil-verteidigt-schweitzers-rentenplaene-gegen-kritik-aus-der-union-accg-201726848.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Rentenreform: Klingbeil verteidigt Schweitzers Rentenpläne gegen Kritik aus der Union</span></a></li><li><a href="https://taz.de/Geplante-Rentenreform/!6234030/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Geplante Rentenreform: Kritik an Schweitzers Gesetzentwurf</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Medienbericht - &quot;Washington Post&quot;: Iran nutzte amerikanisches &quot;Starlink&quot;-Satellitensystem bei Angriffen auf US-Truppen</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/washington-post-iran-nutzte-amerikanisches-starlink-satellitensystem-bei-angriffen-auf-us-truppen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Medienbericht - &quot;Washington Post&quot;: Iran nutzte amerikanisches &quot;Starlink&quot;-Satellitensystem bei Angriffen auf US-Truppen</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?</span></a></li><li><a href="https://www.tagesschau.de/video/video-1691944.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Iran soll bei Angriffen auf US-Streitkräfte Satelliten-Internetdienst Starlink benutzt haben</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/iran-starlink-elon-musk-washington-post-usa-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Musk-Netzwerk: Iran nutzte wohl Starlink für Angriffe</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>SPANIEN: Vorgezogene Wahl: Rechtsextreme könnten erstmals seit Franco mitregieren</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/video/vorgezogene-wahl-rechtsextreme-koennten-erstmals-seit-franco-mitregieren-201727451.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">SPANIEN: Vorgezogene Wahl: Rechtsextreme könnten erstmals seit Franco mitregieren</span></a></li><li><a href="https://taz.de/Vor-den-Wahlen-in-Spanien/!6232837/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Vor den Wahlen in Spanien: Stierkämpfe oder Regenbogenflagge?</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Was die Wahl in Spanien entscheiden könnte</span></a></li><li><a href="https://taz.de/Spanien-vor-der-Wahl/!6233831/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Spanien vor der Wahl: Bittere Lehrstunde für die Linke?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Vorgezogene Neuwahlen - Worum es bei der heutigen Parlamentswahl in Spanien vor allem geht</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/worum-es-bei-der-heutigen-parlamentswahl-in-spanien-vor-allem-geht-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Vorgezogene Neuwahlen - Worum es bei der heutigen Parlamentswahl in Spanien vor allem geht</span></a></li><li><a href="https://www.tagesschau.de/video/video-1691946.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Kristina Böker, ARD Madrid, zur Parlamentswahl in Spanien</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/spanien-wahl-faq-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Parlamentswahl in Spanien: Das sind die zentralen Fragen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Fußball-Bundesliga: Berichte: Thorup wird neuer Trainer bei Union Berlin</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/news/2026-11/29/berichte-thorup-wird-neuer-trainer-bei-union-berlin" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Fußball-Bundesliga: Berichte: Thorup wird neuer Trainer bei Union Berlin</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/bundesliga/union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-accg-201727088.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Trainer muss gehen: Die Geistervertreibung bei Union ist gescheitert</span></a></li><li><a href="https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Union trennt sich von Trainer Lustrinelli</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Juan Amador ist tot: „Kitchen Impossible“-Star gestorbern</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Juan-Amador-ist-tot/!6234246/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Juan Amador ist tot: „Kitchen Impossible“-Star gestorbern</span></a></li><li><a href="https://www.spiegel.de/panorama/leute/drei-sterne-koch-juan-amador-stirbt-ueberraschend-in-wien-a-3ba35263-d0cf-45c4-88c0-cf2207e81b6e#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Dreisternekoch Juan Amador stirbt überraschend in Wien</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/drei-sterne-koch-juan-amador-gestorben-accg-201727402.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Juan Amador gESTORBEN: Der Passionierte</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Wohltätigkeit - Kirchliche Hilfswerke beginnen Spendenaktionen zur Weihnachtszeit</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/kirchliche-hilfswerke-beginnen-spendenaktionen-zur-weihnachtszeit-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wohltätigkeit - Kirchliche Hilfswerke beginnen Spendenaktionen zur Weihnachtszeit</span></a></li><li><a href="https://www.tagesschau.de/inland/gesellschaft/kirchen-adventszeit-spenden-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Kirchliche Hilfswerke starten mit Weihnachtsaktionen</span></a></li><li><a href="https://www.tagesschau.de/video/video-1691962.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Spendenaktion der kirchlichen Hilfswerke</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>New York holt 100. Thanksgiving-Parade nach</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/panorama/new-york-thanksgiving-parade-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">New York holt 100. Thanksgiving-Parade nach</span></a></li><li><a href="https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">New York feiert 100. Thanksgiving-Parade nach</span></a></li><li><a href="https://www.zdfheute.de/video/panorama-macys-thanksgiving-parade-new-york-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Thanksgiving-Parade zieht Zehntausende nach New York</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Boxen - Schwergewichtler Agit Kabayel verteidigt WBC-Weltmeistertitel</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/schwergewichtler-agit-kabayel-verteidigt-wbc-weltmeistertitel-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Boxen - Schwergewichtler Agit Kabayel verteidigt WBC-Weltmeistertitel</span></a></li><li><a href="https://www.sportschau.de/regional/wdr/wdr-handtuch-fliegt-frueh-kabayel-verteidigt-wm-titel-im-schwergewicht-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Kabayel verteidigt WM-Titel im Schwergewicht</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Bundesparteitag in Dresden: BSW Sachsen nach Beschluss zu AfD: Eigenständigkeit im Fokus</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/news/2026-11/29/bsw-sachsen-nach-beschluss-zu-afd-eigenstaendigkeit-im-fokus" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Bundesparteitag in Dresden: BSW Sachsen nach Beschluss zu AfD: Eigenständigkeit im Fokus</span></a></li><li><a href="https://taz.de/Bundesparteitag-des-BSW-in-Dresden/!6234033/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Bundesparteitag des BSW in Dresden: Das BSW will mit der AfD zusammenarbeiten</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>Proteste in Albanien: »Es ist Zeit für einen Neuanfang«</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/ausland/proteste-in-albanien-es-ist-zeit-fuer-einen-neuanfang-a-7dc43706-3630-4f3d-a39b-8f2e7211bf92#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Proteste in Albanien: »Es ist Zeit für einen Neuanfang«</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/albanien-gewalt-regierungskritische-proteste-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Heftige Zusammenstöße bei Protesten in Albanien</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>Zollernalbkreis: 14-Jähriger stirbt bei Unfall in Freizeitbad</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/gesellschaft/ungluecke/14-jaehriger-stirbt-in-freizeitbad-auf-der-schwaebischen-alb-accg-201727659.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Zollernalbkreis: 14-Jähriger stirbt bei Unfall in Freizeitbad</span></a></li><li><a href="https://www.welt.de/vermischtes/article6b0c0fc939d357ec27be2ad1/albstadt-14-jaehriger-stirbt-bei-badeunfall-in-freizeitbad-kripo-ermittelt.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">14-Jähriger stirbt in Freizeitbad auf der Schwäbischen Alb – Kripo ermittelt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>Tanken: Der Spritpreisdeckel kommt – so soll er aussehen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sueddeutsche.de/wirtschaft/spritpreisdeckel-benzinpreis-tankrabatt-hoechstpreis-tankstelle-li.3587872" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Tanken: Der Spritpreisdeckel kommt – so soll er aussehen</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Wie der geplante Spritpreisdeckel aussehen soll</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Mélenchon auf Buch-Promo in Berlin: Standing Ovations für einen Polit-Prediger</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Melenchon-auf-Buch-Promo-in-Berlin/!6234088/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Mélenchon auf Buch-Promo in Berlin: Standing Ovations für einen Polit-Prediger</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/jean-luc-melenchon-zu-besuch-in-berlin-accg-201726634.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Mélenchon in Berlin: „Notfalls mit dem Knüppel“</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">20</span>
+          <h3>Kommunalwahlen in Taiwan: Taiwan bleibt gespalten</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Kommunalwahlen-in-Taiwan/!6234048/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Kommunalwahlen in Taiwan: Taiwan bleibt gespalten</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html" target="_blank" rel="noopener">Wie der geplante Spritpreisdeckel aussehen soll</a></li><li><a href="https://www.tagesschau.de/video/video-1691962.html" target="_blank" rel="noopener">Spendenaktion der kirchlichen Hilfswerke</a></li><li><a href="https://www.tagesschau.de/video/video-1691946.html" target="_blank" rel="noopener">Kristina Böker, ARD Madrid, zur Parlamentswahl in Spanien</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html" target="_blank" rel="noopener">Wie Sahra Wagenknecht Herrn Rudolph aus Sachsen verlor</a></li><li><a href="https://www.zdfheute.de/politik/ausland/schweiz-referndum-volksabstimmung-boellerverbot-100.html" target="_blank" rel="noopener">Schweizer stimmen für Böllerverbot</a></li><li><a href="https://www.zdfheute.de/panorama/schulterschmerzen-frozen-shoulder-schulter-schmerzen-behandlung-100.html" target="_blank" rel="noopener">Frozen Shoulder: Neue Hoffnung durch Vernarben von Gefäßen</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/worum-es-bei-der-heutigen-parlamentswahl-in-spanien-vor-allem-geht-100.html" target="_blank" rel="noopener">Vorgezogene Neuwahlen - Worum es bei der heutigen Parlamentswahl in Spanien vor allem geht</a></li><li><a href="https://www.deutschlandfunk.de/israelischer-oppositionsfuehrer-eisenkot-und-netanjahu-sprechen-ueber-einheitsregierung-100.html" target="_blank" rel="noopener">Nach der Parlamentswahl - Israelischer Oppositionsführer Eisenkot und Netanjahu sprechen über Einheitsregierung</a></li><li><a href="https://www.deutschlandfunk.de/zwei-tanker-laut-iranischen-angaben-auf-seeminen-gefahren-und-in-brand-geraten-100.html" target="_blank" rel="noopener">Straße von Hormus - Zwei Tanker laut iranischen Angaben auf Seeminen gefahren und in Brand geraten</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/wirtschaft/silicon-valley-diese-elite-moechte-die-zukunft-gestalten-aber-nicht-indem-sie-sie-besser-macht-a-aa4af0b5-7385-457c-99c7-e30ad976f001#ref=rss" target="_blank" rel="noopener">Silicon Valley: »Diese Elite möchte die Zukunft gestalten. Aber nicht, indem sie sie besser macht«</a></li><li><a href="https://www.spiegel.de/sport/bergsport-in-den-alpen-wenn-der-grossglockner-zur-mutprobe-fuer-teenager-wird-a-b1d1f6dc-e4c7-46f8-8f8a-b88cbeba2a99#ref=rss" target="_blank" rel="noopener">Bergsport in den Alpen: Wenn der Großglockner zur Mutprobe für Teenager wird</a></li><li><a href="https://www.spiegel.de/ausland/schweiz-volksabstimmung-erleichtert-waffenexporte-und-verbietet-privatfeuerwerk-a-c262f408-4b57-4ae7-948b-ee16e8eb8f1b#ref=rss" target="_blank" rel="noopener">Schweiz: Volksabstimmung erleichtert Waffenexporte und verbietet Privatfeuerwerk</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/politik/ausland/2026-11/regierungsbildung-israel-gadi-eisenkot-benjamin-netanjahu-einheitsregierung-gxe" target="_blank" rel="noopener">Israel: Treffen zwischen Eisenkot und Netanjahu ohne Einigung beendet</a></li><li><a href="https://www.zeit.de/news/2026-11/29/ob-teddy-konsole-oder-gesundheit-wuensche-ans-christkind" target="_blank" rel="noopener">Adventszeit: Ob Teddy, Konsole oder Gesundheit - Wünsche ans Christkind</a></li><li><a href="https://www.zeit.de/news/2026-11/29/bsw-sachsen-nach-beschluss-zu-afd-eigenstaendigkeit-im-fokus" target="_blank" rel="noopener">Bundesparteitag in Dresden: BSW Sachsen nach Beschluss zu AfD: Eigenständigkeit im Fokus</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/politik/rentenreform-union-alexander-schweitzer-fruehrente-nachhaltigkeitsfaktor-li.3587856" target="_blank" rel="noopener">Rentenreform: Warum der Widerstand in der Union gegen Schweitzers Rentenpläne wächst</a></li><li><a href="https://www.sueddeutsche.de/wirtschaft/spritpreisdeckel-benzinpreis-tankrabatt-hoechstpreis-tankstelle-li.3587872" target="_blank" rel="noopener">Tanken: Der Spritpreisdeckel kommt – so soll er aussehen</a></li><li><a href="https://www.sueddeutsche.de/politik/bsw-sahra-wagenknecht-parteitag-afd-klaus-ernst-li.3587241" target="_blank" rel="noopener">BSW-Parteitag: Warum Sahra Wagenknecht mit ihren Weggefährten bricht</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/politik/inland/uwe-steimle-der-afd-trommler-mit-jaegerschnitzel-humor-accg-201709795.html" target="_blank" rel="noopener">Uwe Steimle: Hintere Reihe für 45,25 Euro, kein Witz</a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/uniper-reprivatisierung-droht-der-ausverkauf-des-kritischen-energieversorgers-ins-ausland-accg-201714099.html" target="_blank" rel="noopener">Reprivatisierung: Droht dem Energiekonzern Uniper der Ausverkauf ins Ausland?</a></li><li><a href="https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/jean-luc-melenchon-zu-besuch-in-berlin-accg-201726634.html" target="_blank" rel="noopener">Mélenchon in Berlin: „Notfalls mit dem Knüppel“</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/debatte/plus6b087d650df5a2a9b72888d7/strafverfolgung-berlin-und-sein-massives-sicherheitsrisiko.html" target="_blank" rel="noopener">Berlin und sein massives Sicherheitsrisiko</a></li><li><a href="https://www.welt.de/vermischtes/article6b0c27d314a00a5564087c23/bedrohliche-situation-in-muenchen-mann-bedroht-autofahrer-an-roter-ampel-mit-messer-und-axt.html" target="_blank" rel="noopener">Mann bedroht Autofahrer an roter Ampel mit Messer und Axt</a></li><li><a href="https://www.welt.de/politik/deutschland/video6b0c2414741a4ef94784c8bd/juso-bundeskongress-was-der-linkskurs-fuer-lars-klingbeil-hubertus-heil-und-manuela-schwesig-bedeutet.html" target="_blank" rel="noopener">„Die größte Unterstützung hat die Kandidatin bekommen, die gar nicht da war“</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Verzweifelte-Mieter-in-Hannover/!6233425/" target="_blank" rel="noopener">Verzweifelte Mieter in Hannover: Frost, Frust und Rendite</a></li><li><a href="https://taz.de/Gender-Pay-Gap/!6227836/" target="_blank" rel="noopener">Gender Pay Gap: Feministin wider Willen</a></li><li><a href="https://taz.de/Christliche-Gemeinschaft-Taize/!6234143/" target="_blank" rel="noopener">Christliche Gemeinschaft Taizé: Mönch und Missbrauchsbeschuldigter Daniel de Montmollin tot</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.deutschlandfunk.de/zwei-tanker-laut-iranischen-angaben-auf-seeminen-gefahren-und-in-brand-geraten-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Straße von Hormus - Zwei Tanker laut iranischen Angaben auf Seeminen gefahren und in Brand geraten</span></a></li><li><a href="https://www.deutschlandfunk.de/spd-chef-klingbeil-wirbt-fuer-schweitzers-renten-konzept-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Gesetzliche Altersvorsorge - SPD-Chef Klingbeil wirbt für Schweitzers Renten-Konzept</span></a></li><li><a href="https://www.deutschlandfunk.de/who-direktor-tedros-fordert-aufhebung-der-us-sanktionen-gegen-kuba-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach Besuch in Havanna - WHO-Direktor Tedros fordert Aufhebung der US-Sanktionen gegen Kuba</span></a></li><li><a href="https://www.deutschlandfunk.de/pakistan-entsendet-truppen-nach-saudi-arabien-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nahost - Pakistan entsendet Truppen nach Saudi-Arabien</span></a></li><li><a href="https://www.deutschlandfunk.de/dobrindt-sieht-angesichts-von-spionage-und-sabotage-schattenfront-in-deutschland-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundesinnenminister - Dobrindt sieht angesichts von Spionage und Sabotage &quot;Schattenfront&quot; in Deutschland</span></a></li><li><a href="https://www.deutschlandfunk.de/hiv-neuinfektionen-in-deutschland-leicht-gestiegen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Welt-Aids-Tag - HIV-Neuinfektionen in Deutschland leicht gestiegen</span></a></li><li><a href="https://www.deutschlandfunk.de/parlaments-neuwahl-hat-begonnen-ministerpraesident-sanchez-droht-der-machtverlust-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Spanien - Parlaments-Neuwahl hat begonnen - Ministerpräsident Sanchez droht der Machtverlust</span></a></li><li><a href="https://www.deutschlandfunk.de/breite-kritik-am-afd-beschluss-des-bsw-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach Parteitag - Breite Kritik am AfD-Beschluss des BSW</span></a></li><li><a href="https://www.deutschlandfunk.de/berlins-generalstaatsanwaeltin-koppers-geht-in-pension-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Personalwechsel - Berlins Generalstaatsanwältin Koppers geht in Pension</span></a></li><li><a href="https://www.deutschlandfunk.de/erster-podestplatz-fuer-deutsche-skispringerinnen-reisch-fliegt-auf-3-platz-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Hinzenbach - Erster Podestplatz für deutsche Skispringerinnen - Reisch fliegt auf 3. Platz</span></a></li><li><a href="https://www.deutschlandfunk.de/weihnachtshaus-in-oesterreich-mit-lichter-weltrekord-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bad Tatzmannsdorf - &quot;Weihnachtshaus&quot; in Österreich mit Lichter-Weltrekord</span></a></li><li><a href="https://www.deutschlandfunk.de/verkehrsminister-bilger-cdu-will-zuegigen-rhein-ausbau-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Güterverkehr auf Wasserstraßen - Verkehrsminister Bilger (CDU) will zügigen Rhein-Ausbau</span></a></li><li><a href="https://www.deutschlandfunk.de/israelische-armee-toetet-palaestinenser-im-westjordanland-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nahost - Israelische Armee tötet Palästinenser im Westjordanland</span></a></li><li><a href="https://www.deutschlandfunk.de/huthi-miliz-meldet-weitere-angriffe-auf-saudi-arabien-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Jemen - Huthi-Miliz meldet weitere Angriffe auf Saudi-Arabien</span></a></li><li><a href="https://www.deutschlandfunk.de/im-suedosten-gebietsweise-heiter-im-nordwesten-etwas-regen-2-bis-5-grad-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wetter - Im Südosten gebietsweise heiter, im Nordwesten etwas Regen, -2 bis +5 Grad</span></a></li><li><a href="https://taz.de/Rentenreform-Wagenknecht-Frieden/!6234082/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Rentenreform, Wagenknecht, Frieden: Zu Hause im Scheitern</span></a></li><li><a href="https://www.zeit.de/news/2026-11/29/ob-teddy-konsole-oder-gesundheit-wuensche-ans-christkind" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Adventszeit: Ob Teddy, Konsole oder Gesundheit - Wünsche ans Christkind</span></a></li><li><a href="https://taz.de/BSW-und-AfD-in-Sachsen-Anhalt/!6234253/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">BSW und AfD in Sachsen-Anhalt: Schwänzt der BSW-Landeschef die Ministerpräsidentenwahl?</span></a></li><li><a href="https://www.zeit.de/news/2026-11/29/berichte-ex-augsburger-jess-thorup-wird-neuer-union-trainer" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Fußball-Bundesliga: Berichte: Ex-Augsburger Jess Thorup wird neuer Union-Trainer</span></a></li><li><a href="https://www.tagesschau.de/multimedia/bilder/blickpunkte-10596.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Weihnachtskerze in Hessen, Überschwemmung in Peru, Holodomor-Gedenktag in der Ukraine</span></a></li><li><a href="https://www.zeit.de/news/2026-11/29/bilder-des-tages" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Fotografie: Bilder des Tages</span></a></li><li><a href="https://www.zeit.de/news/2026-11/29/biathlet-nawrath-verpasst-podest-um-1-8-sekunden" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Weltcup in Finnland: Biathlet Strelow verblüfft bei starkem DSV-Auftakt</span></a></li><li><a href="https://www.faz.net/aktuell/rhein-main/kultur/james-cook-und-tupaia-der-uebersetzer-der-geschichte-schrieb-201719272.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Fremde Sprachen: James Cooks polynesischer Übersetzer</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 29.11.2026 um 15:24 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
