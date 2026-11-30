@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 30.11.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Monday, 30. November 2026 &middot; 18:08 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">369 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Papst-Audienz - Bundeskanzler Merz lädt Papst Leo XIV. nach Deutschland ein</h3>
+          <div class="zaehler">
+            <b>8</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/bundeskanzler-merz-laedt-papst-leo-xiv-nach-deutschland-ein-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Papst-Audienz - Bundeskanzler Merz lädt Papst Leo XIV. nach Deutschland ein</span></a></li><li><a href="https://www.deutschlandfunk.de/angriffe-auf-russische-schiffe-merz-und-meloni-warnen-vor-ausweitung-des-krieges-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Ukraine-Krieg - Angriffe auf russische Schiffe: Merz und Meloni warnen vor Ausweitung des Krieges</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-11/eu-haushalt-friedrich-merz-giorgia-meloni-italien-agrarfoerderung" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Europäische Union: Merz und Meloni hoffen auf Einigung im EU-Etat bis zum Jahresende</span></a></li><li><a href="https://www.spiegel.de/politik/deutschland/ukraine-krieg-friedrich-merz-will-keine-ukrainischen-angriffe-in-der-ostsee-a-89db99ef-8974-4d87-a1c4-c35b9ecf0964#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Ukraine-Krieg: Friedrich Merz will keine ukrainischen Angriffe in der Ostsee</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b0d8a1b39eb86163fa23d71/merz-mahnt-ukraine-nach-angriffen-in-der-ostsee-wir-wollen-es-nicht.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Wir wollen ⁠es nicht“ – Merz mahnt Ukraine nach Angriffen in der Ostsee</span></a></li><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-merz-ostsee-meloni-mittelmeer-li.3585810" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Krieg in der Ukraine: Merz: Wir wollen keine ukrainischen Angriffe in der Ostsee</span></a></li><li><a href="https://www.zdfheute.de/politik/merz-papst-meloni-italien-deutschland-besuch-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Merz lädt Papst nach Deutschland ein</span></a></li><li><a href="https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251199" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Merz trifft Meloni in Rom</span></a></li><li><a href="https://www.sueddeutsche.de/politik/friedrich-merz-papst-leo-xiv-giorgia-meloni-ukraine-krieg-eu-haushalt-li.3587059" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Kanzlerbesuch in Rom: Merz und Meloni sind sich bei allem einig – nur nicht beim Geld</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/merz-papst-leo-audienz-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Kanzler Merz zu Papstaudienz und politischen Gesprächen in Rom</span></a></li><li><a href="https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/merz-trifft-meloni-und-den-papst-faz-fruehdenker-201728754.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">F.A.Z. Frühdenker: Merz trifft Meloni und den Papst</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Erfolg bei Parlamentswahl - &quot;Spanien zuerst&quot; und &quot;Remigration&quot;: Wie Vox-Chef Abascal die Politik in Spanien prägen könnte</h3>
+          <div class="zaehler">
+            <b>7</b>
+            <div class="balken"><i style="width:88%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/spanien-zuerst-und-remigration-wie-vox-chef-abascal-die-politik-in-spanien-praegen-koennte-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Erfolg bei Parlamentswahl - &quot;Spanien zuerst&quot; und &quot;Remigration&quot;: Wie Vox-Chef Abascal die Politik in Spanien prägen könnte</span></a></li><li><a href="https://www.deutschlandfunk.de/rechtsruck-in-spanien-pp-und-vox-erringen-absolute-mehrheit-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Parlamentswahl - Rechtsruck in Spanien: PP und Vox erringen absolute Mehrheit</span></a></li><li><a href="https://www.zeit.de/politik/2026-11/partido-popular-parlamentswahl-spanien-rechtsextremismus-nachrichtenpodcast" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Partido Popular: Spanien rückt nach rechts: Was bedeutet das für Europa?</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/spanien-wahl-rechtes-lager-folgen-eu-hartlapp-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Wie verändert die Wahl in Spanien die EU-Politik?</span></a></li><li><a href="https://www.sueddeutsche.de/politik/spanien-wahl-2026-le-pen-pedro-sanchez-europaeische-union-weber-li.3588261" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Wahl in Spanien: Le Pen sieht eine „patriotische Welle“ über Europa hinwegrollen</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/wahl-spanien-presse-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Wahl in Spanien: &quot;Schockwellen nach Europa&quot;</span></a></li><li><a href="https://www.zdfheute.de/video/politik-spanien-wahl-sieger-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Machtwechsel in Spanien: Rechtes Lager triumphiert</span></a></li><li><a href="https://taz.de/Unzufriedenheit-wegen-hohe-Mieten-Warum-profitieren-in-Spanien-ausgerechnet-Rechte-davon/!6234466/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Wahlen in Spanien: Der Protest wählt seine Gegner</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Rechtes Lager gewinnt bei Parlamentswahl in Spanien</span></a></li><li><a href="https://www.tagesschau.de/video/video-1692368.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Rechtsruck in Spanien: Wie die rechte VOX-Partei die Politik prägen will</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-rechtes-lager-pp-vox-sanchez-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Zäsur in Spanien: Was der Rechtsruck bedeutet</span></a></li><li><a href="https://www.tagesschau.de/video/video-1692296.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Spanien nach der Wahl: Was der Regierungswechsel für Europa bedeutet</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-pedro-sanchez-scheitert-die-rechten-uebernehmen-201728773.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Wahl in Spanien: Die Linke verliert ihre letzte Bastion in Europa</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>&quot;Gefährdungslage&quot; in Trier: Polizei nimmt Mann fest</h3>
+          <div class="zaehler">
+            <b>7</b>
+            <div class="balken"><i style="width:88%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/panorama/weihnachtsmarkt-trier-gefaehrdungslage-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;Gefährdungslage&quot; in Trier: Polizei nimmt Mann fest</span></a></li><li><a href="https://www.deutschlandfunk.de/trier-gesuchter-verdaechtiger-offenbar-festgenommen-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Gefährdungslage - Trier: Gesuchter Verdächtiger offenbar festgenommen</span></a></li><li><a href="https://www.zeit.de/news/2026-11/30/hinweise-fuehrten-polizei-in-trier-zum-22-jaehrigen" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Gefahrenlage: Hinweise führten Polizei in Trier zum 22-Jährigen</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/polizei-nimmt-gesuchten-mann-in-trier-fest-accg-201730702.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Gefährdungslage: Polizei nimmt gesuchten Mann in Trier fest</span></a></li><li><a href="https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen</span></a></li><li><a href="https://www.zeit.de/gesellschaft/2026-11/polizei-nimmt-gesuchten-mann-in-trier-fest" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Gefährdungslage in Trier: Polizei nimmt gesuchten Mann in Trier fest</span></a></li><li><a href="https://www.spiegel.de/panorama/justiz/trier-polizei-nimmt-gesuchten-mann-in-trier-fest-a-d71afa8a-972e-4bc9-9372-5135e28337d2#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Trier: Polizei nimmt gesuchten Mann in Trier fest</span></a></li><li><a href="https://www.welt.de/vermischtes/article6b0d685c8ded4969bbad5650/trier-stadtverwaltung-schliesst-weihnachtsmarkt-polizei-nimmt-22-jaehrigen-verdaechtigen-fest.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Ausnahmezustand in Trier – Polizei nimmt 22-jährigen Verdächtigen fest</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Paris - Berufungsgericht spricht Frankreichs Ex-Präsidenten Sarkozy schuldig</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:75%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/berufungsgericht-spricht-frankreichs-ex-praesidenten-sarkozy-schuldig-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Paris - Berufungsgericht spricht Frankreichs Ex-Präsidenten Sarkozy schuldig</span></a></li><li><a href="https://www.zeit.de/news/2026-11/30/urteil-erwartet-kommt-sarkozy-erneut-in-haft" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Libyen-Affäre: Schlappe für Sarkozy: Gericht bestätigt Haftstrafe</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/sarkozy-haftstrafe-gericht-libyen-affaere-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Gericht bestätigt Haftstrafe für Ex-Präsident Sarkozy</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">&quot;Libyen-Affäre&quot;: Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/sarkozy-hat-vertrauen-verspielt-201730926.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Urteil gegen Sarkozy: Sittenverfall in Frankreich</span></a></li><li><a href="https://www.sueddeutsche.de/politik/nicolas-sarkozy-frankreich-korruption-gaddafi-libyen-li.3588287" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Frankreichs Ex-Präsident: Schuldspruch für Sarkozy – doch ins Gefängnis muss er vorerst nicht</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Wirtschaft - Koalition einigt sich bei EEG-Novelle und Netzpaket</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:62%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wirtschaft - Koalition einigt sich bei EEG-Novelle und Netzpaket</span></a></li><li><a href="https://www.tagesschau.de/eilmeldung/energiepolitik-einigung-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Exklusiv: Koalition einigt sich bei Energiepolitik</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Koalition bei Ökostrom-Förderung und Netzpaket einig</span></a></li><li><a href="https://www.welt.de/wirtschaft/article6b0d938af34ccb2b1eb4d442/energiepolitik-koalition-erzielt-einigung-bei-oekostrom-foerderung-und-netzpaket.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Koalition erzielt Einigung bei Ökostrom-Förderung und Netzpaket</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/koalition-einigt-sich-auf-eeg-reform-201731398.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Streit um Erneuerbare: Koalition einigt sich auf EEG-Reform – und auch wieder nicht</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>Stockholm - Kristersson wird erneut Regierungschef in Schweden</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/kristersson-wird-erneut-regierungschef-in-schweden-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Stockholm - Kristersson wird erneut Regierungschef in Schweden</span></a></li><li><a href="https://www.zdfheute.de/politik/schweden-wahl-ministerpraesident-kristersson-schwedendemokraten-zentrum-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Schweden: Kristersson erneut zum Ministerpräsidenten gewählt</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Schweden: Kristersson wird wieder Ministerpräsident</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/ulf-kristersson-in-schweden-zum-ministerpraesidenten-wiedergewaehlt-201729681.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Schweden: Kristersson zum Ministerpräsidenten gewählt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/gespraech-zur-regierungsbildung-von-eisenkot-mit-netanjahu-endet-ohne-einigung-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung</span></a></li><li><a href="https://taz.de/Regierungsbildung-in-Israel/!6234188/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Regierungsbildung in Israel: Netanjahu ist disqualifiziert</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/israel-regierung-netanjahu-eisenkot-koalition-suche-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Israel: Eisenkot-Gespräch mit Netanjahu endet ohne Einigung</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>Corona-Schutzimpfung - Bundesgerichtshof: Bund haftet für Impfschäden nach Fehler bei Corona-Impfung</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/bundesgerichtshof-bund-haftet-fuer-impfschaeden-nach-fehler-bei-corona-impfung-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Corona-Schutzimpfung - Bundesgerichtshof: Bund haftet für Impfschäden nach Fehler bei Corona-Impfung</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b0da0408ded4969bbad5ea6/bgh-entscheid-bund-haftet-fuer-impfschaeden-nach-fehler-bei-corona-impfung.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Bund haftet für Impfschäden nach Fehler bei Corona-Impfung</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/corona-impffehler-impfung-schaeden-haftung-bgh-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Bund haftet für Impfschäden nach Fehler bei Corona-Impfung</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-bund-haftet-fuer-impfschaeden-nach-fehler-bei-corona-impfungen-faz-110093143.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Deutschland Liveblog: Bund haftet für Impfschäden nach Fehlern bei Corona-Impfung</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Wirtschaft - Verbraucherpreise im November voraussichtlich um 2,6 Prozent gestiegen</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/verbraucherpreise-im-november-voraussichtlich-um-2-6-prozent-gestiegen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wirtschaft - Verbraucherpreise im November voraussichtlich um 2,6 Prozent gestiegen</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Deutsche Inflationsrate sinkt im November auf 2,6 Prozent</span></a></li><li><a href="https://www.faz.net/aktuell/finanzen/finanzmarkt/inflation-in-deutschland-sinkt-auf-2-6-prozent-entwarnung-ist-noch-zu-frueh-201729601.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">November: Inflation in Deutschland sinkt auf 2,6 Prozent</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Medienbericht - Bundestagsfraktionen von SPD, Linken und Grünen wollen gegen Ministerpräsidentenwahl in Sachsen-Anhalt demonstrieren</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/bundestagsfraktionen-von-spd-linken-und-gruenen-wollen-gegen-ministerpraesidentenwahl-in-sachsen-anh-116.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Medienbericht - Bundestagsfraktionen von SPD, Linken und Grünen wollen gegen Ministerpräsidentenwahl in Sachsen-Anhalt demonstrieren</span></a></li><li><a href="https://taz.de/SPD-Gruene-und-Linke/!6234447/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">SPD, Grüne und Linke: Bundestagsfraktionen demonstrieren in Magdeburg gegen AfD</span></a></li><li><a href="https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Verbraucher - Auf Druck der EU: Beschwerden auf Instagram und Facebook sollen einfacher werden</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/auf-druck-der-eu-beschwerden-auf-instagram-und-facebook-sollen-einfacher-werden-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Verbraucher - Auf Druck der EU: Beschwerden auf Instagram und Facebook sollen einfacher werden</span></a></li><li><a href="https://taz.de/Verstoss-gegen-Digital-Services-Act/!6234594/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Verstoß gegen Digital Services Act: EU erzwingt Änderungen bei Instagram und Facebook</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Beschwerden auf Instagram und Facebook sollen einfacher werden</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Fußball-Bundesliga - Dortmund verliert zuhause gegen Leverkusen</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/dortmund-verliert-zuhause-gegen-leverkusen-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fußball-Bundesliga - Dortmund verliert zuhause gegen Leverkusen</span></a></li><li><a href="https://www.sportschau.de/regional/wdr/wdr-beherzte-leverkusener-ziehen-dem-bvb-den-stecker-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">BVB verliert gegen Leverkusen</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/video/borussia-dortmund-bayer-leverkusen-saison-2026-27-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Leverkusen versetzt Dortmund einen Dämpfer</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Nahost - Israel billigt begrenzten Einsatz internationaler Truppen im Gazastreifen</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/israel-billigt-begrenzten-einsatz-internationaler-truppen-im-gazastreifen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nahost - Israel billigt begrenzten Einsatz internationaler Truppen im Gazastreifen</span></a></li><li><a href="https://www.sueddeutsche.de/politik/gaza-israel-internationale-stabilisierungstruppe-hamas-trump-li.3588281" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Nahostkonflikt: Als „Pilotprojekt“: Israel erlaubt internationale Truppe in Gaza</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/israel-gazastreifen-internationale-stabilisierungstruppe-trump-friedensrat-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Israel stimmt Einsatz internationaler Truppe in Gaza zu</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Zusammenarbeit mit Rechtsextremisten: FDP rüttelt an der Brandmauer zur AfD</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Zusammenarbeit-mit-Rechtsextremisten/!6234485/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Zusammenarbeit mit Rechtsextremisten: FDP rüttelt an der Brandmauer zur AfD</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/fdp-brandmauer-afd-gekippt-beschluss-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">FDP kippt Brandmauer bei Abstimmungen</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Jahrestagung des Internationalen Strafgerichtshofs</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/video/video-1692694.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Jahrestagung des Internationalen Strafgerichtshofs</span></a></li><li><a href="https://taz.de/Ex-Praesident-der-Philippinen-Duterte-plaediert-auf-nicht-schuldig/!6234506/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Internationaler Strafgerichtshof: Duterte plädiert auf nicht schuldig</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Prozess in Den Haag: Duterte plädiert auf nicht schuldig</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>Hannover: Brand in Studentenwohnheim - jetzt ermittelt die Polizei</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/inland/regional/niedersachsen/brand-in-studentenwohnheim-polizei-ermittelt-gegen-bewohner,wohnheim-104.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Hannover: Brand in Studentenwohnheim - jetzt ermittelt die Polizei</span></a></li><li><a href="https://www.tagesschau.de/video/video-1692518.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Hannover: Brand in Studierendenwohnheim – Schaden in Millionenhöhe</span></a></li><li><a href="https://www.zdfheute.de/video/hannover-studentenwohnheim-brand-video-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Brand in Studentenwohnheim in Hannover</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>Auf Einladung Xi Jinpings - Nordkoreas Machthaber Kim Jong Un besucht China</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/nordkoreas-machthaber-kim-jong-un-besucht-china-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Auf Einladung Xi Jinpings - Nordkoreas Machthaber Kim Jong Un besucht China</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Nordkoreas Machthaber Kim vor Besuch in China</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>Frankfurt - Schuster bleibt Präsident des Zentralrats der Juden</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/schuster-bleibt-praesident-des-zentralrats-der-juden-112.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Frankfurt - Schuster bleibt Präsident des Zentralrats der Juden</span></a></li><li><a href="https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Schuster bleibt Präsident des Zentralrats der Juden</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Bürgerkrieg - Viele Tote nach Angriffen des Militärs in Myanmar - auch Wohngebiete und Schule getroffen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/viele-tote-nach-angriffen-des-militaers-in-myanmar-auch-wohngebiete-und-schule-getroffen-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bürgerkrieg - Viele Tote nach Angriffen des Militärs in Myanmar - auch Wohngebiete und Schule getroffen</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Myanmars Militär fliegt Luftangriffe auf zivile Ziele - viele Tote</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">20</span>
+          <h3>Raumfahrtunternehmen - SpaceX weist Bericht über iranische Starlink-Nutzung zurück</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/spacex-weist-bericht-ueber-iranische-starlink-nutzung-zurueck-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Raumfahrtunternehmen - SpaceX weist Bericht über iranische Starlink-Nutzung zurück</span></a></li><li><a href="https://taz.de/SpaceX-weist-Bericht-ueber-Nutzung-von-Starlink-durch-den-Iran-zurueck/!6234449/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Medienbericht dementiert: SpaceX weist Bericht über Nutzung von Starlink durch den Iran zurück</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">21</span>
+          <h3>Spanien: Die Ära des Pedro Sánchez ist vorbei. Was ist sein Vermächtnis?</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/ausland/spanien-die-aera-des-pedro-sanchez-ist-vorbei-was-ist-sein-vermaechtnis-a-feabfa79-2985-4f39-a1b9-f374049b1b19#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Spanien: Die Ära des Pedro Sánchez ist vorbei. Was ist sein Vermächtnis?</span></a></li><li><a href="https://www.tagesschau.de/video/video-1692660.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Machtwechsel in Spanien: Nach acht Jahren ist die Ära Sánchez vorbei</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">22</span>
+          <h3>Bis unter Dach im Wasser: Bus stürzt in Hamburger Kanal – Bergung schwierig</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/news/2026-11/30/bus-stuerzt-in-hamburger-kanal" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Bis unter Dach im Wasser: Bus stürzt in Hamburger Kanal – Bergung schwierig</span></a></li><li><a href="https://www.zdfheute.de/video/panorama-bus-unfall-hamburg-kanal-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Hamburg: Linienbus stürzt in Mittelkanal</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">23</span>
+          <h3>Israelische Siedler greifen Journalisten im Westjordanland an</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Israelische Siedler greifen Journalisten im Westjordanland an</span></a></li><li><a href="https://www.spiegel.de/ausland/israelische-siedler-greifen-spiegel-korrespondentin-im-westjordanland-an-a-b8dfb054-dad6-4779-9935-3bf7ebc33de5#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">SPIEGEL: Israelische Siedler greifen Korrespondentin im Westjordanland an</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">24</span>
+          <h3>„Es soll einen Hinweis aus Jordanien gegeben haben“ – Polizei schließt Weihnachtsmarkt in Trier</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/vermischtes/video6b0d8a68f34ccb2b1eb4d313/rheinland-pfalz-es-soll-einen-hinweis-aus-jordanien-gegeben-haben-polizei-schliesst-weihnachtsmarkt-in-trier.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Es soll einen Hinweis aus Jordanien gegeben haben“ – Polizei schließt Weihnachtsmarkt in Trier</span></a></li><li><a href="https://www.tagesschau.de/video/video-1692570.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Trier: Polizei sucht Person und lässt den Weihnachtsmarkt sperren</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">25</span>
+          <h3>Nicolas Sarkozy in Libyen-Affäre erneut zu fünf Jahren Haft verurteilt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/politik/ausland/article6b0d7c9c741a4ef94784e1cf/frankreichs-ex-praesident-nicolas-sarkozy-in-libyen-affaere-erneut-zu-fuenf-jahren-haft-verurteilt.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Nicolas Sarkozy in Libyen-Affäre erneut zu fünf Jahren Haft verurteilt</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/frankreich-berufungsgericht-verurteilt-nicolas-sarkozy-zu-fuenf-jahren-haft-201730240.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Libyen-Affäre: Berufungsgericht verurteilt Sarkozy zu fünf Jahren Haft</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">26</span>
+          <h3>Ökonomen kritisieren Schweitzers Rentenkonzept</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Ökonomen kritisieren Schweitzers Rentenkonzept</span></a></li><li><a href="https://www.zdfheute.de/wirtschaft/rente-konzept-schweitzer-fratzscher-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;Kontraproduktiv&quot;: Ökonomen rügen Schweitzers Rentenplan</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">27</span>
+          <h3>Jess Thorup wird neuer Trainer von Union Berlin</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sportschau.de/regional/rbb/rbb-jess-thorup-wird-neuer-trainer-von-union-berlin-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Jess Thorup wird neuer Trainer von Union Berlin</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-union-berlin-jess-thorup-trainer-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Thorup wird neuer Trainer bei Union Berlin</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">28</span>
+          <h3>Alberto Núñez Feijóo: Der Anti-Sánchez</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Alberto Núñez Feijóo: Der Anti-Sánchez</span></a></li><li><a href="https://www.spiegel.de/ausland/spanien-wie-weit-rueckt-das-land-unter-alberto-nunez-feijoo-nach-rechts-a-45484aed-1cb1-4e46-b0b3-16dd5c4e00db#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Spanien-Wahl: Wie weit rückt das Land unter Alberto Núñez Feijóo nach rechts</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">29</span>
+          <h3>Trumps Plan für Gaza: Israel billigt Entsendung einer Friedenstruppe nach Gaza</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Trumps-Plan-fuer-Gaza/!6234445/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Trumps Plan für Gaza: Israel billigt Entsendung einer Friedenstruppe nach Gaza</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Israel billigt Entsendung einer Friedenstruppe nach Gaza</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">30</span>
+          <h3>Leipzigs Baumgartner schießt Freiburg von der Spitze</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Leipzigs Baumgartner schießt Freiburg von der Spitze</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/video/sc-freiburg-rb-leipzig-saison-2026-27-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Freiburg verspielt 2:0-Führung gegen Leipzig</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">31</span>
+          <h3>1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/video/tsg-1899-hoffenheim-fc-augsburg-saison-2026-27-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Augsburg fertigt dezimierte Hoffenheimer ab</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html" target="_blank" rel="noopener">Die Rente wird zur Vertrauensfrage</a></li><li><a href="https://www.tagesschau.de/video/video-1692570.html" target="_blank" rel="noopener">Trier: Polizei sucht Person und lässt den Weihnachtsmarkt sperren</a></li><li><a href="https://www.tagesschau.de/video/video-1692518.html" target="_blank" rel="noopener">Hannover: Brand in Studierendenwohnheim – Schaden in Millionenhöhe</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/deutschland/rente-reform-vorschlag-spd-cdu-schweitzer-100.html" target="_blank" rel="noopener">Wer will was im Rentenstreit?</a></li><li><a href="https://www.zdfheute.de/wirtschaft/rente-konzept-schweitzer-fratzscher-100.html" target="_blank" rel="noopener">&quot;Kontraproduktiv&quot;: Ökonomen rügen Schweitzers Rentenplan</a></li><li><a href="https://www.zdfheute.de/panorama/weihnachtsmarkt-trier-gefaehrdungslage-100.html" target="_blank" rel="noopener">&quot;Gefährdungslage&quot; in Trier: Polizei nimmt Mann fest</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-104.html" target="_blank" rel="noopener">Wirtschaft - Koalition einigt sich bei EEG-Novelle und Netzpaket</a></li><li><a href="https://www.deutschlandfunk.de/verbraucherpreise-im-november-voraussichtlich-um-2-6-prozent-gestiegen-100.html" target="_blank" rel="noopener">Wirtschaft - Verbraucherpreise im November voraussichtlich um 2,6 Prozent gestiegen</a></li><li><a href="https://www.deutschlandfunk.de/kristersson-wird-erneut-regierungschef-in-schweden-102.html" target="_blank" rel="noopener">Stockholm - Kristersson wird erneut Regierungschef in Schweden</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/ausland/spanien-die-aera-des-pedro-sanchez-ist-vorbei-was-ist-sein-vermaechtnis-a-feabfa79-2985-4f39-a1b9-f374049b1b19#ref=rss" target="_blank" rel="noopener">Spanien: Die Ära des Pedro Sánchez ist vorbei. Was ist sein Vermächtnis?</a></li><li><a href="https://www.spiegel.de/politik/deutschland/rente-alexander-schweitzers-vorstoss-verschaerft-konflikt-in-der-koalition-a-409c13f5-8ecd-4e8f-96c2-34aa611bb9ff#ref=rss" target="_blank" rel="noopener">Rente: Alexander Schweitzers Vorstoß verschärft Konflikt in der Koalition</a></li><li><a href="https://www.spiegel.de/politik/deutschland/ukraine-krieg-friedrich-merz-will-keine-ukrainischen-angriffe-in-der-ostsee-a-89db99ef-8974-4d87-a1c4-c35b9ecf0964#ref=rss" target="_blank" rel="noopener">Ukraine-Krieg: Friedrich Merz will keine ukrainischen Angriffe in der Ostsee</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/news/2026-11/30/bus-stuerzt-in-hamburger-kanal" target="_blank" rel="noopener">Bis unter Dach im Wasser: Bus stürzt in Hamburger Kanal – Bergung schwierig</a></li><li><a href="https://www.zeit.de/news/2026-11/30/botox-to-fly-medizintourismus-zu-dr-rick-und-dr-nick" target="_blank" rel="noopener">Gesellschaft: Botox to fly - Medizintourismus zu «Dr. Rick und Dr. Nick»</a></li><li><a href="https://www.zeit.de/news/2026-11/30/polizei-gefahr-fuer-trierer-innenstadt-vorbei" target="_blank" rel="noopener">Großeinsatz beendet: Polizei: Gefahr für Trierer Innenstadt vorbei</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/sport/manuel-neuer-brasilien-ehefrau-wochenbett-kommentar-li.3588319" target="_blank" rel="noopener">Privatleben von Manuel Neuer: Manuel Neuer macht sich auf den letzten Karrieremetern zu einer Figur für „Bunte“ und „Gala“</a></li><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-merz-ostsee-meloni-mittelmeer-li.3585810" target="_blank" rel="noopener">Krieg in der Ukraine: Merz: Wir wollen keine ukrainischen Angriffe in der Ostsee</a></li><li><a href="https://www.sueddeutsche.de/medien/harry-potter-weihnachtsmarkt-muenchen-li.3588331" target="_blank" rel="noopener">Harry-Potter-Weihnachtsmarkt: Die Entzauberung der Welt</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/rheinmetall-baut-das-herzstueck-der-f-35-in-deutschland-201729564.html" target="_blank" rel="noopener">RHeinmetall und F-35: Deutschlands Beitrag zum amerikanischen Kampfjet</a></li><li><a href="https://www.faz.net/aktuell/welche-teile-deutschland-fuer-die-f35-liefert-201731092.html" target="_blank" rel="noopener">Amerikanischer Kampfjet: Welche Teile Deutschland für die F-35 liefert</a></li><li><a href="https://www.faz.net/aktuell/politik/inland/polizei-nimmt-gesuchten-mann-in-trier-fest-accg-201730702.html" target="_blank" rel="noopener">Gefährdungslage: Polizei nimmt gesuchten Mann in Trier fest</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/politik/ausland/article6b0d551e39eb86163fa2344a/grossbritannien-zwoelf-geschlechter-und-keine-muetter-und-vaeter-schulungen-sorgen-fuer-streit.html" target="_blank" rel="noopener">Zwölf Geschlechter und keine „Mütter und Väter“ – Schulungen sorgen für Streit in Großbritannien</a></li><li><a href="https://www.welt.de/politik/deutschland/video6b0d8637f34ccb2b1eb4d268/dobrindt-warnt-vor-schattenfront-der-rechtsstaat-wird-attackiert-von-voellig-rechtsfreien-gegnern-das-ist-das-problem.html" target="_blank" rel="noopener">„Der Rechtsstaat wird attackiert von völlig rechtsfreien Gegnern. Das ist das Problem“</a></li><li><a href="https://www.welt.de/politik/ausland/article6b0d93b739eb86163fa23f13/oesterreich-habe-keine-menschen-getoetet-ex-ministerin-kritisiert-drohenden-passentzug.html" target="_blank" rel="noopener">„Habe keine Menschen getötet“ – Österreichs Ex-Ministerin kritisiert drohenden Passentzug</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Zusammenarbeit-mit-Rechtsextremisten/!6234485/" target="_blank" rel="noopener">Zusammenarbeit mit Rechtsextremisten: FDP rüttelt an der Brandmauer zur AfD</a></li><li><a href="https://taz.de/Vor-der-Innenministerkonferenz/!6234601/" target="_blank" rel="noopener">Vor der Innenministerkonferenz: Eine AfD-Regierung? Offiziell kein Thema</a></li><li><a href="https://taz.de/Ultras-im-Visier/!6234491/" target="_blank" rel="noopener">Ultras im Visier: Repression statt Dialog</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b0d551e39eb86163fa2344a/grossbritannien-zwoelf-geschlechter-und-keine-muetter-und-vaeter-schulungen-sorgen-fuer-streit.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Zwölf Geschlechter und keine „Mütter und Väter“ – Schulungen sorgen für Streit in Großbritannien</span></a></li><li><a href="https://taz.de/Ultras-im-Visier/!6234491/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Ultras im Visier: Repression statt Dialog</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Die Rente wird zur Vertrauensfrage</span></a></li><li><a href="https://www.deutschlandfunk.de/nach-umstrittenen-afd-beschluss-bsw-landtagsabgeordnete-treten-aus-partei-aus-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sachsen - Nach umstrittenen AfD-Beschluss: BSW-Landtagsabgeordnete treten aus Partei aus</span></a></li><li><a href="https://www.deutschlandfunk.de/aenderungen-beim-deutschlandfunk-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">In eigener Sache - Änderungen beim Deutschlandfunk</span></a></li><li><a href="https://www.deutschlandfunk.de/online-banking-bei-mehreren-banken-nur-eingeschraenkt-verfuegbar-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Technische Störung - Online-Banking bei mehreren Banken nur eingeschränkt verfügbar</span></a></li><li><a href="https://www.deutschlandfunk.de/travestiekuenstler-setzt-sich-gegen-afd-kreisverband-durch-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Rechtsstreit wegen Foto - Travestiekünstler setzt sich gegen AfD-Kreisverband durch</span></a></li><li><a href="https://www.deutschlandfunk.de/spaniens-ministerpraesident-s-nchez-legt-nach-wahlniederlage-parteivorsitz-nieder-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">PSOE - Spaniens Ministerpräsident Sánchez legt nach Wahlniederlage Parteivorsitz nieder</span></a></li><li><a href="https://www.deutschlandfunk.de/polens-praesident-nawrocki-blockiert-lockerung-des-abtreibungsrechts-mit-veto-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wahlversprechen der Regierung - Polens Präsident Nawrocki blockiert Lockerung des Abtreibungsrechts mit Veto</span></a></li><li><a href="https://www.deutschlandfunk.de/fdp-politikerin-strack-zimmermann-afd-bleibt-politischer-gegner-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Geänderter Brandmauer-Beschluss - FDP-Politikerin Strack-Zimmermann: &quot;AfD bleibt politischer Gegner&quot;</span></a></li><li><a href="https://www.deutschlandfunk.de/db-kunden-muessen-preiserhoehung-zustimmen-wenn-sie-das-deutschlandticket-weiter-nutzen-wollen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Zum 1. Januar - DB-Kunden müssen Preiserhöhung zustimmen, wenn sie das Deutschlandticket weiter nutzen wollen</span></a></li><li><a href="https://www.deutschlandfunk.de/erstes-f-35-kampfjet-erstes-rumpfmittelteil-fertiggestellt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Weeze - Erstes F-35-Kampfjet: Erstes Rumpfmittelteil fertiggestellt</span></a></li><li><a href="https://www.deutschlandfunk.de/musk-sorgt-mit-aussage-zu-verschluesselungsverfahren-fuer-aufregung-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">IT-Sicherheit - Musk sorgt mit Aussage zu Verschlüsselungsverfahren für Aufregung</span></a></li><li><a href="https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-am-30-11-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nigeria, Syrien, Japan - Unser Blick in Medien weltweit am 30.11.2026</span></a></li><li><a href="https://www.deutschlandfunk.de/philippiner-sollen-in-russisches-militaer-gelockt-worden-sein-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Falsche Jobversprechen - Philippiner sollen in russisches Militär gelockt worden sein</span></a></li><li><a href="https://www.deutschlandfunk.de/prozess-am-istgh-duterte-weist-vorwurf-der-verbrechen-gegen-die-menschlichkeit-zurueck-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Ex-Präsident der Philippinen - Prozess am IStGH: Duterte weist Vorwurf der Verbrechen gegen die Menschlichkeit zurück</span></a></li><li><a href="https://www.deutschlandfunk.de/spd-politikerin-klose-haelt-kabinettsbeschluss-zu-rentenreform-vor-weihnachten-fuer-unwahrscheinlich-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach Vorstoß - SPD-Politikerin Klose hält Kabinettsbeschluss zu Rentenreform vor Weihnachten für unwahrscheinlich</span></a></li><li><a href="https://www.deutschlandfunk.de/bundesregierung-will-schnell-kompromiss-finden-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Rentenreform - Bundesregierung will schnell Kompromiss finden</span></a></li><li><a href="https://www.deutschlandfunk.de/nicht-mit-dem-klimaschutz-vereinbar-bund-klagt-gegen-mehrere-gesetze-der-bundesregierung-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Verfassungsbeschwerde - &quot;Nicht mit dem Klimaschutz vereinbar&quot; - BUND klagt gegen mehrere Gesetze der Bundesregierung</span></a></li><li><a href="https://www.deutschlandfunk.de/bundesregierung-pocht-auf-einhalten-von-eu-vereinbarung-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Handel mit den USA - Bundesregierung pocht auf Einhalten von EU-Vereinbarung</span></a></li><li><a href="https://www.deutschlandfunk.de/linken-fraktionschefin-von-angern-bsw-will-afd-ministerpraesidenten-nicht-ernsthaft-verhindern-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sachsen-Anhalt - Linken-Fraktionschefin von Angern: BSW will AfD-Ministerpräsidenten nicht ernsthaft verhindern</span></a></li><li><a href="https://www.deutschlandfunk.de/ost-mitglieder-verlangen-repraesentanz-in-fraktionsfuehrung-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bündnis 90/Die Grünen - Ost-Mitglieder verlangen Repräsentanz in Fraktionsführung</span></a></li><li><a href="https://www.deutschlandfunk.de/istanbul-proteste-gegen-hohe-lebenshaltungskosten-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Türkei - Istanbul: Proteste gegen hohe Lebenshaltungskosten</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 30.11.2026 um 18:08 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
