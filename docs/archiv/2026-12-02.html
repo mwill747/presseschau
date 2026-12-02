@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 02.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Wednesday, 02. December 2026 &middot; 01:00 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">355 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Mit 93 Jahren - Oscar-Preisträger Michael Caine ist gestorben</h3>
+          <div class="zaehler">
+            <b>8</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/oscar-preistraeger-michael-caine-ist-gestorben-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Mit 93 Jahren - Oscar-Preisträger Michael Caine ist gestorben</span></a></li><li><a href="https://www.spiegel.de/kultur/kino/michael-caine-ist-tot-seine-wichtigsten-rollen-a-defc6cc5-679d-4d7d-bc1e-ae376b8997c0#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Michael Caine ist tot – seine wichtigsten Rollen</span></a></li><li><a href="https://www.sueddeutsche.de/kultur/nachruf-michael-caine-matthias-brandt-li.3589378" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Matthias Brandt über Michael Caine: Mein Lieblingsschauspieler</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/menschen/prominente-reagieren-auf-tod-von-michael-caine-201735628.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Tod von Michael Caine: Ein „wahrer Gigant der Leinwand“</span></a></li><li><a href="https://www.zeit.de/feuilleton/film/2026-12/britischer-schauspieler-michael-caine-tot" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Britischer Schauspieler: Schauspieler Michael Caine ist tot</span></a></li><li><a href="https://www.welt.de/vermischtes/video6b0f14d7dc1375407706e6ba/im-alter-von-93-jahren-hollywood-star-michael-caine-gestorben.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Hollywood-Star Michael Caine gestorben</span></a></li><li><a href="https://www.tagesschau.de/kultur/michael-caine-oscarpreistraeger-tot-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Britischer Schauspieler und Oscar-Preisträger Michael Caine gestorben</span></a></li><li><a href="https://www.zdfheute.de/panorama/prominente/michael-caine-schauspieler-tot-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Oscar-Preisträger Michael Caine gestorben</span></a></li><li><a href="https://www.welt.de/vermischtes/article6b0f01da886684c1f15f2a16/englischer-star-schauspieler-michael-caine-im-alter-von-93-jahren-gestorben.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Schauspieler Michael Caine im Alter von 93 Jahren gestorben</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/michael-caine-ist-tot-oscar-preistraeger-starb-mit-93-jahren-201735362.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Nachruf Michael Caine: Mit dem Ausdruck, dass sich Aufregung nicht lohnt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Fußball - Darmstadt schlägt Mönchengladbach, Kiel wirft Köln raus</h3>
+          <div class="zaehler">
+            <b>7</b>
+            <div class="balken"><i style="width:88%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/darmstadt-schlaegt-moenchengladbach-kiel-wirft-koeln-raus-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fußball - Darmstadt schlägt Mönchengladbach, Kiel wirft Köln raus</span></a></li><li><a href="https://www.zeit.de/sport/2026-12/dfb-pokal-vfb-stuttgart-dynamo-dresden-stimmungsboykott-fankultur" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">DFB-Pokal, Achtelfinale: Bayern und Kiel gewinnen hoch, Darmstadt wirft Gladbach aus dem Pokal</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal/video/borussia-moenchengladbach-darmstadt-98-achtelfinale-zusammenfassung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Darmstadt schmeißt Gladbach aus dem Pokal</span></a></li><li><a href="https://www.sueddeutsche.de/sport/kiel-stuttgart-pokal-koeln-gladbach-ergebnisse-li.3589366" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">DFB-Pokal: Kiel wirft schwache Kölner raus, Darmstadt besiegt unglückliche Gladbacher</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/kantersieg-von-holstein-kiel-gegen-den-1-fc-koeln-im-dfb-pokal-201712052.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Pokal-Achtelfinale: Gladbach scheitert an Darmstadt</span></a></li><li><a href="https://www.welt.de/sport/fussball/dfb-pokal/article6b0f3ef839eb86163fa328a7/achtelfinale-katastrophale-fehler-gladbach-fliegt-gegen-darmstadt-raus.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Katastrophale Fehler – Gladbach fliegt gegen Darmstadt raus</span></a></li><li><a href="https://www.sportschau.de/fussball/dfbpokal/darmstadt-wirft-moenchengladbach-aus-dem-pokal,spielbericht-dfb-pokal-borussia-moenchengladbach-sv-darmstadt-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">DFB-Pokal: Darmstadt 98 besiegt Borussia Mönchengladbach</span></a></li><li><a href="https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">DFB-Pokal: Holstein Kiel nimmt 1. FC Köln auseinander</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-holstein-kiel-fc-koeln-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Kiel kegelt Köln aus dem Pokal</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal/video/holstein-kiel-1-fc-koeln-achtelfinale-zusammenfassung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Torspektakel zwischen Kiel und Köln</span></a></li><li><a href="https://www.welt.de/sport/fussball/article6b0ee46fdc1375407706e064/dfb-pokal-koeln-blamiert-sich-bei-holstein-kiel-stuttgart-mueht-sich-ins-viertelfinale.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Köln blamiert sich bei Holstein Kiel, Stuttgart müht sich ins Viertelfinale</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>Demokraten wählen Chuck Schumer zum künftigen Mehrheitsführer im US-Senat</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:75%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/tagesthemen/video-1693606.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Demokraten wählen Chuck Schumer zum künftigen Mehrheitsführer im US-Senat</span></a></li><li><a href="https://www.deutschlandfunk.de/demokraten-waehlen-chuck-schumer-zu-kuenftigem-mehrheitsfuehrer-im-senat-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">US-Kongress - Demokraten wählen Chuck Schumer zu künftigem Mehrheitsführer im Senat</span></a></li><li><a href="https://taz.de/Sprecher-der-US-Demokraten-gewaehlt/!6235009/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Sprecher der US-Demokraten gewählt: Chuck Schumer wird künftiger Mehrheitsführer im Senat</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/usa-schumer-senat-mehrheitsfuehrer-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">US-Demokraten wählen Schumer zum Mehrheitsführer im Senat</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b0ef3b039eb86163fa320a7/us-demokrat-chuck-schumer-uebersteht-kampfabstimmung-76-jaehriger-fuehrt-ab-januar-die-mehrheit-im-senat.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Chuck Schumer übersteht Kampfabstimmung – 76-Jähriger führt ab Januar die Mehrheit im Senat</span></a></li><li><a href="https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-demokraten-waehlen-schumer-zum-kuenftigen-mehrheitsfuehrer-faz-19444916.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">USA unter Trump: Demokraten wählen Schumer zum künftigen Mehrheitsführer</span></a></li><li><a href="https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">USA: Chuck Schumer wird Mehrheitsführer im US-Senat und setzt sich gegen Chris Van Hollen durch</span></a></li><li><a href="https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wer-fuehrt-kuenftig-die-demokraten-im-us-senat-f-a-z-fruehdenker-201732212.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">F.A.Z. Frühdenker: Wer führt künftig die Demokraten im US-Senat?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>China: Xi Jinping empfängt Kim Jong Un zu Staatsbesuch in Peking</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/ausland/china-xi-jinping-empfaengt-kim-jong-un-zu-staatsbesuch-in-peking-a-87e98288-e4c5-40af-9993-c50a38fe1983#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">China: Xi Jinping empfängt Kim Jong Un zu Staatsbesuch in Peking</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache</span></a></li><li><a href="https://taz.de/Autokraten-unter-sich/!6234852/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Diplomatie von Autokraten: Warum Kim Jong Un mit Pomp in China empfangen wird</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Nordkoreas Machthaber Kim zu Staatsbesuch in Peking</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/kim-jong-un-china-xi-jinping-besuch-peking-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Darüber werden Kim und Xi in Peking sprechen</span></a></li><li><a href="https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur-a-93eb1f5e-e2e2-470f-8e7d-6cd5369dc462#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Tochter von Nordkoreas Kim Jong Un: Prinzessin der Diktatur</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>US-Investor Warren Buffett ist tot</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">US-Investor Warren Buffett ist tot</span></a></li><li><a href="https://www.zeit.de/wirtschaft/2026-12/us-investor-warren-buffett-gestorben" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Berkshire Hathaway: US-Investor Warren Buffett ist tot</span></a></li><li><a href="https://www.welt.de/wirtschaft/article6b0f55a8741a4ef94785b76c/legendaerer-us-investor-warren-buffett-ist-tot-er-starb-im-alter-von-96-jahren.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Warren Buffett ist tot – er starb im Alter von 96 Jahren</span></a></li><li><a href="https://www.zeit.de/news/2026-12/02/legendaerer-us-investor-warren-buffett-gestorben" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">«Orakel von Omaha»: Legendärer US-Investor Warren Buffett gestorben</span></a></li><li><a href="https://www.spiegel.de/wirtschaft/warren-buffett-ist-tot-a-8cc93965-a13d-48c9-a18f-a773fd3b943a#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Warren Buffett ist tot</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>DFB-Pokal: 6:1 – Bayern München schlägt Hertha BSC, Michael Olise und Aleksandar Pavlović überragen</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/sport/fussball/dfb-pokal-6-1-bayern-muenchen-schlaegt-hertha-bsc-michael-olise-und-aleksandar-pavlovic-ueberragen-a-8a3ddd7e-6eb0-4688-8b1e-4b26ed9a8af5#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">DFB-Pokal: 6:1 – Bayern München schlägt Hertha BSC, Michael Olise und Aleksandar Pavlović überragen</span></a></li><li><a href="https://www.sportschau.de/fussball/dfbpokal/fc-bayern-meldet-sich-mit-gala-fussball-zurueck,spielbericht-dfb-pokal-bayern-muenchen-hertha-bsc-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">DFB-Pokal: Bayern meldet sich mit Gala-Fußball gegen Hertha zurück</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/olise-und-pavlovic-fuehren-fc-bayern-ins-pokal-viertelfinale-201712027.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">6:1 gegen Hertha: Olise und Pavlovic führen Bayern ins Viertelfinale</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-fc-bayern-muenchen-hertha-bsc-tore-ergebnis-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">DFB-Pokal: Bayern überrollt Hertha BSC</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Westjordanland - Terror durch israelische Siedler: Vatikan verurteilt Angriffe auf Kirchen in den palästinensischen Gebieten</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/terror-durch-israelische-siedler-vatikan-verurteilt-angriffe-auf-kirchen-in-den-palaestinensischen-g-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Westjordanland - Terror durch israelische Siedler: Vatikan verurteilt Angriffe auf Kirchen in den palästinensischen Gebieten</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Militante israelische Siedler greifen Kirchen im Westjordanland an</span></a></li><li><a href="https://taz.de/Brandanschlaege-auf-Kirchen-im-Westjordanland/!6234876/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Brandanschläge im Westjordanland: Kirche verurteilt Anschläge auf Gotteshäuser</span></a></li><li><a href="https://www.sueddeutsche.de/politik/westjordanland-brandanschlaege-kirchen-siedler-israel-li.3588983" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Nahost: Brandanschläge auf Kirchen im Westjordanland</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>Matthias Deiß, ARD Berlin, zur angeblichen Einigung über die abschlagsfreie Rente nach 45 Beitragsjahren</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/tagesthemen/video-1693600.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Matthias Deiß, ARD Berlin, zur angeblichen Einigung über die abschlagsfreie Rente nach 45 Beitragsjahren</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/rente-warum-der-kompromiss-nur-eine-halbe-sache-ist-201734234.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">teurer Kompromiss: Eine halbe Sache rettet die Rente nicht</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/schnitzer-nennt-reform-der-rente-mit-63-eine-bankrotterklaerung-201733982.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Fachleute kritisieren Schwarz-Rot: Chefin der Wirtschaftsweisen: Kompromiss zur „Rente mit 63“ ist eine „Bankrotterklärung“</span></a></li><li><a href="https://www.spiegel.de/wirtschaft/soziales/rente-was-der-kompromiss-zur-abschlagsfreien-rente-bedeutet-a-543041e2-5916-46fa-89df-cb51370f1502#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Rente: Was der Kompromiss zur abschlagsfreien Rente bedeutet</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Bayern will Einspruch gegen Kimmich-Strafe einlegen</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/fussball-bundesliga-fc-bayern-muenchen-kimmich-drei-spiele-gesperrt-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Bayern will Einspruch gegen Kimmich-Strafe einlegen</span></a></li><li><a href="https://www.zeit.de/news/2026-12/01/nach-taetlichkeit-bayern-profi-kimmich-drei-spiele-gesperrt" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Fußball-Bundesliga: FC Bayern kündigt Einspruch gegen Sperre für Kimmich an</span></a></li><li><a href="https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-joshua-kimmich-fuer-drei-spiele-gesperrt-a-9a24cf1e-db3b-4e35-a8a9-c6c1dff4b262#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">FC Bayern München: Joshua Kimmich für drei Spiele gesperrt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Jetzt auch Urbig: Bayerns Verletzten-Misere hält an</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal-fc-bayern-muenchen-verletzte-urbig-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Jetzt auch Urbig: Bayerns Verletzten-Misere hält an</span></a></li><li><a href="https://www.sueddeutsche.de/sport/bayern-hertha-pokal-einzelkritik-urbig-olise-li.3589361" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Bayern in der Einzelkritik: Urbig wankt vom Platz</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Werksschließung nach fast 100 Jahren - NRW-Landesregierung fordert Ford Köln zu Einsatz für neue Arbeitsplätze auf</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/nrw-landesregierung-fordert-ford-koeln-zu-einsatz-fuer-neue-arbeitsplaetze-auf-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Werksschließung nach fast 100 Jahren - NRW-Landesregierung fordert Ford Köln zu Einsatz für neue Arbeitsplätze auf</span></a></li><li><a href="https://www.tagesschau.de/tagesthemen/video-1693598.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Nach fast 100 Jahren: Ford beendet Produktion von Autos in Köln</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Senegal nach Spanien - Mindestens 100 Tote nach Bootsunglück vor Mauretanien</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/mindestens-100-tote-nach-bootsunglueck-vor-mauretanien-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Senegal nach Spanien - Mindestens 100 Tote nach Bootsunglück vor Mauretanien</span></a></li><li><a href="https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Viele Tote bei Bootsunglück vor Mauretanien befürchtet</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Medienbericht - Bundesregierung einigt sich offenbar über Ausgestaltung des Spritpreisdeckels</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/bundesregierung-einigt-sich-offenbar-ueber-ausgestaltung-des-spritpreisdeckels-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Medienbericht - Bundesregierung einigt sich offenbar über Ausgestaltung des Spritpreisdeckels</span></a></li><li><a href="https://taz.de/Rentenstreit-der-Bundesregierung/!6229928/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Rentenstreit der Bundesregierung: Einigt euch!</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Feste und Handwerk - UNO-Kulturorganisation Unesco zeichnet 15 Bräuche weltweit als immaterielles Kulturerbe aus</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/uno-kulturorganisation-unesco-zeichnet-15-braeuche-weltweit-als-immaterielles-kulturerbe-aus-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Feste und Handwerk - UNO-Kulturorganisation Unesco zeichnet 15 Bräuche weltweit als immaterielles Kulturerbe aus</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/unesco-nimmt-15-braeuche-als-immaterielles-kulturerbe-der-welt-auf-201735312.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Traditionen: UNESCO nimmt 15 Bräuche als immaterielles Kulturerbe der Welt auf</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Ehrung - Selenskyj erhält höchste Auszeichnung des Landes Hessen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/selenskyj-erhaelt-hoechste-auszeichnung-des-landes-hessen-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Ehrung - Selenskyj erhält höchste Auszeichnung des Landes Hessen</span></a></li><li><a href="https://www.welt.de/politik/article6b0f241b39eb86163fa326c7/selenskyj-hessen-ehrt-ukrainischen-praesidenten-mit-wilhelm-leuschner-medaille.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Hessen ehrt Selenskyj – ukrainischer Botschafter nimmt Auszeichnung entgegen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>Anhörung im US-Kongress: Nvidia-Chef Huang bestreitet Weitergabe von Firmendaten nach China</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/tagesthemen/video-1693602.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Anhörung im US-Kongress: Nvidia-Chef Huang bestreitet Weitergabe von Firmendaten nach China</span></a></li><li><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-nvidia-huang-li.3588754" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">USA: Jensen Huang bestreitet Weitergabe sensibler Nvidia-Informationen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>Aktuelles zum Krieg in der Ukraine</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Krieg gegen die Ukraine: Russland greift massiv Brücken an</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>Estland schließt die Grenze zu Russland: Reiner Selbstschutz</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Estland-schliesst-die-Grenze-zu-Russland/!6234803/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Estland schließt die Grenze zu Russland: Reiner Selbstschutz</span></a></li><li><a href="https://www.faz.net/video/grenze-zwischen-estland-und-russland-dicht-201734635.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">für sechs Monate geschlossen: Grenze zwischen Estland und Russland dicht</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Pistorius zu Besuch in Litauen: Testfeld mit Luxusausstattung</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Pistorius-zu-Besuch-in-Litauen/!6234857/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Pistorius zu Besuch in Litauen: Testfeld mit Luxusausstattung</span></a></li><li><a href="https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251394" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Besuch bei Panzerbrigade 45 in Litauen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">20</span>
+          <h3>Hochschule Hannover: Professor durch Stiche verletzt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/inland/regional/niedersachsen/nach-brutalem-angriff-auf-professor-uni-nimmt-betrieb-wieder-auf,professor-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Hochschule Hannover: Professor durch Stiche verletzt</span></a></li><li><a href="https://www.zdfheute.de/panorama/kriminalitaet/hannover-professor-hochschule-lebensgefahr-verletzt-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Professor an Hochschule Hannover brutal angegriffen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">21</span>
+          <h3>Stadt Leipzig stellt Strafanzeige gegen Bill Kaulitz</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/panorama/prominente/bill-kaulitz-anzeige-stadt-leipzig-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Stadt Leipzig stellt Strafanzeige gegen Bill Kaulitz</span></a></li><li><a href="https://taz.de/Nach-Vorfall-mit-Ordnungsamt-Mitarbeiter-Leipzig-stellt-Strafanzeige-gegen-Bill-Kaulitz/!6234826/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Sänger von Tokio Hotel: Leipzig stellt Strafanzeige gegen Bill Kaulitz</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">22</span>
+          <h3>UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/israel-libanon-un-kriegsverbrechen-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">UNO wirft Israel Kriegsverbrechen im Libanon vor</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">23</span>
+          <h3>Berlinale 2027: Hollywoodstar Willem Dafoe wird Jurypräsident</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/panorama/berlinale-jury-praesident-dafoe-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Berlinale 2027: Hollywoodstar Willem Dafoe wird Jurypräsident</span></a></li><li><a href="https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz-a-f2e06a80-2ba2-4388-9da9-33f43d322f33#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Berlinale 2027: Willem Dafoe übernimmt Jury-Vorsitz</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">24</span>
+          <h3>Ermittlungen wegen Anschlag: Festgenommener hatte Selbstmordattentat in Trier angekündigt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Ermittlungen-wegen-Anschlag/!6234909/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Ermittlungen wegen Anschlag: Festgenommener hatte Selbstmordattentat in Trier angekündigt</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/trier-gefahrenlage-generalstaatsanwaltschaft-ermittlungen-attentat-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Trier: Festgenommener kündigte Selbstmordattentat an</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">25</span>
+          <h3>Inflation im Euroraum fällt auf 3,7 Prozent</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Inflation im Euroraum fällt auf 3,7 Prozent</span></a></li><li><a href="https://www.faz.net/aktuell/finanzen/finanzmarkt/inflation-im-euroraum-sinkt-auf-3-7-prozent-schaltet-die-ezb-jetzt-zurueck-accg-201732940.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Niedrigerer Ölpreis: Inflation im Euroraum sinkt auf 3,7 Prozent</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">26</span>
+          <h3>USA: Gericht setzt Militärhinrichtung vorerst aus</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/video/panorama-hinrichtung-usa-hasan-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">USA: Gericht setzt Militärhinrichtung vorerst aus</span></a></li><li><a href="https://taz.de/Gericht-setzt-geplante-Hinrichtung-des-Fort-Hood-Attentaeters-aus/!6234733/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Todesstrafe in den USA: Gericht setzt Hinrichtung des Fort-Hood-Attentäters aus</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html" target="_blank" rel="noopener">Was der Produktionsstopp bei Ford für Köln und die Region bedeutet</a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html" target="_blank" rel="noopener">Reaktionen auf Ford-Produktionsstopp in Köln: &quot;Die Entscheidung von Ford ist bitter&quot;</a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1693538.html" target="_blank" rel="noopener">tagesschau 20:00 Uhr</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/ausland/kim-besuch-china-interview-experte-ballbach-100.html" target="_blank" rel="noopener">Experte: &quot;Die Zeit der Isolierung Nordkoreas ist vorbei&quot;</a></li><li><a href="https://www.zdfheute.de/panorama/aids-hiv-infizierte-virus-russland-100.html" target="_blank" rel="noopener">Warum die Zahl der HIV-Infizierten in Russland steigt</a></li><li><a href="https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html" target="_blank" rel="noopener">US-Investor Warren Buffett ist tot</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/nrw-landesregierung-fordert-ford-koeln-zu-einsatz-fuer-neue-arbeitsplaetze-auf-102.html" target="_blank" rel="noopener">Werksschließung nach fast 100 Jahren - NRW-Landesregierung fordert Ford Köln zu Einsatz für neue Arbeitsplätze auf</a></li><li><a href="https://www.deutschlandfunk.de/bundesregierung-einigt-sich-offenbar-ueber-ausgestaltung-des-spritpreisdeckels-104.html" target="_blank" rel="noopener">Medienbericht - Bundesregierung einigt sich offenbar über Ausgestaltung des Spritpreisdeckels</a></li><li><a href="https://www.deutschlandfunk.de/verband-rechtsextremismus-so-normalisiert-wie-seit-1945-nicht-mehr-108.html" target="_blank" rel="noopener">Mobile Beratung - Verband: Rechtsextremismus so normalisiert wie seit 1945 nicht mehr</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/wirtschaft/warren-buffett-ist-tot-a-8cc93965-a13d-48c9-a18f-a773fd3b943a#ref=rss" target="_blank" rel="noopener">Warren Buffett ist tot</a></li><li><a href="https://www.spiegel.de/wirtschaft/unternehmen/wie-jensen-huang-die-nvidia-aktie-immer-weiter-nach-oben-getrieben-hat-a-714f9089-fee9-4366-8977-c2f77516bbb3#ref=rss" target="_blank" rel="noopener">Wie Jensen Huang die Nvidia-Aktie immer weiter nach oben getrieben hat</a></li><li><a href="https://www.spiegel.de/wirtschaft/soziales/rente-was-der-kompromiss-zur-abschlagsfreien-rente-bedeutet-a-543041e2-5916-46fa-89df-cb51370f1502#ref=rss" target="_blank" rel="noopener">Rente: Was der Kompromiss zur abschlagsfreien Rente bedeutet</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-fragebogen-wehrdienst-bussgeld-antwortpflicht" target="_blank" rel="noopener">Bundeswehr: Tausenden droht Bußgeld wegen nicht beantworteter Wehrdienstfragebögen</a></li><li><a href="https://www.zeit.de/wirtschaft/2026-12/us-investor-warren-buffett-gestorben" target="_blank" rel="noopener">Berkshire Hathaway: US-Investor Warren Buffett ist tot</a></li><li><a href="https://www.zeit.de/news/2026-12/02/legendaerer-us-investor-warren-buffett-gestorben" target="_blank" rel="noopener">«Orakel von Omaha»: Legendärer US-Investor Warren Buffett gestorben</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/sport/bayern-hertha-dfb-pokal-urbig-pavlovic-li.3589360" target="_blank" rel="noopener">FC Bayern im DFB-Pokal: Die Schwächephase ist vorerst beendet</a></li><li><a href="https://www.sueddeutsche.de/sport/kiel-stuttgart-pokal-koeln-gladbach-ergebnisse-li.3589366" target="_blank" rel="noopener">DFB-Pokal: Kiel wirft schwache Kölner raus, Darmstadt besiegt unglückliche Gladbacher</a></li><li><a href="https://www.sueddeutsche.de/sport/bayern-hertha-pokal-einzelkritik-urbig-olise-li.3589361" target="_blank" rel="noopener">Bayern in der Einzelkritik: Urbig wankt vom Platz</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/wirtschaft/schnitzer-nennt-reform-der-rente-mit-63-eine-bankrotterklaerung-201733982.html" target="_blank" rel="noopener">Fachleute kritisieren Schwarz-Rot: Chefin der Wirtschaftsweisen: Kompromiss zur „Rente mit 63“ ist eine „Bankrotterklärung“</a></li><li><a href="https://www.faz.net/aktuell/politik/inland/einigung-in-der-rentenreform-worueber-es-noch-streit-gibt-201733720.html" target="_blank" rel="noopener">Rentenreform: Worauf sich die Koalition bei der Rente geeinigt hat – und worauf nicht</a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/rente-warum-der-kompromiss-nur-eine-halbe-sache-ist-201734234.html" target="_blank" rel="noopener">teurer Kompromiss: Eine halbe Sache rettet die Rente nicht</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/wirtschaft/article6b0f55a8741a4ef94785b76c/legendaerer-us-investor-warren-buffett-ist-tot-er-starb-im-alter-von-96-jahren.html" target="_blank" rel="noopener">Warren Buffett ist tot – er starb im Alter von 96 Jahren</a></li><li><a href="https://www.welt.de/vermischtes/article6b0f4eb939eb86163fa3295d/hollywood-star-nach-rassismus-vorwuerfen-john-wayne-flughafen-wird-umbenannt.html" target="_blank" rel="noopener">Nach Rassismus-Vorwürfen – John-Wayne-Flughafen wird umbenannt</a></li><li><a href="https://www.welt.de/vermischtes/article6b0f4f7c741a4ef94785b746/huw-edwards-doku-ueber-wegen-kinderpornografie-verurteiltem-bbc-moderator-zurueckgezogen.html" target="_blank" rel="noopener">Doku über wegen Kinderpornografie verurteiltem BBC-Moderator zurückgezogen</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Fehleranfaellige-Foerderbedarf-Diagnosen/!6227912/" target="_blank" rel="noopener">Fehleranfällige Förderbedarf-Diagnosen: Lernlücke, lebenslang</a></li><li><a href="https://taz.de/SPD-Grundsatzprogramm/!6234841/" target="_blank" rel="noopener">SPD-Grundsatzprogramm: Sozis auf Selbstfindung</a></li><li><a href="https://taz.de/Erneuerbare-und-Stromnetzausbau/!6234796/" target="_blank" rel="noopener">Erneuerbare und Stromnetzausbau: Energiegesetze sollen unter Dach und Fach sein</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.spiegel.de/wissenschaft/dengue-fieber-weltweit-auf-dem-vormarsch-38-millionen-erkrankte-zwoelfmal-so-viele-wie-noch-1990-a-afce1e6d-42fe-465e-a7d8-48d0691e3c38#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Dengue-Fieber weltweit auf dem Vormarsch: 38 Millionen Erkrankte - zwölfmal so viele wie noch 1990</span></a></li><li><a href="https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-fragebogen-wehrdienst-bussgeld-antwortpflicht" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Bundeswehr: Tausenden droht Bußgeld wegen nicht beantworteter Wehrdienstfragebögen</span></a></li><li><a href="https://www.welt.de/vermischtes/article6b0f4eb939eb86163fa3295d/hollywood-star-nach-rassismus-vorwuerfen-john-wayne-flughafen-wird-umbenannt.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Nach Rassismus-Vorwürfen – John-Wayne-Flughafen wird umbenannt</span></a></li><li><a href="https://www.zeit.de/news/2026-12/02/wohnungslosenhilfe-fordert-mehr-kaelteschutz-fuer-obdachlose" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Wohin bei Kälte?: Wohnungslosenhilfe fordert mehr Kälteschutz für Obdachlose</span></a></li><li><a href="https://www.welt.de/vermischtes/article6b0f4f7c741a4ef94785b746/huw-edwards-doku-ueber-wegen-kinderpornografie-verurteiltem-bbc-moderator-zurueckgezogen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Doku über wegen Kinderpornografie verurteiltem BBC-Moderator zurückgezogen</span></a></li><li><a href="https://www.zeit.de/news/2026-12/02/grote-will-rueckfuehrung-obdachloser-eu-buerger-erleichtern" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Freizügigkeit: Grote will Rückführung obdachloser EU-Bürger erleichtern</span></a></li><li><a href="https://www.zeit.de/news/2026-12/02/rekordschulden-setzen-kommunen-in-mv-zunehmend-unter-druck" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Kommunen in Nöte: Rekordschulden setzen Kommunen in MV zunehmend unter Druck</span></a></li><li><a href="https://www.zdfheute.de/video/heute-journal-update/vaz-wehrmann-bratzel-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;Trauerspiel mit sehr vielen Akten&quot;</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/geplante-kuerzungen-duerfen-wissenschaft-nicht-kaputtsparen-201734111.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Sorgen der Länder: „Wir dürfen Wissenschaft und Forschung nicht kaputtsparen“</span></a></li><li><a href="https://www.zeit.de/news/2026-12/01/was-geschah-am-2-dezember" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Kalenderblatt: Was geschah am 2. Dezember?</span></a></li><li><a href="https://www.tagesschau.de/tagesthemen/tt-13020.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">tagesthemen</span></a></li><li><a href="https://www.deutschlandfunk.de/verband-rechtsextremismus-so-normalisiert-wie-seit-1945-nicht-mehr-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Mobile Beratung - Verband: Rechtsextremismus so normalisiert wie seit 1945 nicht mehr</span></a></li><li><a href="https://www.deutschlandfunk.de/grimme-online-award-fuer-livestreamer-marcant-und-fuer-projekt-zu-nsdap-mitgliederkartei-der-zeit-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Essen - Grimme-Online-Award für Livestreamer &quot;Marcant&quot; und für Projekt zu NSDAP-Mitgliederkartei der &quot;Zeit&quot;</span></a></li><li><a href="https://www.deutschlandfunk.de/videospielern-stundenlang-im-internet-zuschauen-experten-warnen-vor-risiken-fuer-kinder-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Youtube, Twitch, Kick - Videospielern stundenlang im Internet zuschauen: Experten warnen vor Risiken für Kinder</span></a></li><li><a href="https://www.deutschlandfunk.de/studie-ueber-die-haelfte-der-menschen-meidet-zeitweise-bewusst-nachrichten-interesse-am-zeitgeschehe-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Info-Monitor - Studie: Über die Hälfte der Menschen meidet zeitweise bewusst Nachrichten - Interesse am Zeitgeschehen aber weiter groß</span></a></li><li><a href="https://www.deutschlandfunk.de/steinmeier-warnt-vor-schwaechung-des-oeffentlich-rechtlichen-rundfunks-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Abschiedsbesuch in Prag - Steinmeier warnt vor Schwächung des öffentlich-rechtlichen Rundfunks</span></a></li><li><a href="https://www.deutschlandfunk.de/erste-schadenersatzforderungen-nach-zeugnisskandal-in-niedersachsen-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Schulen - Erste Schadenersatzforderungen nach Zeugnisskandal in Niedersachsen</span></a></li><li><a href="https://www.deutschlandfunk.de/plattdeutsch-auf-dem-rueckzug-aber-bei-juengeren-steigt-das-interesse-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sprachforschung - Plattdeutsch auf dem Rückzug – aber bei Jüngeren steigt das Interesse</span></a></li><li><a href="https://www.deutschlandfunk.de/hessen-feiert-80-jaehriges-bestehen-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundesland - Hessen feiert 80-jähriges Bestehen</span></a></li><li><a href="https://www.deutschlandfunk.de/regierungskoalition-bewegt-sich-auf-kompromiss-zu-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Altersbezüge - Regierungskoalition bewegt sich auf Kompromiss zu</span></a></li><li><a href="https://www.deutschlandfunk.de/wuest-fordert-nach-treffen-mit-macron-engere-kooperation-der-politischen-kraefte-der-mitte-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Besuch in Paris - Wüst fordert nach Treffen mit Macron engere Kooperation der politischen Kräfte der Mitte</span></a></li><li><a href="https://www.deutschlandfunk.de/eu-kommission-sieht-zypern-bereit-zum-schengen-beitritt-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Künftig ohne Grenzkontrolle - EU-Kommission sieht Zypern bereit zum Schengen-Beitritt</span></a></li><li><a href="https://www.deutschlandfunk.de/unterhaus-billigt-vergroesserung-des-indischen-parlaments-scharfe-kritik-von-der-opposition-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Indien - Unterhaus billigt Vergrößerung des indischen Parlaments - Scharfe Kritik von der Opposition</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 02.12.2026 um 01:00 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
