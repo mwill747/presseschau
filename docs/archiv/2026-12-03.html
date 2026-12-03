@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 03.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Thursday, 03. December 2026 &middot; 06:16 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">355 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe</h3>
+          <div class="zaehler">
+            <b>7</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/deutsche-botschaft-bei-kiew-beschaedigt-merz-verurteilt-angriffe-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-faz-110683325.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Liveblog Ukrainekrieg: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Russische Drohne schlägt vor deutscher Botschaft in Kiew ein</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li><li><a href="https://www.tagesschau.de/tagesthemen/video-1694188.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Ukraine meldet mehrere Tote nach russischen Angriffen</span></a></li><li><a href="https://www.welt.de/politik/ausland/video6b106eeb406e8c051a3bdbd9/das-zeigt-die-ruchlosigkeit-mit-der-putin-vorgeht-johann-wadephul-verurteilt-angriff-auf-kiew.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Das zeigt die Ruchlosigkeit, mit der Putin vorgeht“ – Wadephul verurteilt Angriff auf Kiew</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab</span></a></li><li><a href="https://www.zdfheute.de/video/drohnenabsturz-deutsche-botschaft-ukraine-video-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Kiew: Deutsche Botschaft bei russischem Angriff beschädigt</span></a></li><li><a href="https://www.sueddeutsche.de/politik/kiew-deutsche-botschaft-einschlag-drohne-li.3589933" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Ukraine-Krieg: Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab</span></a></li><li><a href="https://taz.de/Absturz-von-russischer-Drohne/!6235271/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Absturz von russischer Drohne: Deutsche Botschaft in Kyjiw beschädigt</span></a></li><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-botschaft-li.3585810" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Krieg in der Ukraine: Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/kommentar-die-nato-darf-nicht-zum-papiertiger-werden-201738044.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Russische Angriffe: Die NATO darf nicht zum Papiertiger werden</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Todesstrafe - US-Berufungsgericht erlaubt Hinrichtung von Fort-Hood-Attentäter</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:71%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/us-berufungsgericht-erlaubt-hinrichtung-von-fort-hood-attentaeter-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Todesstrafe - US-Berufungsgericht erlaubt Hinrichtung von Fort-Hood-Attentäter</span></a></li><li><a href="https://www.zeit.de/news/2026-12/03/gericht-erlaubt-militaerhinrichtung-in-texas-wieder" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Todesstrafe: Gericht erlaubt Militärhinrichtung in Texas wieder</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-12/us-ueberblick-militaerhilfe-syrien-hinrichtung" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Der US-Überblick am Morgen: Trump genehmigt Militärhilfen für Syrien, Gericht erlaubt Hinrichtung</span></a></li><li><a href="https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-fort-hood-angreifer-gericht-erlaubt-militaerhinrichtung-in-texas-wieder-faz-19444916.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">USA unter Trump: Fort-Hood-Angreifer: Gericht erlaubt Militärhinrichtung in Texas wieder</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-erlaubnis-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">US-Gericht erlaubt Hinrichtung von Fort-Hood-Attentäter</span></a></li><li><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">USA: Militärhinrichtung in Texas kann nun doch vollzogen werden</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>DFB-Pokal: Eintracht Frankfurt nach Sieg über Borussia Dortmund im Viertelfinale, Dreierpack Younes Ebnoutalib</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:71%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/sport/fussball/dfb-pokal-eintracht-frankfurt-nach-sieg-ueber-borussia-dortmund-im-viertelfinale-dreierpack-younes-ebnoutalib-a-97660572-fdf3-4b08-8656-4502230fc41f#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">DFB-Pokal: Eintracht Frankfurt nach Sieg über Borussia Dortmund im Viertelfinale, Dreierpack Younes Ebnoutalib</span></a></li><li><a href="https://www.sportschau.de/fussball/dfbpokal/dortmund-kegelt-sich-gegen-frankfurt-selbst-raus,spielbericht-dfb-pokal-frankfurt-dortmund-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">DFB-Pokal: Dortmund kegelt sich gegen Frankfurt selbst raus</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/dfb-pokal-eintracht-frankfurt-schlaegt-borussia-dortmund-mit-5-2-201712059.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">5:2 gegen Dortmund: Eintracht Frankfurt nach spektakulärem Sieg im Pokal-Viertelfinale</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-frankfurt-dortmund-dfb-pokal-achtelfinale-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Dreierpack: Ebnoutalib schießt Frankfurt ins Viertelfinale</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal/video/eintracht-frankfurt-borussia-dortmund-achtelfinale-zusammenfassung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Frankfurt bestraft Dortmunder Nachlässigkeiten</span></a></li><li><a href="https://www.welt.de/sport/fussball/article6b1041d5901e76113b4651ad/dfb-pokal-das-ist-unbeschreiblich-frankfurt-schmeisst-dortmund-aus-dem-pokal.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Das ist unbeschreiblich“ – Frankfurt schmeißt Dortmund aus dem Pokal</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Deutsche Wurzeln - Israelischer Historiker und Antisemitismusforscher Moshe Zimmermann gestorben</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:71%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/israelischer-historiker-und-antisemitismusforscher-moshe-zimmermann-gestorben-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Deutsche Wurzeln - Israelischer Historiker und Antisemitismusforscher Moshe Zimmermann gestorben</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Israelischer Historiker Moshe Zimmermann ist tot</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/moshe-zimmermann-ist-tot-israelischer-historiker-und-netanjahu-kritiker-gestorben-accg-201739350.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Mit 82 Jahren: Israelischer Historiker Moshe Zimmermann ist tot</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b109eda406e8c051a3bdec5/israelischer-historiker-moshe-zimmermann-im-alter-von-82-jahren-gestorben.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Moshe Zimmermann im Alter von 82 Jahren gestorben</span></a></li><li><a href="https://www.spiegel.de/geschichte/moshe-zimmermann-der-mann-ohne-furcht-nachruf-a-1a5b4058-32e3-4b41-9dd7-8543dea2c1a6#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Moshe Zimmermann: Der Mann ohne Furcht (Nachruf)</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Philantrophie: Warren Buffett und die Kunst des Gebens</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/finanzen/warren-buffett-wie-der-investor-milliarden-fuer-das-wohl-der-welt-spendete-accg-201739335.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Philantrophie: Warren Buffett und die Kunst des Gebens</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Was Anleger von Warren Buffett lernen können</span></a></li><li><a href="https://www.manager-magazin.de/finanzen/geldanlage/warren-buffett-nachruf-von-hendrik-leber-abschied-vom-erfolgreichsten-investor-in-der-geschichte-a-12df8f25-8478-4459-b683-60a786bc875a#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Warren Buffett: Nachruf von Hendrik Leber – Abschied vom erfolgreichsten Investor in der Geschichte</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/warren-buffett-ein-investor-dem-rendite-und-redlichkeit-gleich-viel-galten-201736933.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Warren Buffett: Einer aus einer anderen Zeit</span></a></li><li><a href="https://www.zdfheute.de/video/warren-buffett-hochkant-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Wie Warren Buffett zur Investmentlegende wurde</span></a></li><li><a href="https://www.faz.net/aktuell/finanzen/warren-buffett-die-beruehmtesten-zitate-der-investorenlegende-accg-201736588.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Warren Buffett: Die berühmtesten Aussagen des „Orakel von Omaha“</span></a></li><li><a href="https://www.zdfheute.de/wirtschaft/warren-buffett-investor-ruhestand-boerse-aktien-tipps-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Wie Star-Investor Warren Buffett die Börse geprägt hat</span></a></li><li><a href="https://www.faz.net/aktuell/finanzen/wie-warren-buffett-zur-legende-wurde-accg-201736579.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Verstorbener Starinvestor: Wie Warren Buffett zur Legende wurde</span></a></li><li><a href="https://www.zdfheute.de/wirtschaft/warren-buffett-orakel-von-omaha-investor-berkshire-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Image des netten Opas von nebenan: Wer war Warren Buffett?</span></a></li><li><a href="https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">US-Investor Warren Buffett ist tot</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">US-Investor Buffett ist tot: Bodenständig - und sehr, sehr reich</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Trauer um Börsenlegende: US-Investor Warren Buffett ist tot</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>F.A.Z. Frühdenker: Hat Jensen Huang sicherheitsrelevante Informationen nach China abfließen lassen?</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/hat-jensen-huang-sicherheitsrelevante-informationen-an-china-gegeben-f-a-z-fruehdenker-201739250.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">F.A.Z. Frühdenker: Hat Jensen Huang sicherheitsrelevante Informationen nach China abfließen lassen?</span></a></li><li><a href="https://www.zeit.de/politik/2026-12/nvidia-chip-lieferung-geheimdienst-usa-china-nachrichtenpodcast" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Nvidia: Die Erinnerungslücken von Jensen Huang</span></a></li><li><a href="https://www.spiegel.de/politik/deutschland/news-verfassungsschutz-wappnet-sich-gegen-afd-nvidia-chef-jensen-huang-vor-senatsausschuss-kinostart-you-can-see-everything-a-b27e06b4-28f5-4fd1-b95e-08fe329300b5#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">News: Verfassungsschutz wappnet sich gegen AfD, Nvidia-Chef Jensen Huang vor Senatsausschuss, Kinostart »You Can See Everything«</span></a></li><li><a href="https://www.spiegel.de/ausland/nvidia-affaere-tim-teter-sagt-aus-druck-auf-jensen-huang-waechst-a-5bbf47f0-c1d1-45c5-bb11-d306eb5b77cf#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Nvidia-Affäre: Tim Teter sagt aus – Druck auf Jensen Huang wächst</span></a></li><li><a href="https://www.zdfheute.de/panorama/you-can-see-everything-kino-film-elizabeth-holmes-hype-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;You Can See Everything&quot;: Berechtigter Hype um US-Kinohit?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Leipzig gewinnt Neun-Tore-Spektakel in Leverkusen</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-bayer-leverkusen-rb-leipzig-spielbericht-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Leipzig gewinnt Neun-Tore-Spektakel in Leverkusen</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/dfb-pokal-rb-leipzig-gewinnt-spektakulaeres-spiel-bei-bayer-leverkusen-201712067.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">DFB-Pokal: Leipzig gewinnt Pokalkrimi gegen Leverkusen mit 5:4</span></a></li><li><a href="https://www.sportschau.de/fussball/dfbpokal/das-neunte-tor-entscheidet-nkunku-schiesst-rb-weiter,spielbericht-dfb-pokal-bayer-leverkusen-rb-leipzig-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">DFB-Pokal: Nkunku entscheidet Spektakel zwischen Leipzig und Leverkusen</span></a></li><li><a href="https://www.sueddeutsche.de/sport/dfb-pokal-achtelfinale-ergebnisse-leverkusen-leipzig-li.3589886" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">DFB-Pokal: Leipzig gewinnt Spektakel in Leverkusen mit 5:4</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>Benzin und Diesel - Kritik am geplanten Spritpreisdeckel</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/kritik-am-geplanten-spritpreisdeckel-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Benzin und Diesel - Kritik am geplanten Spritpreisdeckel</span></a></li><li><a href="https://www.tagesschau.de/tagesthemen/video-1694182.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Kabinett beschließt Spritpreisdeckel</span></a></li><li><a href="https://www.faz.net/video/bundesregierung-beschliesst-spritpreisdeckel-201738419.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Benzin und Diesel: Bundesregierung beschließt Spritpreisdeckel</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Fußball - Frankfurt, Augsburg, Leipzig und Freiburg ziehen ins Viertelfinale des DFB-Pokals ein</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/frankfurt-augsburg-leipzig-und-freiburg-ziehen-ins-viertelfinale-des-dfb-pokals-ein-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fußball - Frankfurt, Augsburg, Leipzig und Freiburg ziehen ins Viertelfinale des DFB-Pokals ein</span></a></li><li><a href="https://www.sportschau.de/regional/swr/swr-freiburg-joker-matanovic-beendet-lauterns-pokaltraeume-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">DFB-Pokal: SC Freiburg kämpft sich gegen Kaiserslautern ins Viertelfinale</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal/video/1-fc-kaiserslautern-sc-freiburg-achtelfinale-zusammenfassung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Kaiserslautern verlangt Freiburg alles ab</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Linkin Park führt Jahrescharts von Spotify in Deutschland an</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/panorama/linkin-park-spotify-jahrescharts-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Linkin Park führt Jahrescharts von Spotify in Deutschland an</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/musik-und-buehne/spotify-jahresrueckblick-linkin-park-ist-meistgestreamte-band-in-deutschland-201739000.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Spotify-Nutzer: Linkin Park wurde dieses Jahr in Deutschland am meisten gestreamt</span></a></li><li><a href="https://www.spiegel.de/kultur/musik/spotify-wrapped-deutsche-streamten-2026-linkin-park-und-alte-hits-a-d2d53233-0ab5-49fe-9746-858b7106d868#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Spotify Wrapped: Deutsche streamten 2026 Linkin Park und alte Hits</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Richterin wird für Foto mit Joan Baez entlassen – jetzt verklagt sie die Trump-Regierung</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/vermischtes/article6b10ead3901e76113b46594d/einwanderungspolitik-richterin-wird-fuer-foto-mit-joan-baez-entlassen-jetzt-verklagt-sie-die-trump-regierung.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Richterin wird für Foto mit Joan Baez entlassen – jetzt verklagt sie die Trump-Regierung</span></a></li><li><a href="https://taz.de/Justiz-in-den-USA/!6235153/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Justiz in den USA: Trump-Regierung feuert Richterin wegen Selfie mit Joan Baez</span></a></li><li><a href="https://taz.de/US-Richterin-klagt-gegen-Entlassung/!6235040/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">US-Richterin klagt gegen Entlassung: Nach Umarmung mit Joan Baez gefeuert</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Innenminister fordern schärfere Abschieberegeln für obdachlose EU-Bürger</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/tagesthemen/video-1694190.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Innenminister fordern schärfere Abschieberegeln für obdachlose EU-Bürger</span></a></li><li><a href="https://taz.de/Innenministerkonferenz-in-Hamburg/!6235074/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Innenministerkonferenz in Hamburg: Länder wollen obdachlose EU-Bürger abschieben</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Innenminister wollen leichtere Abschiebung Obdachloser</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Berlin - Merkel warnt vor Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten in Sachsen-Anhalt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/merkel-warnt-vor-wahl-des-afd-politikers-siegmund-zum-ministerpraesidenten-in-sachsen-anhalt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Berlin - Merkel warnt vor Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten in Sachsen-Anhalt</span></a></li><li><a href="https://taz.de/Ministerpraesident-in-Sachsen-Anhalt/!6234863/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Ministerpräsident in Sachsen-Anhalt: Eine Kandidatur mit Risiko</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>&quot;Deutschland 2035&quot; - SPD-Chef und Finanzminister Klingbeil stößt Debatte über Finanzpolitik der Zukunft an</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/spd-chef-und-finanzminister-klingbeil-stoesst-debatte-ueber-finanzpolitik-der-zukunft-an-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">&quot;Deutschland 2035&quot; - SPD-Chef und Finanzminister Klingbeil stößt Debatte über Finanzpolitik der Zukunft an</span></a></li><li><a href="https://www.sueddeutsche.de/politik/lars-klingbeil-deutschland-2035-rueckkehr-in-die-weltspitze-li.3589728" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Klingbeil stößt Debatte an: Deutschlands Weg zurück an die Weltspitze</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Laut Dobrindt könnten staatliche Akteure Tiefkühlschränke abgetaut haben</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/politik/deutschland/video6b10f8f0901e76113b4659b4/angriffe-auf-supermaerkte-laut-dobrindt-koennten-staatliche-akteure-tiefkuehlschraenke-abgetaut-haben.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Laut Dobrindt könnten staatliche Akteure Tiefkühlschränke abgetaut haben</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-faz-110093143.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Deutschland Liveblog: Dobrindt: Staatliche Akteure hinter Angriffen auf Supermärkte möglich</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>DFB-Pokal: Augsburg dreht das Spiel in Bochum</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sportschau.de/fussball/dfbpokal/augsburg-dreht-spiel-in-bochum,spielbericht-dfb-pokal-bochum-augsburg-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">DFB-Pokal: Augsburg dreht das Spiel in Bochum</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal/video/vfl-bochum-fc-augsburg-achtelfinale-zusammenfassung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Augsburg müht sich zum Sieg in Bochum</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>Verbot von KI für Nacktbilder: Jetzt sind die Männer dran</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Verbot von KI für Nacktbilder: Jetzt sind die Männer dran</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">EU-Gesetz: Verbot von KI für Nacktbilder tritt in Kraft</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>Fabian Hürzeler, Marco Rose und Co.: Warum sind gerade deutsche Trainer im Ausland so erfolgreich?</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/sport/fussball/fabian-huerzeler-marco-rose-und-co-warum-sind-gerade-deutsche-trainer-im-ausland-so-erfolgreich-a-62dd42c0-e905-4893-bcc0-71ae35915b1f#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Fabian Hürzeler, Marco Rose und Co.: Warum sind gerade deutsche Trainer im Ausland so erfolgreich?</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/deutsche-trainer-in-premier-league-was-rose-huerzeler-und-co-ausmacht-201733904.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Deutsche Trainer: Wie Hürzeler, Rose und Co. die englische Konkurrenz überflügeln</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Pentagon: China hat neue Waffe im Weltraum getestet</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/ausland/china-weltraum-waffe-test-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Pentagon: China hat neue Waffe im Weltraum getestet</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">China hat laut US-Verteidigungsministerium neue Waffe im All getestet</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html" target="_blank" rel="noopener">US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran</a></li><li><a href="https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html" target="_blank" rel="noopener">US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern</a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1694156.html" target="_blank" rel="noopener">tagesschau 20:00 Uhr</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/deutschland/lanz-von-angern-throm-betschka-bsw-afd-siegmund-sachsen-anhalt-100.html" target="_blank" rel="noopener">Linke: Würden CDU-Kandidaten in Sachsen-Anhalt unterstützen</a></li><li><a href="https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-knobloch-friedman-besorgt-100.html" target="_blank" rel="noopener">Knobloch und Friedman reisen nach Magdeburg</a></li><li><a href="https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-erlaubnis-100.html" target="_blank" rel="noopener">US-Gericht erlaubt Hinrichtung von Fort-Hood-Attentäter</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/bundesregierung-will-waffensysteme-fuer-den-weltraum-beschaffen-100.html" target="_blank" rel="noopener">Medienbericht - Bundesregierung will Waffensysteme für den Weltraum beschaffen</a></li><li><a href="https://www.deutschlandfunk.de/deutsche-botschaft-bei-kiew-beschaedigt-merz-verurteilt-angriffe-100.html" target="_blank" rel="noopener">Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe</a></li><li><a href="https://www.deutschlandfunk.de/nato-aussenminister-aeussern-besorgnis-wegen-entwicklung-des-ukraine-krieges-108.html" target="_blank" rel="noopener">Brüssel - NATO-Außenminister äußern Besorgnis wegen Entwicklung des Ukraine-Krieges</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-bundespolizei-chef-flog-fuer-geheim-gespraeche-nach-moskau-a-1b96a937-3f7b-4843-baf8-1410c7bfab4a#ref=rss" target="_blank" rel="noopener">Russland und die Schattenflotte: Bundespolizei-Chef flog für Geheim-Gespräche nach Moskau</a></li><li><a href="https://www.spiegel.de/politik/deutschland/news-verfassungsschutz-wappnet-sich-gegen-afd-nvidia-chef-jensen-huang-vor-senatsausschuss-kinostart-you-can-see-everything-a-b27e06b4-28f5-4fd1-b95e-08fe329300b5#ref=rss" target="_blank" rel="noopener">News: Verfassungsschutz wappnet sich gegen AfD, Nvidia-Chef Jensen Huang vor Senatsausschuss, Kinostart »You Can See Everything«</a></li><li><a href="https://www.spiegel.de/politik/deutschland/cdu-in-sachsen-anhalt-zukunft-der-cdu-steht-in-magdeburg-auf-dem-spiel-a-af131eaa-1df1-4136-a629-8dee8849fc11#ref=rss" target="_blank" rel="noopener">CDU in Sachsen-Anhalt: Zukunft der CDU steht in Magdeburg auf dem Spiel</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/news/2026-12/03/lange-in-meinem-kopf-grand-slam-frust-belastete-zverev" target="_blank" rel="noopener">Der Ruf des Unvollendeten: «Lange in meinem Kopf»: Grand-Slam-Frust belastete Zverev</a></li><li><a href="https://www.zeit.de/news/2026-12/03/sicherheitsnetz-im-winter-wie-obdachlosen-geholfen-wird" target="_blank" rel="noopener">Soziales: «Sicherheitsnetz» im Winter – wie Obdachlosen geholfen wird</a></li><li><a href="https://www.zeit.de/news/2026-12/03/achtung-es-kann-wieder-glatt-werden" target="_blank" rel="noopener">Wetter in Bayern: Achtung - es kann wieder glatt werden</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/panorama/genz-mafia-organisierte-kriminalitaet-bka-berlin-tuerkei-schutzgeld-gewalt-als-dienstleistung-daltons-li.3588325" target="_blank" rel="noopener">Organisierte Kriminalität: „Gen-Z-Mafia“ in Deutschland: Jung, brutal und skrupellos</a></li><li><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754" target="_blank" rel="noopener">USA: Militärhinrichtung in Texas kann nun doch vollzogen werden</a></li><li><a href="https://www.sueddeutsche.de/sport/dfb-pokal-achtelfinale-dortmund-bvb-eintracht-frankfurt-li.3590036" target="_blank" rel="noopener">DFB-Pokal: Ebnoutalib schießt den BVB aus dem Pokal</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/finanzen/warren-buffett-wie-der-investor-milliarden-fuer-das-wohl-der-welt-spendete-accg-201739335.html" target="_blank" rel="noopener">Philantrophie: Warren Buffett und die Kunst des Gebens</a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/warren-buffett-ein-investor-dem-rendite-und-redlichkeit-gleich-viel-galten-201736933.html" target="_blank" rel="noopener">Warren Buffett: Einer aus einer anderen Zeit</a></li><li><a href="https://www.faz.net/aktuell/finanzen/buffett-wie-der-anti-boersen-zocker-11-millionen-prozent-rendite-schaffte-201736884.html" target="_blank" rel="noopener">Die Buffett-Strategie: Elf Millionen Prozent Rendite</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/videos/video6b10f907901e76113b4659b8/sachsen-anhalt-schulze-warnt-vor-experimentierfeld-unter-afd.html" target="_blank" rel="noopener">Schulze warnt vor „Experimentierfeld“ unter AfD</a></li><li><a href="https://www.welt.de/politik/deutschland/video6b10f8f0901e76113b4659b4/angriffe-auf-supermaerkte-laut-dobrindt-koennten-staatliche-akteure-tiefkuehlschraenke-abgetaut-haben.html" target="_blank" rel="noopener">Laut Dobrindt könnten staatliche Akteure Tiefkühlschränke abgetaut haben</a></li><li><a href="https://www.welt.de/vermischtes/article6b10ead3901e76113b46594d/einwanderungspolitik-richterin-wird-fuer-foto-mit-joan-baez-entlassen-jetzt-verklagt-sie-die-trump-regierung.html" target="_blank" rel="noopener">Richterin wird für Foto mit Joan Baez entlassen – jetzt verklagt sie die Trump-Regierung</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/" target="_blank" rel="noopener">Verbot von KI für Nacktbilder: Jetzt sind die Männer dran</a></li><li><a href="https://taz.de/Ostbeauftragte-zu-Sachsen-Anhalt-Das-Schlimmste-waere-zu-resignieren/!6235039/" target="_blank" rel="noopener">Ostbeauftragte Kaiser zu Sachsen-Anhalt: „Das Schlimmste wäre, zu resignieren“</a></li><li><a href="https://taz.de/Spritpreisdeckel-Oekologische-und-oekonomische-Fehlentscheidung/!6229948/" target="_blank" rel="noopener">Spritpreisdeckel: Ein Geschenk an die Benzinlobby</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.deutschlandfunk.de/nato-aussenminister-aeussern-besorgnis-wegen-entwicklung-des-ukraine-krieges-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Brüssel - NATO-Außenminister äußern Besorgnis wegen Entwicklung des Ukraine-Krieges</span></a></li><li><a href="https://www.deutschlandfunk.de/digitaler-fahrzeugschein-kuenftig-in-der-ganzen-eu-ausreichend-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Einigung in Brüssel - Digitaler Fahrzeugschein künftig in der ganzen EU ausreichend</span></a></li><li><a href="https://www.deutschlandfunk.de/us-regierung-und-sicherheitsdienste-keine-unmittelbare-gefahr-fuer-verschluesselungen-aber-modernisi-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">KI-Warnungen - US-Regierung und Sicherheitsdienste: Keine unmittelbare Gefahr für Verschlüsselungen, aber Modernisierung dringend nötig</span></a></li><li><a href="https://www.deutschlandfunk.de/kurz-vor-dem-bundesparteitag-gericht-kippt-satzungsreform-der-gruenen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Berlin - Kurz vor dem Bundesparteitag: Gericht kippt Satzungsreform der Grünen</span></a></li><li><a href="https://www.deutschlandfunk.de/auch-senat-stimmt-fuer-veroeffentlichung-weiterer-akten-ueber-verstorbenen-sexualstraftaeter-epstein-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">USA - Auch Senat stimmt für Veröffentlichung weiterer Akten über verstorbenen Sexualstraftäter ‌Epstein</span></a></li><li><a href="https://www.deutschlandfunk.de/nvidia-chef-huang-muss-sich-anhoerung-im-senat-stellen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach Kongress - Nvidia-Chef Huang muss sich Anhörung im Senat stellen</span></a></li><li><a href="https://www.deutschlandfunk.de/innenminister-von-bund-und-laendern-beraten-in-hamburg-110.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Herbstsitzung - Innenminister von Bund und Ländern beraten in Hamburg</span></a></li><li><a href="https://www.deutschlandfunk.de/deutsche-bahn-45-millionen-mehr-pro-jahr-fuer-die-sicherheit-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Mehr Personal, mehr Bodycams - Deutsche Bahn: 45 Millionen mehr pro Jahr für die Sicherheit</span></a></li><li><a href="https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Kraftstoff - Wie der neue Spritpreisdeckel funktionieren soll</span></a></li><li><a href="https://www.deutschlandfunk.de/deutscher-ethikrat-sieht-pflege-als-pruefstein-unserer-gesellschaftspolitik-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Empfehlungen veröffentlicht - Deutscher Ethikrat sieht Pflege als &quot;Prüfstein unserer Gesellschaftspolitik&quot;</span></a></li><li><a href="https://www.spiegel.de/wirtschaft/unternehmen/matthias-doepfer-milliarden-geschenk-vom-finanzamt-podcast-a-ea4396a2-58a9-4ae3-b70b-4efbade782a9#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Matthias Döpfer: Milliarden-Geschenk vom Finanzamt - Podcast</span></a></li><li><a href="https://www.welt.de/videos/video6b10f907901e76113b4659b8/sachsen-anhalt-schulze-warnt-vor-experimentierfeld-unter-afd.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Schulze warnt vor „Experimentierfeld“ unter AfD</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1694234.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">tagesschau in 100 Sekunden</span></a></li><li><a href="https://www.deutschlandfunk.de/bundesregierung-will-waffensysteme-fuer-den-weltraum-beschaffen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Medienbericht - Bundesregierung will Waffensysteme für den Weltraum beschaffen</span></a></li><li><a href="https://www.deutschlandfunk.de/osze-beraet-ab-donnerstag-in-lugano-ueber-ukraine-krieg-und-friedensbemuehungen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Schweiz - OSZE berät ab Donnerstag in Lugano über Ukraine-Krieg und Friedensbemühungen</span></a></li><li><a href="https://www.deutschlandfunk.de/gesetzentwurf-zu-gebaeudetyp-e-ruft-geteiltes-echo-hervor-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Kabinettsbeschluss - Gesetzentwurf zu Gebäudetyp E ruft geteiltes Echo hervor</span></a></li><li><a href="https://www.deutschlandfunk.de/fast-die-haelfte-der-praxen-will-weniger-termine-fuer-kassenpatienten-anbieten-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Umfrage in Baden-Württemberg - Fast die Hälfte der Praxen will weniger Termine für Kassenpatienten anbieten</span></a></li><li><a href="https://www.deutschlandfunk.de/eu-kommission-will-keine-festen-fuellziele-mehr-fuer-gasspeicher-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Vorschlag der EU-Kommission - EU-Kommission will keine festen Füllziele mehr für Gasspeicher</span></a></li><li><a href="https://www.deutschlandfunk.de/kenia-beginnt-mit-kommerzieller-erdoelfoerderung-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Energie - Kenia beginnt mit kommerzieller Erdölförderung</span></a></li><li><a href="https://www.deutschlandfunk.de/esa-veroeffentlicht-400-terabyte-daten-unter-anderem-zu-ruhenden-schwarzen-loechern-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Milchstraße - ESA veröffentlicht 400 Terabyte Daten unter anderem zu ruhenden Schwarzen Löchern</span></a></li><li><a href="https://www.deutschlandfunk.de/nachts-gebietsweise-regen-oertlich-glatteis-6-bis-8-grad-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wetter - Nachts gebietsweise Regen, örtlich Glatteis - +6 bis -8 Grad</span></a></li><li><a href="https://www.zeit.de/news/2026-12/03/lange-in-meinem-kopf-grand-slam-frust-belastete-zverev" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Der Ruf des Unvollendeten: «Lange in meinem Kopf»: Grand-Slam-Frust belastete Zverev</span></a></li><li><a href="https://www.zeit.de/news/2026-12/03/sicherheitsnetz-im-winter-wie-obdachlosen-geholfen-wird" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Soziales: «Sicherheitsnetz» im Winter – wie Obdachlosen geholfen wird</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 03.12.2026 um 06:16 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>

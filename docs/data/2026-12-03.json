@@ -1,0 +1,4304 @@
+{
+  "stand": "2026-12-03T06:16:37.643884+01:00",
+  "stunden": 26,
+  "fehler": {},
+  "themen": [
+    {
+      "titel": "Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe",
+      "medien": [
+        "Deutschlandfunk",
+        "FAZ",
+        "Süddeutsche",
+        "Welt",
+        "ZDFheute",
+        "tagesschau",
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe",
+          "link": "https://www.deutschlandfunk.de/deutsche-botschaft-bei-kiew-beschaedigt-merz-verurteilt-angriffe-100.html"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Liveblog Ukrainekrieg: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+          "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-faz-110683325.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Aktuelles zum Krieg in der Ukraine",
+          "link": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "Ukraine meldet mehrere Tote nach russischen Angriffen",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1694188.html"
+        },
+        {
+          "quelle": "Welt",
+          "titel": "„Das zeigt die Ruchlosigkeit, mit der Putin vorgeht“ – Wadephul verurteilt Angriff auf Kiew",
+          "link": "https://www.welt.de/politik/ausland/video6b106eeb406e8c051a3bdbd9/das-zeigt-die-ruchlosigkeit-mit-der-putin-vorgeht-johann-wadephul-verurteilt-angriff-auf-kiew.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
+          "link": "https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Kiew: Deutsche Botschaft bei russischem Angriff beschädigt",
+          "link": "https://www.zdfheute.de/video/drohnenabsturz-deutsche-botschaft-ukraine-video-100.html"
+        },
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Ukraine-Krieg: Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
+          "link": "https://www.sueddeutsche.de/politik/kiew-deutsche-botschaft-einschlag-drohne-li.3589933"
+        },
+        {
+          "quelle": "taz",
+          "titel": "Absturz von russischer Drohne: Deutsche Botschaft in Kyjiw beschädigt",
+          "link": "https://taz.de/Absturz-von-russischer-Drohne/!6235271/"
+        },
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Krieg in der Ukraine: Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
+          "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-botschaft-li.3585810"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Russische Angriffe: Die NATO darf nicht zum Papiertiger werden",
+          "link": "https://www.faz.net/aktuell/politik/ausland/kommentar-die-nato-darf-nicht-zum-papiertiger-werden-201738044.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Todesstrafe - US-Berufungsgericht erlaubt Hinrichtung von Fort-Hood-Attentäter",
+      "medien": [
+        "Deutschlandfunk",
+        "FAZ",
+        "Süddeutsche",
+        "ZDFheute",
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Todesstrafe - US-Berufungsgericht erlaubt Hinrichtung von Fort-Hood-Attentäter",
+          "link": "https://www.deutschlandfunk.de/us-berufungsgericht-erlaubt-hinrichtung-von-fort-hood-attentaeter-106.html"
+        },
+        {
+          "quelle": "Zeit Online",
+          "titel": "Todesstrafe: Gericht erlaubt Militärhinrichtung in Texas wieder",
+          "link": "https://www.zeit.de/news/2026-12/03/gericht-erlaubt-militaerhinrichtung-in-texas-wieder"
+        },
+        {
+          "quelle": "Zeit Online",
+          "titel": "Der US-Überblick am Morgen: Trump genehmigt Militärhilfen für Syrien, Gericht erlaubt Hinrichtung",
+          "link": "https://www.zeit.de/politik/ausland/2026-12/us-ueberblick-militaerhilfe-syrien-hinrichtung"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "USA unter Trump: Fort-Hood-Angreifer: Gericht erlaubt Militärhinrichtung in Texas wieder",
+          "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-fort-hood-angreifer-gericht-erlaubt-militaerhinrichtung-in-texas-wieder-faz-19444916.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "US-Gericht erlaubt Hinrichtung von Fort-Hood-Attentäter",
+          "link": "https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-erlaubnis-100.html"
+        },
+        {
+          "quelle": "Süddeutsche",
+          "titel": "USA: Militärhinrichtung in Texas kann nun doch vollzogen werden",
+          "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754"
+        }
+      ]
+    },
+    {
+      "titel": "DFB-Pokal: Eintracht Frankfurt nach Sieg über Borussia Dortmund im Viertelfinale, Dreierpack Younes Ebnoutalib",
+      "medien": [
+        "FAZ",
+        "Spiegel",
+        "Welt",
+        "ZDFheute",
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "DFB-Pokal: Eintracht Frankfurt nach Sieg über Borussia Dortmund im Viertelfinale, Dreierpack Younes Ebnoutalib",
+          "link": "https://www.spiegel.de/sport/fussball/dfb-pokal-eintracht-frankfurt-nach-sieg-ueber-borussia-dortmund-im-viertelfinale-dreierpack-younes-ebnoutalib-a-97660572-fdf3-4b08-8656-4502230fc41f#ref=rss"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "DFB-Pokal: Dortmund kegelt sich gegen Frankfurt selbst raus",
+          "link": "https://www.sportschau.de/fussball/dfbpokal/dortmund-kegelt-sich-gegen-frankfurt-selbst-raus,spielbericht-dfb-pokal-frankfurt-dortmund-100.html"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "5:2 gegen Dortmund: Eintracht Frankfurt nach spektakulärem Sieg im Pokal-Viertelfinale",
+          "link": "https://www.faz.net/aktuell/sport/fussball/dfb-pokal-eintracht-frankfurt-schlaegt-borussia-dortmund-mit-5-2-201712059.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Dreierpack: Ebnoutalib schießt Frankfurt ins Viertelfinale",
+          "link": "https://www.zdfheute.de/sport/fussball-frankfurt-dortmund-dfb-pokal-achtelfinale-100.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Frankfurt bestraft Dortmunder Nachlässigkeiten",
+          "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/eintracht-frankfurt-borussia-dortmund-achtelfinale-zusammenfassung-100.html"
+        },
+        {
+          "quelle": "Welt",
+          "titel": "„Das ist unbeschreiblich“ – Frankfurt schmeißt Dortmund aus dem Pokal",
+          "link": "https://www.welt.de/sport/fussball/article6b1041d5901e76113b4651ad/dfb-pokal-das-ist-unbeschreiblich-frankfurt-schmeisst-dortmund-aus-dem-pokal.html"
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche Wurzeln - Israelischer Historiker und Antisemitismusforscher Moshe Zimmermann gestorben",
+      "medien": [
+        "Deutschlandfunk",
+        "FAZ",
+        "Spiegel",
+        "Welt",
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Deutsche Wurzeln - Israelischer Historiker und Antisemitismusforscher Moshe Zimmermann gestorben",
+          "link": "https://www.deutschlandfunk.de/israelischer-historiker-und-antisemitismusforscher-moshe-zimmermann-gestorben-104.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "Israelischer Historiker Moshe Zimmermann ist tot",
+          "link": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Mit 82 Jahren: Israelischer Historiker Moshe Zimmermann ist tot",
+          "link": "https://www.faz.net/aktuell/feuilleton/moshe-zimmermann-ist-tot-israelischer-historiker-und-netanjahu-kritiker-gestorben-accg-201739350.html"
+        },
+        {
+          "quelle": "Welt",
+          "titel": "Moshe Zimmermann im Alter von 82 Jahren gestorben",
+          "link": "https://www.welt.de/politik/ausland/article6b109eda406e8c051a3bdec5/israelischer-historiker-moshe-zimmermann-im-alter-von-82-jahren-gestorben.html"
+        },
+        {
+          "quelle": "Spiegel",
+          "titel": "Moshe Zimmermann: Der Mann ohne Furcht (Nachruf)",
+          "link": "https://www.spiegel.de/geschichte/moshe-zimmermann-der-mann-ohne-furcht-nachruf-a-1a5b4058-32e3-4b41-9dd7-8543dea2c1a6#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Philantrophie: Warren Buffett und die Kunst des Gebens",
+      "medien": [
+        "FAZ",
+        "Spiegel",
+        "ZDFheute",
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Philantrophie: Warren Buffett und die Kunst des Gebens",
+          "link": "https://www.faz.net/aktuell/finanzen/warren-buffett-wie-der-investor-milliarden-fuer-das-wohl-der-welt-spendete-accg-201739335.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "Was Anleger von Warren Buffett lernen können",
+          "link": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html"
+        },
+        {
+          "quelle": "Spiegel",
+          "titel": "Warren Buffett: Nachruf von Hendrik Leber – Abschied vom erfolgreichsten Investor in der Geschichte",
+          "link": "https://www.manager-magazin.de/finanzen/geldanlage/warren-buffett-nachruf-von-hendrik-leber-abschied-vom-erfolgreichsten-investor-in-der-geschichte-a-12df8f25-8478-4459-b683-60a786bc875a#ref=rss"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Warren Buffett: Einer aus einer anderen Zeit",
+          "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/warren-buffett-ein-investor-dem-rendite-und-redlichkeit-gleich-viel-galten-201736933.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Wie Warren Buffett zur Investmentlegende wurde",
+          "link": "https://www.zdfheute.de/video/warren-buffett-hochkant-100.html"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Warren Buffett: Die berühmtesten Aussagen des „Orakel von Omaha“",
+          "link": "https://www.faz.net/aktuell/finanzen/warren-buffett-die-beruehmtesten-zitate-der-investorenlegende-accg-201736588.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Wie Star-Investor Warren Buffett die Börse geprägt hat",
+          "link": "https://www.zdfheute.de/wirtschaft/warren-buffett-investor-ruhestand-boerse-aktien-tipps-100.html"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Verstorbener Starinvestor: Wie Warren Buffett zur Legende wurde",
+          "link": "https://www.faz.net/aktuell/finanzen/wie-warren-buffett-zur-legende-wurde-accg-201736579.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Image des netten Opas von nebenan: Wer war Warren Buffett?",
+          "link": "https://www.zdfheute.de/wirtschaft/warren-buffett-orakel-von-omaha-investor-berkshire-100.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "US-Investor Warren Buffett ist tot",
+          "link": "https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "US-Investor Buffett ist tot: Bodenständig - und sehr, sehr reich",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
+          "link": "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "F.A.Z. Frühdenker: Hat Jensen Huang sicherheitsrelevante Informationen nach China abfließen lassen?",
+      "medien": [
+        "FAZ",
+        "Spiegel",
+        "ZDFheute",
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "F.A.Z. Frühdenker: Hat Jensen Huang sicherheitsrelevante Informationen nach China abfließen lassen?",
+          "link": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/hat-jensen-huang-sicherheitsrelevante-informationen-an-china-gegeben-f-a-z-fruehdenker-201739250.html"
+        },
+        {
+          "quelle": "Zeit Online",
+          "titel": "Nvidia: Die Erinnerungslücken von Jensen Huang",
+          "link": "https://www.zeit.de/politik/2026-12/nvidia-chip-lieferung-geheimdienst-usa-china-nachrichtenpodcast"
+        },
+        {
+          "quelle": "Spiegel",
+          "titel": "News: Verfassungsschutz wappnet sich gegen AfD, Nvidia-Chef Jensen Huang vor Senatsausschuss, Kinostart »You Can See Everything«",
+          "link": "https://www.spiegel.de/politik/deutschland/news-verfassungsschutz-wappnet-sich-gegen-afd-nvidia-chef-jensen-huang-vor-senatsausschuss-kinostart-you-can-see-everything-a-b27e06b4-28f5-4fd1-b95e-08fe329300b5#ref=rss"
+        },
+        {
+          "quelle": "Spiegel",
+          "titel": "Nvidia-Affäre: Tim Teter sagt aus – Druck auf Jensen Huang wächst",
+          "link": "https://www.spiegel.de/ausland/nvidia-affaere-tim-teter-sagt-aus-druck-auf-jensen-huang-waechst-a-5bbf47f0-c1d1-45c5-bb11-d306eb5b77cf#ref=rss"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "\"You Can See Everything\": Berechtigter Hype um US-Kinohit?",
+          "link": "https://www.zdfheute.de/panorama/you-can-see-everything-kino-film-elizabeth-holmes-hype-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Leipzig gewinnt Neun-Tore-Spektakel in Leverkusen",
+      "medien": [
+        "FAZ",
+        "Süddeutsche",
+        "ZDFheute",
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Leipzig gewinnt Neun-Tore-Spektakel in Leverkusen",
+          "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-bayer-leverkusen-rb-leipzig-spielbericht-100.html"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "DFB-Pokal: Leipzig gewinnt Pokalkrimi gegen Leverkusen mit 5:4",
+          "link": "https://www.faz.net/aktuell/sport/fussball/dfb-pokal-rb-leipzig-gewinnt-spektakulaeres-spiel-bei-bayer-leverkusen-201712067.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "DFB-Pokal: Nkunku entscheidet Spektakel zwischen Leipzig und Leverkusen",
+          "link": "https://www.sportschau.de/fussball/dfbpokal/das-neunte-tor-entscheidet-nkunku-schiesst-rb-weiter,spielbericht-dfb-pokal-bayer-leverkusen-rb-leipzig-100.html"
+        },
+        {
+          "quelle": "Süddeutsche",
+          "titel": "DFB-Pokal: Leipzig gewinnt Spektakel in Leverkusen mit 5:4",
+          "link": "https://www.sueddeutsche.de/sport/dfb-pokal-achtelfinale-ergebnisse-leverkusen-leipzig-li.3589886"
+        }
+      ]
+    },
+    {
+      "titel": "Benzin und Diesel - Kritik am geplanten Spritpreisdeckel",
+      "medien": [
+        "Deutschlandfunk",
+        "FAZ",
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Benzin und Diesel - Kritik am geplanten Spritpreisdeckel",
+          "link": "https://www.deutschlandfunk.de/kritik-am-geplanten-spritpreisdeckel-102.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "Kabinett beschließt Spritpreisdeckel",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1694182.html"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Benzin und Diesel: Bundesregierung beschließt Spritpreisdeckel",
+          "link": "https://www.faz.net/video/bundesregierung-beschliesst-spritpreisdeckel-201738419.html"
+        }
+      ]
+    },
+    {
+      "titel": "Fußball - Frankfurt, Augsburg, Leipzig und Freiburg ziehen ins Viertelfinale des DFB-Pokals ein",
+      "medien": [
+        "Deutschlandfunk",
+        "ZDFheute",
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Fußball - Frankfurt, Augsburg, Leipzig und Freiburg ziehen ins Viertelfinale des DFB-Pokals ein",
+          "link": "https://www.deutschlandfunk.de/frankfurt-augsburg-leipzig-und-freiburg-ziehen-ins-viertelfinale-des-dfb-pokals-ein-106.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "DFB-Pokal: SC Freiburg kämpft sich gegen Kaiserslautern ins Viertelfinale",
+          "link": "https://www.sportschau.de/regional/swr/swr-freiburg-joker-matanovic-beendet-lauterns-pokaltraeume-100.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Kaiserslautern verlangt Freiburg alles ab",
+          "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/1-fc-kaiserslautern-sc-freiburg-achtelfinale-zusammenfassung-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Linkin Park führt Jahrescharts von Spotify in Deutschland an",
+      "medien": [
+        "FAZ",
+        "Spiegel",
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Linkin Park führt Jahrescharts von Spotify in Deutschland an",
+          "link": "https://www.zdfheute.de/panorama/linkin-park-spotify-jahrescharts-100.html"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Spotify-Nutzer: Linkin Park wurde dieses Jahr in Deutschland am meisten gestreamt",
+          "link": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/spotify-jahresrueckblick-linkin-park-ist-meistgestreamte-band-in-deutschland-201739000.html"
+        },
+        {
+          "quelle": "Spiegel",
+          "titel": "Spotify Wrapped: Deutsche streamten 2026 Linkin Park und alte Hits",
+          "link": "https://www.spiegel.de/kultur/musik/spotify-wrapped-deutsche-streamten-2026-linkin-park-und-alte-hits-a-d2d53233-0ab5-49fe-9746-858b7106d868#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Richterin wird für Foto mit Joan Baez entlassen – jetzt verklagt sie die Trump-Regierung",
+      "medien": [
+        "Welt",
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Richterin wird für Foto mit Joan Baez entlassen – jetzt verklagt sie die Trump-Regierung",
+          "link": "https://www.welt.de/vermischtes/article6b10ead3901e76113b46594d/einwanderungspolitik-richterin-wird-fuer-foto-mit-joan-baez-entlassen-jetzt-verklagt-sie-die-trump-regierung.html"
+        },
+        {
+          "quelle": "taz",
+          "titel": "Justiz in den USA: Trump-Regierung feuert Richterin wegen Selfie mit Joan Baez",
+          "link": "https://taz.de/Justiz-in-den-USA/!6235153/"
+        },
+        {
+          "quelle": "taz",
+          "titel": "US-Richterin klagt gegen Entlassung: Nach Umarmung mit Joan Baez gefeuert",
+          "link": "https://taz.de/US-Richterin-klagt-gegen-Entlassung/!6235040/"
+        }
+      ]
+    },
+    {
+      "titel": "Innenminister fordern schärfere Abschieberegeln für obdachlose EU-Bürger",
+      "medien": [
+        "tagesschau",
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Innenminister fordern schärfere Abschieberegeln für obdachlose EU-Bürger",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1694190.html"
+        },
+        {
+          "quelle": "taz",
+          "titel": "Innenministerkonferenz in Hamburg: Länder wollen obdachlose EU-Bürger abschieben",
+          "link": "https://taz.de/Innenministerkonferenz-in-Hamburg/!6235074/"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "Innenminister wollen leichtere Abschiebung Obdachloser",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Berlin - Merkel warnt vor Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten in Sachsen-Anhalt",
+      "medien": [
+        "Deutschlandfunk",
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Berlin - Merkel warnt vor Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten in Sachsen-Anhalt",
+          "link": "https://www.deutschlandfunk.de/merkel-warnt-vor-wahl-des-afd-politikers-siegmund-zum-ministerpraesidenten-in-sachsen-anhalt-100.html"
+        },
+        {
+          "quelle": "taz",
+          "titel": "Ministerpräsident in Sachsen-Anhalt: Eine Kandidatur mit Risiko",
+          "link": "https://taz.de/Ministerpraesident-in-Sachsen-Anhalt/!6234863/"
+        }
+      ]
+    },
+    {
+      "titel": "\"Deutschland 2035\" - SPD-Chef und Finanzminister Klingbeil stößt Debatte über Finanzpolitik der Zukunft an",
+      "medien": [
+        "Deutschlandfunk",
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "\"Deutschland 2035\" - SPD-Chef und Finanzminister Klingbeil stößt Debatte über Finanzpolitik der Zukunft an",
+          "link": "https://www.deutschlandfunk.de/spd-chef-und-finanzminister-klingbeil-stoesst-debatte-ueber-finanzpolitik-der-zukunft-an-106.html"
+        },
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Klingbeil stößt Debatte an: Deutschlands Weg zurück an die Weltspitze",
+          "link": "https://www.sueddeutsche.de/politik/lars-klingbeil-deutschland-2035-rueckkehr-in-die-weltspitze-li.3589728"
+        }
+      ]
+    },
+    {
+      "titel": "Laut Dobrindt könnten staatliche Akteure Tiefkühlschränke abgetaut haben",
+      "medien": [
+        "FAZ",
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Laut Dobrindt könnten staatliche Akteure Tiefkühlschränke abgetaut haben",
+          "link": "https://www.welt.de/politik/deutschland/video6b10f8f0901e76113b4659b4/angriffe-auf-supermaerkte-laut-dobrindt-koennten-staatliche-akteure-tiefkuehlschraenke-abgetaut-haben.html"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Deutschland Liveblog: Dobrindt: Staatliche Akteure hinter Angriffen auf Supermärkte möglich",
+          "link": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-dobrindt-staatliche-akteure-hinter-angriffen-auf-supermaerkte-moeglich-faz-110093143.html"
+        }
+      ]
+    },
+    {
+      "titel": "DFB-Pokal: Augsburg dreht das Spiel in Bochum",
+      "medien": [
+        "ZDFheute",
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "DFB-Pokal: Augsburg dreht das Spiel in Bochum",
+          "link": "https://www.sportschau.de/fussball/dfbpokal/augsburg-dreht-spiel-in-bochum,spielbericht-dfb-pokal-bochum-augsburg-100.html"
+        },
+        {
+          "quelle": "ZDFheute",
+          "titel": "Augsburg müht sich zum Sieg in Bochum",
+          "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/vfl-bochum-fc-augsburg-achtelfinale-zusammenfassung-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Verbot von KI für Nacktbilder: Jetzt sind die Männer dran",
+      "medien": [
+        "tagesschau",
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Verbot von KI für Nacktbilder: Jetzt sind die Männer dran",
+          "link": "https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "EU-Gesetz: Verbot von KI für Nacktbilder tritt in Kraft",
+          "link": "https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Fabian Hürzeler, Marco Rose und Co.: Warum sind gerade deutsche Trainer im Ausland so erfolgreich?",
+      "medien": [
+        "FAZ",
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Fabian Hürzeler, Marco Rose und Co.: Warum sind gerade deutsche Trainer im Ausland so erfolgreich?",
+          "link": "https://www.spiegel.de/sport/fussball/fabian-huerzeler-marco-rose-und-co-warum-sind-gerade-deutsche-trainer-im-ausland-so-erfolgreich-a-62dd42c0-e905-4893-bcc0-71ae35915b1f#ref=rss"
+        },
+        {
+          "quelle": "FAZ",
+          "titel": "Deutsche Trainer: Wie Hürzeler, Rose und Co. die englische Konkurrenz überflügeln",
+          "link": "https://www.faz.net/aktuell/sport/fussball/deutsche-trainer-in-premier-league-was-rose-huerzeler-und-co-ausmacht-201733904.html"
+        }
+      ]
+    },
+    {
+      "titel": "Pentagon: China hat neue Waffe im Weltraum getestet",
+      "medien": [
+        "ZDFheute",
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Pentagon: China hat neue Waffe im Weltraum getestet",
+          "link": "https://www.zdfheute.de/politik/ausland/china-weltraum-waffe-test-100.html"
+        },
+        {
+          "quelle": "tagesschau",
+          "titel": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
+          "link": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Entdecken Sie das ZDF-Nachrichtenstudio",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Entdecken Sie das ZDF-Nachrichtenstudio",
+          "link": "https://3d.zdf.de/nachrichten-studio-design/"
+        }
+      ]
+    },
+    {
+      "titel": "Aktuelle Pressemitteilungen des ZDF",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Aktuelle Pressemitteilungen des ZDF",
+          "link": "https://presseportal.zdf.de/pressemitteilungen/"
+        }
+      ]
+    },
+    {
+      "titel": "Brüssel - NATO-Außenminister äußern Besorgnis wegen Entwicklung des Ukraine-Krieges",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Brüssel - NATO-Außenminister äußern Besorgnis wegen Entwicklung des Ukraine-Krieges",
+          "link": "https://www.deutschlandfunk.de/nato-aussenminister-aeussern-besorgnis-wegen-entwicklung-des-ukraine-krieges-108.html"
+        }
+      ]
+    },
+    {
+      "titel": "Einigung in Brüssel - Digitaler Fahrzeugschein künftig in der ganzen EU ausreichend",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Einigung in Brüssel - Digitaler Fahrzeugschein künftig in der ganzen EU ausreichend",
+          "link": "https://www.deutschlandfunk.de/digitaler-fahrzeugschein-kuenftig-in-der-ganzen-eu-ausreichend-102.html"
+        }
+      ]
+    },
+    {
+      "titel": "KI-Warnungen - US-Regierung und Sicherheitsdienste: Keine unmittelbare Gefahr für Verschlüsselungen, aber Modernisierung dringend nötig",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "KI-Warnungen - US-Regierung und Sicherheitsdienste: Keine unmittelbare Gefahr für Verschlüsselungen, aber Modernisierung dringend nötig",
+          "link": "https://www.deutschlandfunk.de/us-regierung-und-sicherheitsdienste-keine-unmittelbare-gefahr-fuer-verschluesselungen-aber-modernisi-104.html"
+        }
+      ]
+    },
+    {
+      "titel": "Berlin - Kurz vor dem Bundesparteitag: Gericht kippt Satzungsreform der Grünen",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Berlin - Kurz vor dem Bundesparteitag: Gericht kippt Satzungsreform der Grünen",
+          "link": "https://www.deutschlandfunk.de/kurz-vor-dem-bundesparteitag-gericht-kippt-satzungsreform-der-gruenen-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "USA - Auch Senat stimmt für Veröffentlichung weiterer Akten über verstorbenen Sexualstraftäter ‌Epstein",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "USA - Auch Senat stimmt für Veröffentlichung weiterer Akten über verstorbenen Sexualstraftäter ‌Epstein",
+          "link": "https://www.deutschlandfunk.de/auch-senat-stimmt-fuer-veroeffentlichung-weiterer-akten-ueber-verstorbenen-sexualstraftaeter-epstein-104.html"
+        }
+      ]
+    },
+    {
+      "titel": "Nach Kongress - Nvidia-Chef Huang muss sich Anhörung im Senat stellen",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Nach Kongress - Nvidia-Chef Huang muss sich Anhörung im Senat stellen",
+          "link": "https://www.deutschlandfunk.de/nvidia-chef-huang-muss-sich-anhoerung-im-senat-stellen-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Herbstsitzung - Innenminister von Bund und Ländern beraten in Hamburg",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Herbstsitzung - Innenminister von Bund und Ländern beraten in Hamburg",
+          "link": "https://www.deutschlandfunk.de/innenminister-von-bund-und-laendern-beraten-in-hamburg-110.html"
+        }
+      ]
+    },
+    {
+      "titel": "Mehr Personal, mehr Bodycams - Deutsche Bahn: 45 Millionen mehr pro Jahr für die Sicherheit",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Mehr Personal, mehr Bodycams - Deutsche Bahn: 45 Millionen mehr pro Jahr für die Sicherheit",
+          "link": "https://www.deutschlandfunk.de/deutsche-bahn-45-millionen-mehr-pro-jahr-fuer-die-sicherheit-106.html"
+        }
+      ]
+    },
+    {
+      "titel": "Kraftstoff - Wie der neue Spritpreisdeckel funktionieren soll",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Kraftstoff - Wie der neue Spritpreisdeckel funktionieren soll",
+          "link": "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-102.html"
+        }
+      ]
+    },
+    {
+      "titel": "Empfehlungen veröffentlicht - Deutscher Ethikrat sieht Pflege als \"Prüfstein unserer Gesellschaftspolitik\"",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Empfehlungen veröffentlicht - Deutscher Ethikrat sieht Pflege als \"Prüfstein unserer Gesellschaftspolitik\"",
+          "link": "https://www.deutschlandfunk.de/deutscher-ethikrat-sieht-pflege-als-pruefstein-unserer-gesellschaftspolitik-102.html"
+        }
+      ]
+    },
+    {
+      "titel": "Matthias Döpfer: Milliarden-Geschenk vom Finanzamt - Podcast",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Matthias Döpfer: Milliarden-Geschenk vom Finanzamt - Podcast",
+          "link": "https://www.spiegel.de/wirtschaft/unternehmen/matthias-doepfer-milliarden-geschenk-vom-finanzamt-podcast-a-ea4396a2-58a9-4ae3-b70b-4efbade782a9#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Schulze warnt vor „Experimentierfeld“ unter AfD",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Schulze warnt vor „Experimentierfeld“ unter AfD",
+          "link": "https://www.welt.de/videos/video6b10f907901e76113b4659b8/sachsen-anhalt-schulze-warnt-vor-experimentierfeld-unter-afd.html"
+        }
+      ]
+    },
+    {
+      "titel": "tagesschau in 100 Sekunden",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "tagesschau in 100 Sekunden",
+          "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1694234.html"
+        }
+      ]
+    },
+    {
+      "titel": "Medienbericht - Bundesregierung will Waffensysteme für den Weltraum beschaffen",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Medienbericht - Bundesregierung will Waffensysteme für den Weltraum beschaffen",
+          "link": "https://www.deutschlandfunk.de/bundesregierung-will-waffensysteme-fuer-den-weltraum-beschaffen-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Schweiz - OSZE berät ab Donnerstag in Lugano über Ukraine-Krieg und Friedensbemühungen",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Schweiz - OSZE berät ab Donnerstag in Lugano über Ukraine-Krieg und Friedensbemühungen",
+          "link": "https://www.deutschlandfunk.de/osze-beraet-ab-donnerstag-in-lugano-ueber-ukraine-krieg-und-friedensbemuehungen-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Kabinettsbeschluss - Gesetzentwurf zu Gebäudetyp E ruft geteiltes Echo hervor",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Kabinettsbeschluss - Gesetzentwurf zu Gebäudetyp E ruft geteiltes Echo hervor",
+          "link": "https://www.deutschlandfunk.de/gesetzentwurf-zu-gebaeudetyp-e-ruft-geteiltes-echo-hervor-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Umfrage in Baden-Württemberg - Fast die Hälfte der Praxen will weniger Termine für Kassenpatienten anbieten",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Umfrage in Baden-Württemberg - Fast die Hälfte der Praxen will weniger Termine für Kassenpatienten anbieten",
+          "link": "https://www.deutschlandfunk.de/fast-die-haelfte-der-praxen-will-weniger-termine-fuer-kassenpatienten-anbieten-104.html"
+        }
+      ]
+    },
+    {
+      "titel": "Vorschlag der EU-Kommission - EU-Kommission will keine festen Füllziele mehr für Gasspeicher",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Vorschlag der EU-Kommission - EU-Kommission will keine festen Füllziele mehr für Gasspeicher",
+          "link": "https://www.deutschlandfunk.de/eu-kommission-will-keine-festen-fuellziele-mehr-fuer-gasspeicher-106.html"
+        }
+      ]
+    },
+    {
+      "titel": "Energie - Kenia beginnt mit kommerzieller Erdölförderung",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Energie - Kenia beginnt mit kommerzieller Erdölförderung",
+          "link": "https://www.deutschlandfunk.de/kenia-beginnt-mit-kommerzieller-erdoelfoerderung-106.html"
+        }
+      ]
+    },
+    {
+      "titel": "Milchstraße - ESA veröffentlicht 400 Terabyte Daten unter anderem zu ruhenden Schwarzen Löchern",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Milchstraße - ESA veröffentlicht 400 Terabyte Daten unter anderem zu ruhenden Schwarzen Löchern",
+          "link": "https://www.deutschlandfunk.de/esa-veroeffentlicht-400-terabyte-daten-unter-anderem-zu-ruhenden-schwarzen-loechern-106.html"
+        }
+      ]
+    },
+    {
+      "titel": "Wetter - Nachts gebietsweise Regen, örtlich Glatteis - +6 bis -8 Grad",
+      "medien": [
+        "Deutschlandfunk"
+      ],
+      "artikel": [
+        {
+          "quelle": "Deutschlandfunk",
+          "titel": "Wetter - Nachts gebietsweise Regen, örtlich Glatteis - +6 bis -8 Grad",
+          "link": "https://www.deutschlandfunk.de/nachts-gebietsweise-regen-oertlich-glatteis-6-bis-8-grad-102.html"
+        }
+      ]
+    },
+    {
+      "titel": "Der Ruf des Unvollendeten: «Lange in meinem Kopf»: Grand-Slam-Frust belastete Zverev",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Der Ruf des Unvollendeten: «Lange in meinem Kopf»: Grand-Slam-Frust belastete Zverev",
+          "link": "https://www.zeit.de/news/2026-12/03/lange-in-meinem-kopf-grand-slam-frust-belastete-zverev"
+        }
+      ]
+    },
+    {
+      "titel": "Soziales: «Sicherheitsnetz» im Winter – wie Obdachlosen geholfen wird",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Soziales: «Sicherheitsnetz» im Winter – wie Obdachlosen geholfen wird",
+          "link": "https://www.zeit.de/news/2026-12/03/sicherheitsnetz-im-winter-wie-obdachlosen-geholfen-wird"
+        }
+      ]
+    },
+    {
+      "titel": "Wetter in Bayern: Achtung - es kann wieder glatt werden",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Wetter in Bayern: Achtung - es kann wieder glatt werden",
+          "link": "https://www.zeit.de/news/2026-12/03/achtung-es-kann-wieder-glatt-werden"
+        }
+      ]
+    },
+    {
+      "titel": "Afrikanische Artenvielfalt: Mehr als 900 neue Arten in Ostafrika entdeckt",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Afrikanische Artenvielfalt: Mehr als 900 neue Arten in Ostafrika entdeckt",
+          "link": "https://www.zeit.de/news/2026-12/03/mehr-als-900-neue-arten-in-ostafrika-entdeckt"
+        }
+      ]
+    },
+    {
+      "titel": "Tipps für den sicheren Heimweg bei Dunkelheit",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Tipps für den sicheren Heimweg bei Dunkelheit",
+          "link": "https://www.zdfheute.de/ratgeber/sicherheit-heimweg-dunkelheit-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Nachhaltige Entsorgung: Wo sind Millionen Batterien? UN sehen Risiken und Potenzial",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Nachhaltige Entsorgung: Wo sind Millionen Batterien? UN sehen Risiken und Potenzial",
+          "link": "https://www.zeit.de/news/2026-12/03/wo-sind-millionen-batterien-un-sehen-risiken-und-potenzial"
+        }
+      ]
+    },
+    {
+      "titel": "Elbvertiefung: Der tägliche Newsletter aus Hamburg: Ist Kupfer sexy?",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Elbvertiefung: Der tägliche Newsletter aus Hamburg: Ist Kupfer sexy?",
+          "link": "https://www.zeit.de/hamburg/2026-12/elbvertiefung-03-12-2026"
+        }
+      ]
+    },
+    {
+      "titel": "BKA warnt vor türkischer Mafia in Deutschland",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "BKA warnt vor türkischer Mafia in Deutschland",
+          "link": "https://www.tagesschau.de/investigativ/ndr-wdr/organisierte-kriminalitaet-warnung-bka-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Notfälle: Suizidzahlen steigen – Prävention kann Leben retten",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Notfälle: Suizidzahlen steigen – Prävention kann Leben retten",
+          "link": "https://www.zeit.de/news/2026-12/03/suizidzahlen-steigen-praevention-kann-leben-retten"
+        }
+      ]
+    },
+    {
+      "titel": "Organisierte Kriminalität: „Gen-Z-Mafia“ in Deutschland: Jung, brutal und skrupellos",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Organisierte Kriminalität: „Gen-Z-Mafia“ in Deutschland: Jung, brutal und skrupellos",
+          "link": "https://www.sueddeutsche.de/panorama/genz-mafia-organisierte-kriminalitaet-bka-berlin-tuerkei-schutzgeld-gewalt-als-dienstleistung-daltons-li.3588325"
+        }
+      ]
+    },
+    {
+      "titel": "Diebe auf Baustellen: „Diesel ist ein Thema, Kabel ist ein Thema“",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Diebe auf Baustellen: „Diesel ist ein Thema, Kabel ist ein Thema“",
+          "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/baustellen-im-fokus-von-dieben-kabel-als-liebste-beute-accg-201732770.html"
+        }
+      ]
+    },
+    {
+      "titel": "Russland und die Schattenflotte: Bundespolizei-Chef flog für Geheim-Gespräche nach Moskau",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Russland und die Schattenflotte: Bundespolizei-Chef flog für Geheim-Gespräche nach Moskau",
+          "link": "https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-bundespolizei-chef-flog-fuer-geheim-gespraeche-nach-moskau-a-1b96a937-3f7b-4843-baf8-1410c7bfab4a#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Ausbildung zur Garten- und Landschaftsbauerin: »Fürs Baggerfahren braucht man Fingerspitzengefühl«",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Ausbildung zur Garten- und Landschaftsbauerin: »Fürs Baggerfahren braucht man Fingerspitzengefühl«",
+          "link": "https://www.spiegel.de/karriere/ausbildung-zur-garten-und-landschaftsbauerin-fuers-baggerfahren-braucht-man-fingerspitzengefuehl-a-7b26cab0-f027-41ea-b410-1ad84ad51590#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Wetter: Trübes Wetter – nachts drohen Frost und Glätte",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Wetter: Trübes Wetter – nachts drohen Frost und Glätte",
+          "link": "https://www.zeit.de/news/2026-12/03/truebes-wetter-nachts-drohen-frost-und-glaette"
+        }
+      ]
+    },
+    {
+      "titel": "Masern-Impfung: Das Bundesverwaltungsgericht urteilt, ob die Impfpflicht auch für Schüler gilt",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Masern-Impfung: Das Bundesverwaltungsgericht urteilt, ob die Impfpflicht auch für Schüler gilt",
+          "link": "https://www.spiegel.de/panorama/justiz/masern-impfung-das-bundesverwaltungsgericht-urteilt-ob-die-impfpflicht-auch-fuer-schueler-gilt-a-ada93b91-161c-49e2-9bda-06fe741e20bc#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Asterix im Kino: Gallier werden zu Kleinkindern im neuen Animationsfilm",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Asterix im Kino: Gallier werden zu Kleinkindern im neuen Animationsfilm",
+          "link": "https://www.spiegel.de/kultur/kino/asterix-im-kino-gallier-werden-zu-kleinkindern-im-neuen-animationsfilm-a-f6a2ef52-6515-4044-adbb-ce99d7cf6f31#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "»Rayman Legends Retold«: Hüpfen wie in den Neunzigern",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "»Rayman Legends Retold«: Hüpfen wie in den Neunzigern",
+          "link": "https://www.zeit.de/digital/games/2026-12/rayman-legends-retold-jump-n-run-videospiel"
+        }
+      ]
+    },
+    {
+      "titel": "Schlagzeilen",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Schlagzeilen",
+          "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "AfD: Die Antwort auf die AfD: Mehr Demokratie wagen",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "AfD: Die Antwort auf die AfD: Mehr Demokratie wagen",
+          "link": "https://www.zeit.de/politik/deutschland/2026-11/afd-demokratie-parteiverbot-sachsen-anhalt-christine-landfried"
+        }
+      ]
+    },
+    {
+      "titel": "Rentenpunkte sichern: Wie Sie alles aus Ihrer Rente herausholen",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Rentenpunkte sichern: Wie Sie alles aus Ihrer Rente herausholen",
+          "link": "https://www.faz.net/aktuell/finanzen/rente-optimieren-erziehungszeiten-studium-und-mehr-richtig-nutzen-accg-201710498.html"
+        }
+      ]
+    },
+    {
+      "titel": "Harry-Potter-Weihnachtsmarkt in München: Ein echtes Marktversagen",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Harry-Potter-Weihnachtsmarkt in München: Ein echtes Marktversagen",
+          "link": "https://www.zeit.de/2026/52/harry-potter-weihnachtsmarkt-muenchen-jk-rowling"
+        }
+      ]
+    },
+    {
+      "titel": "Soziale Schichten in Deutschland: Sind Sie Teil der Mittelschicht?",
+      "medien": [
+        "Zeit Online"
+      ],
+      "artikel": [
+        {
+          "quelle": "Zeit Online",
+          "titel": "Soziale Schichten in Deutschland: Sind Sie Teil der Mittelschicht?",
+          "link": "https://www.zeit.de/arbeit/2026-11/sozial-schicht-deutschland-mittelschicht-oberschicht-einkommen"
+        }
+      ]
+    },
+    {
+      "titel": "Kombination: Kann ein \"Wunder\" den \"Tod\" verhindern?",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Kombination: Kann ein \"Wunder\" den \"Tod\" verhindern?",
+          "link": "https://www.zdfheute.de/sport/wintersport/disziplin-news-wintersport-nordische-kombination-olympia-comeback-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Es geht um die Nummer 1 im Biathlon - und die Gesundheit",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Es geht um die Nummer 1 im Biathlon - und die Gesundheit",
+          "link": "https://www.zdfheute.de/sport/wintersport/biathlon-weltcup-frauen-wintersport-franziska-preuss-nachfolge-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
+          "link": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Völlige Erfindung“ – Polens Außenminister widerspricht Weidel-Aussage",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Völlige Erfindung“ – Polens Außenminister widerspricht Weidel-Aussage",
+          "link": "https://www.welt.de/politik/ausland/article6b10444ae6ba4d813bba2eb9/voellige-erfindung-polens-aussenminister-sikorski-widerspricht-weidel-aussage.html"
+        }
+      ]
+    },
+    {
+      "titel": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+          "link": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Union müsse ihr Verhältnis zur AfD klären – Grüne offen für Koalition mit der Linken",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Union müsse ihr Verhältnis zur AfD klären – Grüne offen für Koalition mit der Linken",
+          "link": "https://www.welt.de/politik/deutschland/article6b10d18b901e76113b465893/felix-banaszak-union-muesse-ihr-verhaeltnis-zur-afd-klaeren-gruene-offen-fuer-koalition-mit-der-linken.html"
+        }
+      ]
+    },
+    {
+      "titel": "Linke: Würden CDU-Kandidaten in Sachsen-Anhalt unterstützen",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Linke: Würden CDU-Kandidaten in Sachsen-Anhalt unterstützen",
+          "link": "https://www.zdfheute.de/politik/deutschland/lanz-von-angern-throm-betschka-bsw-afd-siegmund-sachsen-anhalt-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Business-Ticker: Nvidia-Chefjurist bringt Huang im Kongress unter Druck",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Business-Ticker: Nvidia-Chefjurist bringt Huang im Kongress unter Druck",
+          "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-nvidia-chefjurist-bringt-huang-im-kongress-unter-druck-faz-200452404.html"
+        }
+      ]
+    },
+    {
+      "titel": "Feuer in Zimmer: Ein Toter und sieben Verletzte bei Klinikbrand in Bremen",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Feuer in Zimmer: Ein Toter und sieben Verletzte bei Klinikbrand in Bremen",
+          "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/klinikbrand-in-bremen-ein-toter-und-sieben-verletzte-in-klinik-links-der-weser-accg-201739402.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Macht vielen Menschen Angst“ – Schulze warnt vor „Experimentierfeld“ unter AfD",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Macht vielen Menschen Angst“ – Schulze warnt vor „Experimentierfeld“ unter AfD",
+          "link": "https://www.welt.de/politik/deutschland/article6b10b57e406e8c051a3bdf6a/sachsen-anhalt-macht-vielen-menschen-angst-schulze-warnt-vor-experimentierfeld-unter-afd.html"
+        }
+      ]
+    },
+    {
+      "titel": "Kämpfe in der Straße von Hormus eskalieren – Iran greift Schiffe und US-Drohnen an",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Kämpfe in der Straße von Hormus eskalieren – Iran greift Schiffe und US-Drohnen an",
+          "link": "https://www.welt.de/politik/ausland/article6b10a8da901e76113b465807/bericht-der-new-york-times-kaempfe-in-der-strasse-von-hormus-eskalieren-iran-greift-schiffe-und-us-drohnen-an.html"
+        }
+      ]
+    },
+    {
+      "titel": "tagesschau",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "tagesschau",
+          "link": "https://www.tagesschau.de/tagesschau/ts-82392.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Neuauflage des Klassenkampfes“ – Union warnt SPD vor Abkehr von der politischen Mitte",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Neuauflage des Klassenkampfes“ – Union warnt SPD vor Abkehr von der politischen Mitte",
+          "link": "https://www.welt.de/politik/deutschland/article6b10a631901e76113b4657f5/hoppermann-und-dobrindt-neuauflage-des-klassenkampfes-union-warnt-spd-vor-abkehr-von-der-politischen-mitte.html"
+        }
+      ]
+    },
+    {
+      "titel": "Taylor Swift spricht über ihre Hochzeit",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Taylor Swift spricht über ihre Hochzeit",
+          "link": "https://www.spiegel.de/panorama/taylor-swift-spricht-ueber-ihre-hochzeit-a-5915dc02-8bf7-4fae-9007-5952b66d3798#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Darum hat Benjamin Henrichs nicht gejubelt",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Darum hat Benjamin Henrichs nicht gejubelt",
+          "link": "https://www.zdfheute.de/sport/video/fussball-dfb-pokal-interview-henrichs-leverkusen-leipzig-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Knobloch und Friedman reisen nach Magdeburg",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Knobloch und Friedman reisen nach Magdeburg",
+          "link": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-knobloch-friedman-besorgt-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Experte: Unsere Souveränität wird derzeit angegriffen",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Experte: Unsere Souveränität wird derzeit angegriffen",
+          "link": "https://www.zdfheute.de/politik/deutschland/ruestungsindustrie-christian-moelling-interview-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "DFB-Pokal: Ebnoutalib schießt den BVB aus dem Pokal",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "DFB-Pokal: Ebnoutalib schießt den BVB aus dem Pokal",
+          "link": "https://www.sueddeutsche.de/sport/dfb-pokal-achtelfinale-dortmund-bvb-eintracht-frankfurt-li.3590036"
+        }
+      ]
+    },
+    {
+      "titel": "„Dann werden die Ränder gewinnen“ – Klingbeil drängt auf grundlegende Reformen",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Dann werden die Ränder gewinnen“ – Klingbeil drängt auf grundlegende Reformen",
+          "link": "https://www.welt.de/politik/deutschland/plus6b0eebc9741a4ef94785aefa/vision-fuer-deutschland-dann-werden-die-raender-gewinnen-klingbeil-draengt-auf-grundlegende-reformen.html"
+        }
+      ]
+    },
+    {
+      "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+          "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Russlandverbindungen: AfD-Fraktion in Bayern trennt sich von Mitarbeiter",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Russlandverbindungen: AfD-Fraktion in Bayern trennt sich von Mitarbeiter",
+          "link": "https://www.tagesschau.de/inland/regional/bayern/afd-bayern-landtag-trennung-mitarbeiter-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "So geht die EU gegen KI-Nacktbilder vor",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "So geht die EU gegen KI-Nacktbilder vor",
+          "link": "https://www.zdfheute.de/politik/nudifier-app-nacktbilder-eu-verbot-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Merkel fordert mehr europäische Diplomatie",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Merkel fordert mehr europäische Diplomatie",
+          "link": "https://www.welt.de/politik/article6b108038c1a609ec4a862c83/ukraine-krieg-merkel-fordert-mehr-europaeische-diplomatie.html"
+        }
+      ]
+    },
+    {
+      "titel": "Ukraine: Wie sich die Hilfsbereitschaft der Deutschen ändert",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Ukraine: Wie sich die Hilfsbereitschaft der Deutschen ändert",
+          "link": "https://www.zdfheute.de/politik/deutschland/unterstuetzung-deutschland-kriegsmuedigkeit-ukraine-krieg-russland-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Aleš Štegers Roman „Feuer“: Ein kleines Mädchen hat Angst",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Aleš Štegers Roman „Feuer“: Ein kleines Mädchen hat Angst",
+          "link": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/im-maskenwald-ales-stegers-roman-feuer-201665183.html"
+        }
+      ]
+    },
+    {
+      "titel": "tagesthemen",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "tagesthemen",
+          "link": "https://www.tagesschau.de/tagesthemen/tt-13026.html"
+        }
+      ]
+    },
+    {
+      "titel": "OSZE-Ministerrat: Bereit für Tag eins nach dem Ukrainekrieg",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "OSZE-Ministerrat: Bereit für Tag eins nach dem Ukrainekrieg",
+          "link": "https://www.faz.net/aktuell/politik/ukraine/trotz-krise-osze-will-bereit-sein-fuer-tag-eins-nach-ukrainekrieg-201736783.html"
+        }
+      ]
+    },
+    {
+      "titel": "Verdacht auf Geldwäsche im großen Stil: AfD-Mitarbeiter festgenommen",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Verdacht auf Geldwäsche im großen Stil: AfD-Mitarbeiter festgenommen",
+          "link": "https://www.tagesschau.de/inland/regional/geldwaesche-steuerbetrug-landtag-fraktion-thueringen-razzia,afd-mitarbeiter-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "6.700.000.000 Euro – Regierung plant offenbar Milliardenpaket für Offensivwaffen ⁠im Weltraum",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "6.700.000.000 Euro – Regierung plant offenbar Milliardenpaket für Offensivwaffen ⁠im Weltraum",
+          "link": "https://www.welt.de/politik/article6b107c35406e8c051a3bdcc6/interne-dokumente-6-700-000-000-euro-regierung-plant-offenbar-milliardenpaket-fuer-offensivwaffen-im-weltraum.html"
+        }
+      ]
+    },
+    {
+      "titel": "Polizei erhebt schwere Vorwürfe gegen Pedro Sánchez und fordert Ermittlungen",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Polizei erhebt schwere Vorwürfe gegen Pedro Sánchez und fordert Ermittlungen",
+          "link": "https://www.welt.de/politik/ausland/article6b107a329a2486d27b46e28b/spanien-polizei-erhebt-schwere-vorwuerfe-gegen-pedro-sanchez-und-fordert-ermittlungen.html"
+        }
+      ]
+    },
+    {
+      "titel": "Liveblog Nahost: Mögliche Koalition in Israel wackelt – Bennett zieht rote Linien",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Liveblog Nahost: Mögliche Koalition in Israel wackelt – Bennett zieht rote Linien",
+          "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-moegliche-koalition-in-israel-wackelt-bennett-zieht-rote-linien-faz-200583539.html"
+        }
+      ]
+    },
+    {
+      "titel": "Zweimal Rot – Klopps Shootingstar schlägt sich mit aggressivem Leverkusener",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Zweimal Rot – Klopps Shootingstar schlägt sich mit aggressivem Leverkusener",
+          "link": "https://www.welt.de/sport/fussball/article6b107365406e8c051a3bdc20/dfb-pokal-zweimal-rot-klopps-shootingstar-gruda-schlaegt-sich-mit-leverkusener.html"
+        }
+      ]
+    },
+    {
+      "titel": "Die Buffett-Strategie: Elf Millionen Prozent Rendite",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Die Buffett-Strategie: Elf Millionen Prozent Rendite",
+          "link": "https://www.faz.net/aktuell/finanzen/buffett-wie-der-anti-boersen-zocker-11-millionen-prozent-rendite-schaffte-201736884.html"
+        }
+      ]
+    },
+    {
+      "titel": "Wer über Elon Musk lacht, hat nichts verstanden",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Wer über Elon Musk lacht, hat nichts verstanden",
+          "link": "https://www.welt.de/debatte/plus6b0fd779741a4ef94785bd3d/deutschland-wer-ueber-elon-musk-lacht-hat-nichts-verstanden.html"
+        }
+      ]
+    },
+    {
+      "titel": "Neun Tore: Pokal-Wahnsinn bei Leverkusen - Leipzig",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Neun Tore: Pokal-Wahnsinn bei Leverkusen - Leipzig",
+          "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/bayer-leverkusen-rb-leipzig-achtelfinale-zusammenfassung-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Unabhängige Kommission: Berichterstattung der BBC über Gazakrieg soll untersucht werden",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Unabhängige Kommission: Berichterstattung der BBC über Gazakrieg soll untersucht werden",
+          "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/bbc-laesst-gaza-berichterstattung-von-unabhaengiger-kommission-pruefen-201739161.html"
+        }
+      ]
+    },
+    {
+      "titel": "Abschuss russischer Raketen entzweit NATO-Staaten",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Abschuss russischer Raketen entzweit NATO-Staaten",
+          "link": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Die Nato ist stärker als Russland“",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Die Nato ist stärker als Russland“",
+          "link": "https://www.welt.de/politik/deutschland/video6b106e82406e8c051a3bdbd1/nato-und-russland-in-der-ostsee-marcel-kolb-warnt-vor-hybriden-angriffen.html"
+        }
+      ]
+    },
+    {
+      "titel": "Das waren die verrücktesten Baggerwetten",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Das waren die verrücktesten Baggerwetten",
+          "link": "https://www.zdfheute.de/video/baggerwetten-bei-wetten-dass-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Berlin: Lange Haftstrafe für Marvin S. – Chatpartner soll im Januar vor Gericht",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Berlin: Lange Haftstrafe für Marvin S. – Chatpartner soll im Januar vor Gericht",
+          "link": "https://www.spiegel.de/panorama/justiz/berlin-lange-haftstrafe-fuer-marvin-s-chatpartner-soll-im-januar-vor-gericht-a-820f14f2-7f89-4757-8727-dc9090505a82#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "CDU in Sachsen-Anhalt: Zukunft der CDU steht in Magdeburg auf dem Spiel",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "CDU in Sachsen-Anhalt: Zukunft der CDU steht in Magdeburg auf dem Spiel",
+          "link": "https://www.spiegel.de/politik/deutschland/cdu-in-sachsen-anhalt-zukunft-der-cdu-steht-in-magdeburg-auf-dem-spiel-a-af131eaa-1df1-4136-a629-8dee8849fc11#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Heimat im Kino: „Die prüde Provinz wird zum Ort sexueller Entgrenzung“",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Heimat im Kino: „Die prüde Provinz wird zum Ort sexueller Entgrenzung“",
+          "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/wiederentdeckung-von-deutschen-heimatfilmen-201686563.html"
+        }
+      ]
+    },
+    {
+      "titel": "Schach-WM: Sindarow holt nach zwei Siegen Remis gegen Gukesh",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Schach-WM: Sindarow holt nach zwei Siegen Remis gegen Gukesh",
+          "link": "https://www.faz.net/aktuell/sport/mehr-sport/schach-wm-jawochir-sindarow-nach-erneutem-remis-weiter-in-fuehrung-201739117.html"
+        }
+      ]
+    },
+    {
+      "titel": "Bundeswehr erkennt KI-Risiko - und will eigene Lösung",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Bundeswehr erkennt KI-Risiko - und will eigene Lösung",
+          "link": "https://www.zdfheute.de/politik/deutschland/bundeswehr-kuenstliche-intelligenz-kriegsfuehrung-unabhaengigkeit-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "tagesschau",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "tagesschau",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82472.html"
+        }
+      ]
+    },
+    {
+      "titel": "tagesschau 20:00 Uhr",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "tagesschau 20:00 Uhr",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694156.html"
+        }
+      ]
+    },
+    {
+      "titel": "Entlastungskabinett: Mehr Sperrmülltage wagen!",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Entlastungskabinett: Mehr Sperrmülltage wagen!",
+          "link": "https://www.faz.net/aktuell/meinung/entlastungskabinett-warum-die-bundesregierung-mehr-sperrmuelltage-braucht-201737823.html"
+        }
+      ]
+    },
+    {
+      "titel": "Ostbeauftragte Kaiser zu Sachsen-Anhalt: „Das Schlimmste wäre, zu resignieren“",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Ostbeauftragte Kaiser zu Sachsen-Anhalt: „Das Schlimmste wäre, zu resignieren“",
+          "link": "https://taz.de/Ostbeauftragte-zu-Sachsen-Anhalt-Das-Schlimmste-waere-zu-resignieren/!6235039/"
+        }
+      ]
+    },
+    {
+      "titel": "Spritpreisdeckel: Ein Geschenk an die Benzinlobby",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Spritpreisdeckel: Ein Geschenk an die Benzinlobby",
+          "link": "https://taz.de/Spritpreisdeckel-Oekologische-und-oekonomische-Fehlentscheidung/!6229948/"
+        }
+      ]
+    },
+    {
+      "titel": "Steigende Heizkosten: Ökonom fordert neue Gaspreisbremse",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Steigende Heizkosten: Ökonom fordert neue Gaspreisbremse",
+          "link": "https://taz.de/Steigende-Heizkosten/!6235170/"
+        }
+      ]
+    },
+    {
+      "titel": "Parlamente in Indien: Bis zu 50 Prozent mehr Abgeordnete",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Parlamente in Indien: Bis zu 50 Prozent mehr Abgeordnete",
+          "link": "https://taz.de/Parlamente-in-Indien/!6235151/"
+        }
+      ]
+    },
+    {
+      "titel": "Hisbollah im Libanon: Explosive Stimmung in Beirut",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Hisbollah im Libanon: Explosive Stimmung in Beirut",
+          "link": "https://taz.de/Hisbollah-im-Libanon/!6235147/"
+        }
+      ]
+    },
+    {
+      "titel": "Illegales Gold aus Venezuela: Europas schmutziges Goldgeschäft",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Illegales Gold aus Venezuela: Europas schmutziges Goldgeschäft",
+          "link": "https://taz.de/Illegales-Gold-aus-Venezuela-im-legalen-Handelskreislauf-Wie-kriminelle-Netzwerke-Schlupfloecher-nutzen/!6233282/"
+        }
+      ]
+    },
+    {
+      "titel": "Film „Down and Out in Paris“: In den Wohnungen der anderen",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Film „Down and Out in Paris“: In den Wohnungen der anderen",
+          "link": "https://taz.de/Film-Down-and-Out-in-Paris-Tragikomoedie-mit-einem-Schriftsteller-als-Billigjobber/!6232936/"
+        }
+      ]
+    },
+    {
+      "titel": "Fankultur in der Kritik: Nie wieder Mittelfinger!",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Fankultur in der Kritik: Nie wieder Mittelfinger!",
+          "link": "https://taz.de/Fankultur-in-der-Kritik/!6235084/"
+        }
+      ]
+    },
+    {
+      "titel": "Amazons plötzliche Attacke auf alle",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Amazons plötzliche Attacke auf alle",
+          "link": "https://www.welt.de/wirtschaft/plus6b101651406e8c051a3bd127/kuenstliche-intelligenz-amazons-ploetzliche-attacke-auf-alle.html"
+        }
+      ]
+    },
+    {
+      "titel": "Bürokratieabbau: Bundesregierung kann auch Bürokratieabbau",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Bürokratieabbau: Bundesregierung kann auch Bürokratieabbau",
+          "link": "https://www.faz.net/aktuell/wirtschaft/bundesregierung-vereinfacht-bauen-datenschutz-und-berichtspflichten-201737663.html"
+        }
+      ]
+    },
+    {
+      "titel": "Großbritannien: Warum die Einwanderung so stark gesunken ist",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Großbritannien: Warum die Einwanderung so stark gesunken ist",
+          "link": "https://www.faz.net/aktuell/politik/ausland/warum-die-einwanderung-nach-grossbritannien-so-stark-gesunken-ist-201733840.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Wir können uns leider nicht um alle kümmern“ – CDU-Oberbürgermeister fordert Umdenken",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Wir können uns leider nicht um alle kümmern“ – CDU-Oberbürgermeister fordert Umdenken",
+          "link": "https://www.welt.de/politik/deutschland/video6b10640fec74f050b2e5cff5/obdachlose-eu-buerger-cdu-oberbuergermeister-dennis-rehbein-fordert-umdenken.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Ein Subventionspaket für die Mineralölwirtschaft“",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Ein Subventionspaket für die Mineralölwirtschaft“",
+          "link": "https://www.welt.de/wirtschaft/video6b10616f901e76113b465432/tankstelleninteressenverband-spricht-sich-gegen-spritpreisbremse-aus.html"
+        }
+      ]
+    },
+    {
+      "titel": "Sprachbildung in der Kita: Essen ist kein Riesending",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Sprachbildung in der Kita: Essen ist kein Riesending",
+          "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wie-erzieherinnen-kita-mahlzeiten-fuer-die-sprachbildung-nutzen-koennen-201733327.html"
+        }
+      ]
+    },
+    {
+      "titel": "F.A.Z. Exklusiv: Deutschlandchef verlässt Finanzinvestor Permira",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "F.A.Z. Exklusiv: Deutschlandchef verlässt Finanzinvestor Permira",
+          "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/f-a-z-exklusiv-deutschlandchef-verlaesst-finanzinvestor-permira-201735389.html"
+        }
+      ]
+    },
+    {
+      "titel": "Im Alter von 83 Jahren: Solo für die Ewigkeit: Funk-Saxophonist Maceo Parker ist tot",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Im Alter von 83 Jahren: Solo für die Ewigkeit: Funk-Saxophonist Maceo Parker ist tot",
+          "link": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/konzert/funk-saxofonist-maceo-parker-im-alter-von-83-jahren-gestorben-201739033.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Das wäre total überzogen“ – Polizeigewerkschafter streiten über Feuerwerk",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Das wäre total überzogen“ – Polizeigewerkschafter streiten über Feuerwerk",
+          "link": "https://www.welt.de/politik/deutschland/video6b105cc9e6ba4d813bba30cf/boellerverbot-das-waere-total-ueberzogen-polizeigewerkschafter-streiten-ueber-feuerwerk.html"
+        }
+      ]
+    },
+    {
+      "titel": "Warum die AfD bei so vielen Wählern mit polnischen Wurzeln punktet",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Warum die AfD bei so vielen Wählern mit polnischen Wurzeln punktet",
+          "link": "https://www.welt.de/politik/ausland/plus6ae4c97eaedea8cd9ffbe7e7/ostdeutschland-warum-die-afd-bei-so-vielen-waehlern-mit-polnischen-wurzeln-punktet.html"
+        }
+      ]
+    },
+    {
+      "titel": "Ausstellung „SurFace“: Die Haut verrät alles",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Ausstellung „SurFace“: Die Haut verrät alles",
+          "link": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/die-haut-weiss-alles-ausstellung-surface-im-staedel-frankfurt-201725578.html"
+        }
+      ]
+    },
+    {
+      "titel": "Versorgungssicherheit: Neue Regeln für die nächste Energiekrise",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Versorgungssicherheit: Neue Regeln für die nächste Energiekrise",
+          "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/wie-die-eu-der-naechsten-energiekrise-vorbeugen-will-201737501.html"
+        }
+      ]
+    },
+    {
+      "titel": "Videoplattform: Der Weg zu einem Verkauf von TikTok in Europa ist weit",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Videoplattform: Der Weg zu einem Verkauf von TikTok in Europa ist weit",
+          "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tiktok-in-europa-wolfram-weimer-will-joint-venture-erzwingen-201732881.html"
+        }
+      ]
+    },
+    {
+      "titel": "Show „Stories“ auf Tour: Eine Reise der Phantasie",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Show „Stories“ auf Tour: Eine Reise der Phantasie",
+          "link": "https://www.faz.net/aktuell/rhein-main/kultur/showsensation-aus-paris-stories-kommt-in-die-jahrhunderthalle-frankfurt-201735505.html"
+        }
+      ]
+    },
+    {
+      "titel": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+          "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Weniger Einwanderung: Amerika schrumpft",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Weniger Einwanderung: Amerika schrumpft",
+          "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trumps-einwanderungspolitik-laesst-die-usa-schrumpfen-201737973.html"
+        }
+      ]
+    },
+    {
+      "titel": "Joti Chatzialexiou: Ein Einstand mit Signalwirkung",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Joti Chatzialexiou: Ein Einstand mit Signalwirkung",
+          "link": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/joti-chatzialexiou-bei-eintracht-frankfurt-ein-einstand-mit-signalwirkung-201736797.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Wo kein Aufenthaltsrecht ist, wird auch der Aufenthalt wieder beendet“",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Wo kein Aufenthaltsrecht ist, wird auch der Aufenthalt wieder beendet“",
+          "link": "https://www.welt.de/politik/deutschland/video6b10531c901e76113b465340/schnellere-abschiebungen-obdachloser-eu-buerger-hamburgs-innensenator-andy-grote-fordert-bei-der-innenministerkonferenz-neue-regelungen.html"
+        }
+      ]
+    },
+    {
+      "titel": "Wegen Änderung der Parteisatzung: Landgericht macht Grünen-Spitze eine harte Ansage",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Wegen Änderung der Parteisatzung: Landgericht macht Grünen-Spitze eine harte Ansage",
+          "link": "https://taz.de/Wegen-Aenderung-der-Parteisatzung/!6235604/"
+        }
+      ]
+    },
+    {
+      "titel": "Wo Oma recht hatte: Recycling als Erfolgsgeheimnis",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Wo Oma recht hatte: Recycling als Erfolgsgeheimnis",
+          "link": "https://www.faz.net/aktuell/wirtschaft/recycling-als-erfolgsgeheimnis-warum-aurubis-zum-kupferrecycler-wurde-201737425.html"
+        }
+      ]
+    },
+    {
+      "titel": "Sex im Porno-Zeitalter: Warum haben junge Leute so selten Sex?",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Sex im Porno-Zeitalter: Warum haben junge Leute so selten Sex?",
+          "link": "https://www.spiegel.de/wissenschaft/sex-im-porno-zeitalter-warum-haben-junge-leute-so-selten-sex-herr-dr-lahl-a-7a70b54e-a505-4220-8758-6182131e0087#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Klingbeil distanziert sich von „sozialromantischen Ideen des Gestern“",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Klingbeil distanziert sich von „sozialromantischen Ideen des Gestern“",
+          "link": "https://www.welt.de/politik/deutschland/article6b1051c4afcf6e398431d445/spd-chef-klingbeil-distanziert-sich-von-sozialromantischen-ideen-des-gestern.html"
+        }
+      ]
+    },
+    {
+      "titel": "Grausamer fund: Polizei entdeckt 112 Leichen in Lagerhalle in Südafrika",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Grausamer fund: Polizei entdeckt 112 Leichen in Lagerhalle in Südafrika",
+          "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/122-leichen-in-kapstadt-entdeckt-polizei-ermittelt-wegen-bestattungsbetrug-201738949.html"
+        }
+      ]
+    },
+    {
+      "titel": "Marktbericht: DAX schließt erneut im Plus",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Marktbericht: DAX schließt erneut im Plus",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Schweitzers Reform: Union und SPD reagieren verhalten auf Rentenpläne",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Schweitzers Reform: Union und SPD reagieren verhalten auf Rentenpläne",
+          "link": "https://www.faz.net/aktuell/politik/inland/rentenreform-union-und-spd-reagieren-verhalten-auf-kompromisslinie-201736806.html"
+        }
+      ]
+    },
+    {
+      "titel": "Treffen der Nato-Außenminister: Rubio warnt vor Ausweitung des Ukrainekriegs",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Treffen der Nato-Außenminister: Rubio warnt vor Ausweitung des Ukrainekriegs",
+          "link": "https://taz.de/Treffen-der-Nato-Aussenminister/!6235207/"
+        }
+      ]
+    },
+    {
+      "titel": "SChneller mit deregulierung: USA erleichtern den Bau von Energieprojekten",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "SChneller mit deregulierung: USA erleichtern den Bau von Energieprojekten",
+          "link": "https://www.faz.net/aktuell/wirtschaft/us-kongress-beschleunigt-genehmigungen-fuer-energieprojekte-201737622.html"
+        }
+      ]
+    },
+    {
+      "titel": "Gladbach verpflichtet Sohn von Sportarzt-Legende Müller-Wohlfahrt",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Gladbach verpflichtet Sohn von Sportarzt-Legende Müller-Wohlfahrt",
+          "link": "https://www.welt.de/sport/fussball/bundesliga/article6b104f1b406e8c051a3bd977/bundesliga-gladbach-verpflichtet-sohn-von-sportarzt-legende-mueller-wohlfahrt.html"
+        }
+      ]
+    },
+    {
+      "titel": "Der E-Auto-Boom liefert dem Mercedes-Chef das Argument für seinen Verbrenner-Plan",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Der E-Auto-Boom liefert dem Mercedes-Chef das Argument für seinen Verbrenner-Plan",
+          "link": "https://www.welt.de/wirtschaft/plus6b101346afcf6e398431cc25/der-e-auto-boom-liefert-dem-mercedes-chef-das-argument-fuer-seinen-verbrenner-plan.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Vermutlich. Ja, definitiv“ – Macron glaubt, er könnte Le Pen erneut besiegen",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Vermutlich. Ja, definitiv“ – Macron glaubt, er könnte Le Pen erneut besiegen",
+          "link": "https://www.welt.de/politik/ausland/article6b104ec3406e8c051a3bd96e/frankreich-vermutlich-ja-definitiv-macron-glaubt-er-koennte-le-pen-erneut-besiegen.html"
+        }
+      ]
+    },
+    {
+      "titel": "DHB-Kapitän: Golla zieht wegen Vertragsklausel vor Gericht",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "DHB-Kapitän: Golla zieht wegen Vertragsklausel vor Gericht",
+          "link": "https://www.faz.net/aktuell/sport/mehr-sport/handballprofi-johannes-golla-zieht-gegen-mt-melsungen-vor-gericht-201738911.html"
+        }
+      ]
+    },
+    {
+      "titel": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser",
+          "link": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Fluglärm: Cindy S ist eine vernünftige Lösung",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Fluglärm: Cindy S ist eine vernünftige Lösung",
+          "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/flugroute-cindy-s-beizubehalten-ist-vernuenftig-201737590.html"
+        }
+      ]
+    },
+    {
+      "titel": "Kapitän der Nationalmannschaft zieht gegen eigenen Klub vor Gericht",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "Kapitän der Nationalmannschaft zieht gegen eigenen Klub vor Gericht",
+          "link": "https://www.welt.de/sport/handball/article6b1045feafcf6e398431d32d/handball-johannes-golla-zieht-gegen-eigenen-klub-vor-gericht.html"
+        }
+      ]
+    },
+    {
+      "titel": "Pläne der Bundesregierung - Milliarden für deutsche Weltraumbewaffnung",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Pläne der Bundesregierung - Milliarden für deutsche Weltraumbewaffnung",
+          "link": "https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Bundeswehr: Blenden, verfolgen, ausspionieren: Deutschland vor Milliarden-Offensive im Weltall",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Bundeswehr: Blenden, verfolgen, ausspionieren: Deutschland vor Milliarden-Offensive im Weltall",
+          "link": "https://www.sueddeutsche.de/politik/bundeswehr-weltraumwaffen-spionagesatelliten-blendlaser-dlr-li.3589891"
+        }
+      ]
+    },
+    {
+      "titel": "Siedlergewalt im Westjordanland: Keine schöne Bescherung",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Siedlergewalt im Westjordanland: Keine schöne Bescherung",
+          "link": "https://taz.de/Siedlergewalt-im-Westjordanland/!6235150/"
+        }
+      ]
+    },
+    {
+      "titel": "KI im Grundsatzpapier: ChatGPT, erfinde mir die SPD!",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "KI im Grundsatzpapier: ChatGPT, erfinde mir die SPD!",
+          "link": "https://www.faz.net/aktuell/feuilleton/debatten/spd-grundsatzprogramm-hat-chatgpt-ein-drittel-der-111-thesen-geschrieben-201736811.html"
+        }
+      ]
+    },
+    {
+      "titel": "Theaterstück „The Pelicot Trial“: Fragmente eines Prozesses",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Theaterstück „The Pelicot Trial“: Fragmente eines Prozesses",
+          "link": "https://taz.de/Theaterstueck-The-Pelicot-Trial-in-London-und-per-Livestream-Fragmente-eines-Prozesses/!6235060/"
+        }
+      ]
+    },
+    {
+      "titel": "USA warnen eindringlich vor Eskalation des Ukraine-Kriegs",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "USA warnen eindringlich vor Eskalation des Ukraine-Kriegs",
+          "link": "https://www.zdfheute.de/politik/ausland/usa-warnung-ausweitung-ukraine-krieg-russland-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Was kostet die Welt?: Der tiefe Fall von Oettinger",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Was kostet die Welt?: Der tiefe Fall von Oettinger",
+          "link": "https://www.faz.net/aktuell/wirtschaft/was-kostet-die-welt/der-tiefe-fall-von-oettinger-201738859.html"
+        }
+      ]
+    },
+    {
+      "titel": "„Dann vielleicht auch aufhören, tatsächlich in die Verteidigung zu investieren“",
+      "medien": [
+        "Welt"
+      ],
+      "artikel": [
+        {
+          "quelle": "Welt",
+          "titel": "„Dann vielleicht auch aufhören, tatsächlich in die Verteidigung zu investieren“",
+          "link": "https://www.welt.de/mediathek/talk/meinungsfreiheit/video6b103fc3406e8c051a3bd7a5/ganze-folge-meinungsfreiheit-nena-brockhaus-mit-csu-ministerin-michaela-kaniber-apollo-news-chef-max-mannhart-und-welt-journalist-nikolaus-doll.html"
+        }
+      ]
+    },
+    {
+      "titel": "Neuer Sportvorstand: „Ich bin Frankfurter Bub und gehöre hierher“",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Neuer Sportvorstand: „Ich bin Frankfurter Bub und gehöre hierher“",
+          "link": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/mehr-in-den-nachwuchs-investieren-das-sind-chatzialexious-plaene-fuer-die-eintracht-201737204.html"
+        }
+      ]
+    },
+    {
+      "titel": "Düngerecht: Grünen-Klage gegen Agrarminister unzulässig",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Düngerecht: Grünen-Klage gegen Agrarminister unzulässig",
+          "link": "https://taz.de/Duengerecht/!6235105/"
+        }
+      ]
+    },
+    {
+      "titel": "Freiwilliges Gesellschaftsjahr: Die Gen Z packt doch mit an",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Freiwilliges Gesellschaftsjahr: Die Gen Z packt doch mit an",
+          "link": "https://taz.de/Freiwilliges-Gesellschaftsjahr/!6235188/"
+        }
+      ]
+    },
+    {
+      "titel": "Streit um Erbe: Domina wegen Mordes an ihrem Kunden verurteilt",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Streit um Erbe: Domina wegen Mordes an ihrem Kunden verurteilt",
+          "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/domina-wegen-mordes-an-stammkunden-zu-haft-verurteilt-201737682.html"
+        }
+      ]
+    },
+    {
+      "titel": "Nachruf: Er machte den Job verdammt gut",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Nachruf: Er machte den Job verdammt gut",
+          "link": "https://www.sueddeutsche.de/kultur/maceo-parker-saxofonist-nachruf-li.3589917"
+        }
+      ]
+    },
+    {
+      "titel": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
+          "link": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Neuübersetzung von „Les Misérables“: Archetypen auf den Barrikaden",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Neuübersetzung von „Les Misérables“: Archetypen auf den Barrikaden",
+          "link": "https://taz.de/Neuuebersetzung-von-Les-Miserables/!6234840/"
+        }
+      ]
+    },
+    {
+      "titel": "Jüdisches Leben in der islamischen Welt: Fiktive Agenten, reale Fluchten",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Jüdisches Leben in der islamischen Welt: Fiktive Agenten, reale Fluchten",
+          "link": "https://taz.de/Juedisches-Leben-in-der-islamischen-Welt/!6234998/"
+        }
+      ]
+    },
+    {
+      "titel": "Grand-Prix-Finale im Eiskunstlauf: Überraschung für sich selbst",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Grand-Prix-Finale im Eiskunstlauf: Überraschung für sich selbst",
+          "link": "https://taz.de/Grand-Prix-Finale-im-Eiskunstlauf/!6235083/"
+        }
+      ]
+    },
+    {
+      "titel": "Spaziergang am Stadtrand: Auf dem Weg",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Spaziergang am Stadtrand: Auf dem Weg",
+          "link": "https://taz.de/Spaziergang-am-Stadtrand/!6217521/"
+        }
+      ]
+    },
+    {
+      "titel": "SPD in Sachsen-Anhalt: Ein Bus voller Helden",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "SPD in Sachsen-Anhalt: Ein Bus voller Helden",
+          "link": "https://taz.de/SPD-in-Sachsen-Anhalt/!6235165/"
+        }
+      ]
+    },
+    {
+      "titel": "F.A.Z. POdcast für Deutschland: Warum ermöglichen Sie einen AfD-Ministerpräsidenten, Frau Wagenknecht?",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "F.A.Z. POdcast für Deutschland: Warum ermöglichen Sie einen AfD-Ministerpräsidenten, Frau Wagenknecht?",
+          "link": "https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/warum-ermoeglichen-sie-einen-afd-ministerpraesidenten-frau-wagenknecht-201736747.html"
+        }
+      ]
+    },
+    {
+      "titel": "F.A.Z.-Einspruch-Podcast: Harald Schmidt über die Präsidentenwahl, KI-Witze und Rückkehr der Religion",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "F.A.Z.-Einspruch-Podcast: Harald Schmidt über die Präsidentenwahl, KI-Witze und Rückkehr der Religion",
+          "link": "https://www.faz.net/podcasts/f-a-z-einspruch-podcast/harald-schmidt-ueber-die-praesidentenwahl-ki-und-rueckkehr-der-religion-201737674.html"
+        }
+      ]
+    },
+    {
+      "titel": "Papst verurteilt Angriffe auf Kirchen und Kloster im Westjordanland",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Papst verurteilt Angriffe auf Kirchen und Kloster im Westjordanland",
+          "link": "https://www.tagesschau.de/ausland/asien/papst-angriffe-kirchen-westjordanland-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Regierung einigt sich auf Spritpreisdeckel",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Regierung einigt sich auf Spritpreisdeckel",
+          "link": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "DB erhöht Investitionen in Sicherheit",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "DB erhöht Investitionen in Sicherheit",
+          "link": "https://www.zdfheute.de/wirtschaft/unternehmen/deutsche-bahn-mehr-sicherheit-budget-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Flughafen Frankfurt: Flugroute Cindy S soll mit kleinen Nachbesserungen bleiben",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Flughafen Frankfurt: Flugroute Cindy S soll mit kleinen Nachbesserungen bleiben",
+          "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/flughafen-frankfurt-flugroute-cindy-s-bleibt-dauerhaft-201736680.html"
+        }
+      ]
+    },
+    {
+      "titel": "Kroatien stoppt Auslieferung eines Nord-Stream-Verdächtigen",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Kroatien stoppt Auslieferung eines Nord-Stream-Verdächtigen",
+          "link": "https://www.zdfheute.de/politik/ausland/nord-stream-anschlag-auslieferung-kroatien-ukrainer-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Boyband „US5“: „Das Securitypersonal sollte aufpassen, dass ich mich nicht umbringe“",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Boyband „US5“: „Das Securitypersonal sollte aufpassen, dass ich mich nicht umbringe“",
+          "link": "https://www.faz.net/aktuell/gesellschaft/menschen/us5-missbrauch-selbstverletzung-und-homophobie-hinter-den-kulissen-201736677.html"
+        }
+      ]
+    },
+    {
+      "titel": "Neue Ausreiseregelung für Obdachlose: Hamburg wirbt für Herzlosigkeit",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Neue Ausreiseregelung für Obdachlose: Hamburg wirbt für Herzlosigkeit",
+          "link": "https://taz.de/Neue-Ausreiseregelung-fuer-Obdachlose/!6235125/"
+        }
+      ]
+    },
+    {
+      "titel": "Surfer in den Straßen von San Diego",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Surfer in den Straßen von San Diego",
+          "link": "https://www.zdfheute.de/video/kalifornien-strassen-surfen-fluten-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Mit 100 km/h unterwegs: Polizei verfolgt getunte E-Scooter",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Mit 100 km/h unterwegs: Polizei verfolgt getunte E-Scooter",
+          "link": "https://www.tagesschau.de/video/video-1693928.html"
+        }
+      ]
+    },
+    {
+      "titel": "Dammbruch in Brasilien: Kläger werfen TÜV Süd Fahrlässigkeit vor",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Dammbruch in Brasilien: Kläger werfen TÜV Süd Fahrlässigkeit vor",
+          "link": "https://www.faz.net/video/klaeger-werfen-tuev-sued-fahrlaessigkeit-vor-201738420.html"
+        }
+      ]
+    },
+    {
+      "titel": "Christa Pike darf Krankenstation verlassen",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Christa Pike darf Krankenstation verlassen",
+          "link": "https://www.zdfheute.de/politik/ausland/christa-pike-krankenstation-haft-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Ein Hörer schaltet ab: Mein Abschied vom Deutschlandfunk",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Ein Hörer schaltet ab: Mein Abschied vom Deutschlandfunk",
+          "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/f-a-z-leser-haertel-mein-abschied-vom-deutschlandfunk-accg-201736283.html"
+        }
+      ]
+    },
+    {
+      "titel": "Neue Intendantin beim Deutschlandfunk?: Nadja Scholz soll's richten",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Neue Intendantin beim Deutschlandfunk?: Nadja Scholz soll's richten",
+          "link": "https://taz.de/Neue-Intendantin-beim-Deutschlandfunk/!6235163/"
+        }
+      ]
+    },
+    {
+      "titel": "Bahn rüstet auf: Warum das neue Sicherheitspaket auch Reisende betrifft",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Bahn rüstet auf: Warum das neue Sicherheitspaket auch Reisende betrifft",
+          "link": "https://www.tagesschau.de/video/video-1693906.html"
+        }
+      ]
+    },
+    {
+      "titel": "Spritpreisdeckel verabschiedet: Aus Rabatt wird Deckel",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Spritpreisdeckel verabschiedet: Aus Rabatt wird Deckel",
+          "link": "https://taz.de/Spritpreisdeckel-verabschiedet/!6235152/"
+        }
+      ]
+    },
+    {
+      "titel": "Prozess: „Choreografie der Erniedrigung von Frauen“",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Prozess: „Choreografie der Erniedrigung von Frauen“",
+          "link": "https://www.sueddeutsche.de/panorama/marvin-s-vergewaltigung-berlin-prozess-urteil-li.3584969"
+        }
+      ]
+    },
+    {
+      "titel": "Frankfurt im Aufwind: Die Eintracht ist zur „Einheit“ geworden",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Frankfurt im Aufwind: Die Eintracht ist zur „Einheit“ geworden",
+          "link": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-vor-dfb-pokal-gute-einzelspieler-werden-zur-eingeschworenen-gruppe-201732844.html"
+        }
+      ]
+    },
+    {
+      "titel": "Elementarschäden: Wer zahlt für die nächste Flut-Katastrophe?",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Elementarschäden: Wer zahlt für die nächste Flut-Katastrophe?",
+          "link": "https://www.faz.net/aktuell/finanzen/elementarschadenversicherung-gdv-kritisiert-plaene-der-bundesregierung-201737223.html"
+        }
+      ]
+    },
+    {
+      "titel": "Senegal schockiert nach Flüchtlingsdrama: Auf dem Weg nach Europa verhungert und verdurstet",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Senegal schockiert nach Flüchtlingsdrama: Auf dem Weg nach Europa verhungert und verdurstet",
+          "link": "https://taz.de/Senegal-schockiert-nach-Fluechtlingsdrama/!6235155/"
+        }
+      ]
+    },
+    {
+      "titel": "Ministertreffen: Soll die NATO russische Raketen schon über der Ukraine abschießen?",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Ministertreffen: Soll die NATO russische Raketen schon über der Ukraine abschießen?",
+          "link": "https://www.faz.net/aktuell/politik/ukraine/nato-streit-soll-die-allianz-russische-raketen-ueber-der-ukraine-abschiessen-201736902.html"
+        }
+      ]
+    },
+    {
+      "titel": "Sport bestraft Kanada: Das Unrecht des Stärkeren",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Sport bestraft Kanada: Das Unrecht des Stärkeren",
+          "link": "https://www.faz.net/aktuell/sport/sportpolitik/russlandpolitik-sportverbaende-entziehen-kanada-wettbewerbe-201737523.html"
+        }
+      ]
+    },
+    {
+      "titel": "Schumer bleibt Fraktionsführer in USA: Machtkampf mit Nachspiel bei den Demokraten",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Schumer bleibt Fraktionsführer in USA: Machtkampf mit Nachspiel bei den Demokraten",
+          "link": "https://taz.de/Schumer-bleibt-Fraktionsfuehrer-in-USA/!6235149/"
+        }
+      ]
+    },
+    {
+      "titel": "„Verlust unserer Glaubwürdigkeit“: Stadt München gibt 100 Millionen Euro aus – und schafft damit Leerstand",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "„Verlust unserer Glaubwürdigkeit“: Stadt München gibt 100 Millionen Euro aus – und schafft damit Leerstand",
+          "link": "https://www.sueddeutsche.de/muenchen/muenchen-wohnraum-100-millionen-buttermelcherstrasse-leerstand-wohnungen-li.3587132"
+        }
+      ]
+    },
+    {
+      "titel": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Großbritannien: Das seltsame Verschwinden des Entdeckers Sir Ranulph Fiennes",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Großbritannien: Das seltsame Verschwinden des Entdeckers Sir Ranulph Fiennes",
+          "link": "https://www.sueddeutsche.de/panorama/ranulph-fiennes-grossbritannien-entdecker-abenteurer-isolation-verschwunden-raetsel-ehefrau-li.3589015"
+        }
+      ]
+    },
+    {
+      "titel": "MEXIKO: Polizei befreit rund 360 eingeschlossene Migranten",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "MEXIKO: Polizei befreit rund 360 eingeschlossene Migranten",
+          "link": "https://www.faz.net/video/polizei-befreit-rund-360-eingeschlossene-migranten-201738093.html"
+        }
+      ]
+    },
+    {
+      "titel": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
+          "link": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Nato-Treffen in Brüssel: Auch Zurückhaltung hat ihren Wert",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Nato-Treffen in Brüssel: Auch Zurückhaltung hat ihren Wert",
+          "link": "https://www.sueddeutsche.de/meinung/polen-russland-ukraine-nato-kommentar-li.3589615"
+        }
+      ]
+    },
+    {
+      "titel": "Kampf gegen organisierte Kriminalität: Love-Scamming in Bayern: Liebesbetrüger erbeuten 6,1 Millionen Euro",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Kampf gegen organisierte Kriminalität: Love-Scamming in Bayern: Liebesbetrüger erbeuten 6,1 Millionen Euro",
+          "link": "https://www.sueddeutsche.de/bayern/love-scamming-bayern-organisierte-kriminalitaet-liebesbetrug-black-axe-li.3589171"
+        }
+      ]
+    },
+    {
+      "titel": "Chuck Schumer: Bereit, für die Partei einzustecken",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Chuck Schumer: Bereit, für die Partei einzustecken",
+          "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/warum-schumer-wieder-zum-fraktionsfuehrer-gewaehlt-wurde-201737470.html"
+        }
+      ]
+    },
+    {
+      "titel": "Anzeigen gegen Bill Kaulitz: Knalleffekte vor der „Wetten, dass..?“-Premiere",
+      "medien": [
+        "Süddeutsche"
+      ],
+      "artikel": [
+        {
+          "quelle": "Süddeutsche",
+          "titel": "Anzeigen gegen Bill Kaulitz: Knalleffekte vor der „Wetten, dass..?“-Premiere",
+          "link": "https://www.sueddeutsche.de/panorama/bill-kaulitz-leipzig-strafanzeige-ordnungsamt-pyrotechnik-li.3589780"
+        }
+      ]
+    },
+    {
+      "titel": "Streichen die Taliban wirklich die Namen von Frauen?",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Streichen die Taliban wirklich die Namen von Frauen?",
+          "link": "https://www.tagesschau.de/ausland/asien/afghanistan-frauen-namen-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "EU-Klimapolitik: Europaparlament einigt sich auf weniger Klimavorgaben für Industrie",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "EU-Klimapolitik: Europaparlament einigt sich auf weniger Klimavorgaben für Industrie",
+          "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eu-parlament-einigt-sich-auf-weniger-klimavorgaben-fuer-die-industrie-201733664.html"
+        }
+      ]
+    },
+    {
+      "titel": "Spritpreisdeckel kommt: Was kann er bringen?",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Spritpreisdeckel kommt: Was kann er bringen?",
+          "link": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Schauspieler Michael Caine verstorben: Der unvergessliche Blick",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Schauspieler Michael Caine verstorben: Der unvergessliche Blick",
+          "link": "https://taz.de/Schauspieler-Michael-Caine-verstorben/!6235059/"
+        }
+      ]
+    },
+    {
+      "titel": "Verkehrspolitik in Großstädten: Mamdani sucht weltweit Rad",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Verkehrspolitik in Großstädten: Mamdani sucht weltweit Rad",
+          "link": "https://taz.de/Mamdani-bittet-Buergermeister-weltweit-um-sichere-Verkehrspolitik-Tipps-Die-liefern-einen-ganzen-Katalog/!6235164/"
+        }
+      ]
+    },
+    {
+      "titel": "Kontrolle der Commerzbank: UniCredits Griff nach der ganzen Macht",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Kontrolle der Commerzbank: UniCredits Griff nach der ganzen Macht",
+          "link": "https://www.faz.net/aktuell/finanzen/unicredit-und-die-commerzbank-warum-die-finanzaufsicht-handeln-muss-201734390.html"
+        }
+      ]
+    },
+    {
+      "titel": "Investitionen in Kernfusion: EU-Kommission will den Weg für Kernfusion ebnen",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Investitionen in Kernfusion: EU-Kommission will den Weg für Kernfusion ebnen",
+          "link": "https://taz.de/Investitionen-in-Kernfusion/!6235205/"
+        }
+      ]
+    },
+    {
+      "titel": "Frankreichs Grüne unterstützen LFI: Wer erst Mélenchon wählt, wählt am Ende Le Pen",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Frankreichs Grüne unterstützen LFI: Wer erst Mélenchon wählt, wählt am Ende Le Pen",
+          "link": "https://taz.de/Frankreichs-Gruene-unterstuetzen-LFI/!6235145/"
+        }
+      ]
+    },
+    {
+      "titel": "Bilger: \"Das Sofortprogramm zeigt Wirkung\"",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Bilger: \"Das Sofortprogramm zeigt Wirkung\"",
+          "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251697"
+        }
+      ]
+    },
+    {
+      "titel": "Widerstand gegen intransparentes KI-Rechenzentrum regt sich",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Widerstand gegen intransparentes KI-Rechenzentrum regt sich",
+          "link": "https://www.tagesschau.de/inland/gesellschaft/widerstand-gegen-ki-rechenzentrum-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "111 Thesen der SPD: Zum Abschied ein Glückauf!",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "111 Thesen der SPD: Zum Abschied ein Glückauf!",
+          "link": "https://www.faz.net/aktuell/politik/inland/111-thesen-der-spd-zum-abschied-ein-glueckauf-201737739.html"
+        }
+      ]
+    },
+    {
+      "titel": "Germanophobie aus Frankreich: Mélensonge",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Germanophobie aus Frankreich: Mélensonge",
+          "link": "https://www.faz.net/aktuell/technik-motor/deutschland-und-frankreich-gehoeren-zusammen-201713025.html"
+        }
+      ]
+    },
+    {
+      "titel": "Internationale Vermittlungen: Sudan-Quartett schrumpft zum Trio",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Internationale Vermittlungen: Sudan-Quartett schrumpft zum Trio",
+          "link": "https://taz.de/Internationale-Vermittlungen/!6235174/"
+        }
+      ]
+    },
+    {
+      "titel": "Bremont Supernova: Mondäne Angelegenheit",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Bremont Supernova: Mondäne Angelegenheit",
+          "link": "https://www.faz.net/aktuell/technik-motor/technik/mondaene-angelegenheit-bremont-supernova-chronograph-201695692.html"
+        }
+      ]
+    },
+    {
+      "titel": "Auf hoher See: Bundesregierung will Rückgabe von Windprojekten erleichtern",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Auf hoher See: Bundesregierung will Rückgabe von Windprojekten erleichtern",
+          "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundesregierung-will-rueckgabe-von-windprojekten-erleichtern-201738019.html"
+        }
+      ]
+    },
+    {
+      "titel": "Weltraumteleskop GAIA: Volkszählung in der Milchstraße",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Weltraumteleskop GAIA: Volkszählung in der Milchstraße",
+          "link": "https://www.faz.net/aktuell/wissen/weltraum/esa-veroeffentlicht-gaia-daten-2-8-milliarden-himmelsobjekte-beobachtet-201737585.html"
+        }
+      ]
+    },
+    {
+      "titel": "Hubig: \"Wir bauen zu wenig und zu teuer\"",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Hubig: \"Wir bauen zu wenig und zu teuer\"",
+          "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251695"
+        }
+      ]
+    },
+    {
+      "titel": "Deutsches Ex-Kolonalgebiet im Südpazifik: Keine Unabhängigkeit für Bougainville",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Deutsches Ex-Kolonalgebiet im Südpazifik: Keine Unabhängigkeit für Bougainville",
+          "link": "https://taz.de/Deutsches-Ex-Kolonalgebiet-im-Suedpazifik/!6232818/"
+        }
+      ]
+    },
+    {
+      "titel": "Gianni Versace: Was vom Designer der Superstars bleibt",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Gianni Versace: Was vom Designer der Superstars bleibt",
+          "link": "https://www.tagesschau.de/kultur/modeschoepfer-gianni-versace-80-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Gehackte Behördendaten: Immer mehr junge Menschen in Russland nehmen sich das Leben",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Gehackte Behördendaten: Immer mehr junge Menschen in Russland nehmen sich das Leben",
+          "link": "https://taz.de/Immer-mehr-junge-Menschen-in-Russland-nehmen-sich-das-Leben/!6234800/"
+        }
+      ]
+    },
+    {
+      "titel": "Serienvergewaltiger: Marvin S. zu zwölf Jahren Haft verurteilt",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Serienvergewaltiger: Marvin S. zu zwölf Jahren Haft verurteilt",
+          "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/serienvergewaltiger-marvin-s-zu-zwoelf-jahren-haft-verurteilt-201736838.html"
+        }
+      ]
+    },
+    {
+      "titel": "Riedel: \"Es geht um das Mindestmaß guter Pflege\"",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Riedel: \"Es geht um das Mindestmaß guter Pflege\"",
+          "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251693"
+        }
+      ]
+    },
+    {
+      "titel": "Ausstellungen von Tanja Ostojić: Mit vollem Körpereinsatz",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Ausstellungen von Tanja Ostojić: Mit vollem Körpereinsatz",
+          "link": "https://taz.de/Ausstellungen-von-Tanja-Ostojic/!6230926/"
+        }
+      ]
+    },
+    {
+      "titel": "Hawala-Geldtransfers: Schleuser, Drogenhändler und Betrüger nutzen ihren Service",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Hawala-Geldtransfers: Schleuser, Drogenhändler und Betrüger nutzen ihren Service",
+          "link": "https://www.faz.net/aktuell/politik/inland/hawala-die-banker-der-organisierten-kriminalitaet-accg-201729758.html"
+        }
+      ]
+    },
+    {
+      "titel": "Rüstungsexporte an Israel: Deutschland liefert weiter Waffen",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Rüstungsexporte an Israel: Deutschland liefert weiter Waffen",
+          "link": "https://taz.de/Ruestungsexporte-an-Israel/!6235079/"
+        }
+      ]
+    },
+    {
+      "titel": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit",
+          "link": "https://www.tagesschau.de/ausland/europa/nato-aussenminister-106.html"
+        }
+      ]
+    },
+    {
+      "titel": "NS-Doku-Drama „Block 10“: Der Schrecken auf der Netzhaut",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "NS-Doku-Drama „Block 10“: Der Schrecken auf der Netzhaut",
+          "link": "https://taz.de/Doku-Drama-Block-10-zeigt-Folter-an-Juedinnen-in-Auschwitz-schonungslos-Das-wirft-ethische-und-aesthetische-Fragen-auf/!6234752/"
+        }
+      ]
+    },
+    {
+      "titel": "Estland: In dieser Stadt spüren Menschen die Grenzschließung",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Estland: In dieser Stadt spüren Menschen die Grenzschließung",
+          "link": "https://www.zdfheute.de/video/politik-estland-russland-grenze-narva-schliessung-video-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Das Wirtschaftssystem und seine Folgen: Sozialismus oder Apokalypse",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Das Wirtschaftssystem und seine Folgen: Sozialismus oder Apokalypse",
+          "link": "https://taz.de/Das-Wirtschaftssystem-und-seine-Folgen/!6234761/"
+        }
+      ]
+    },
+    {
+      "titel": "Cafés der Modehäuser: Warum eigene Cafés die „wildesten Träume“ der Modemarken übertreffen",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Cafés der Modehäuser: Warum eigene Cafés die „wildesten Träume“ der Modemarken übertreffen",
+          "link": "https://www.faz.net/aktuell/besser-leben/essen/modecafes-von-louis-vuitton-bis-gucci-warum-sie-so-erfolgreich-sind-accg-201704392.html"
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche Bahn will mehr Geld in Sicherheit investieren",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Deutsche Bahn will mehr Geld in Sicherheit investieren",
+          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-sicherheit-investition-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Festnahme wegen Terrorverdacht: Mann soll Messerangriff mit Liveübertragung geplant haben",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Festnahme wegen Terrorverdacht: Mann soll Messerangriff mit Liveübertragung geplant haben",
+          "link": "https://taz.de/Festnahme-wegen-Terrorverdacht/!6235107/"
+        }
+      ]
+    },
+    {
+      "titel": "Schlackenkegel in Ungarn, Nebel am Feldberg, \"Wunschwand\" in New York",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Schlackenkegel in Ungarn, Nebel am Feldberg, \"Wunschwand\" in New York",
+          "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10602.html"
+        }
+      ]
+    },
+    {
+      "titel": "Phänomen „Robomobbing“: Wenn der Mensch die Maschine sabotiert",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Phänomen „Robomobbing“: Wenn der Mensch die Maschine sabotiert",
+          "link": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/robomobbing-warum-beschaeftigte-die-firmen-ki-sabotieren-accg-201673529.html"
+        }
+      ]
+    },
+    {
+      "titel": "So geht es den deutschen Soldaten an der Nato-Ostflanke",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "So geht es den deutschen Soldaten an der Nato-Ostflanke",
+          "link": "https://www.zdfheute.de/politik/pistorius-reise-litauen-brigade-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Klüssendorf lässt Zustimmung zum Rentenkompromiss offen",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Klüssendorf lässt Zustimmung zum Rentenkompromiss offen",
+          "link": "https://www.zdfheute.de/politik/deutschland/kluessendorf-rente-debatte-streit-spd-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Wie Deutschlands Schulden andere Eurostaaten belasten",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Wie Deutschlands Schulden andere Eurostaaten belasten",
+          "link": "https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "NATO-Treffen: Doorstep der EU-Außenbeauftragten Kaja Kallas",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "NATO-Treffen: Doorstep der EU-Außenbeauftragten Kaja Kallas",
+          "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-vor-ort/ua-phoenix-nachgefragt-mi-a-5248268.html"
+        }
+      ]
+    },
+    {
+      "titel": "Grönemeyer kündigt neues Album an - und weitere Tour",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Grönemeyer kündigt neues Album an - und weitere Tour",
+          "link": "https://www.zdfheute.de/panorama/prominente/herbert-groenemeyer-album-tour-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "ZDF-Gala: Wer sind die Sportler des Jahres?",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "ZDF-Gala: Wer sind die Sportler des Jahres?",
+          "link": "https://www.zdfheute.de/video/zdf-mittagsmagazin/sportler-des-jahres-2026-wahlen-baden-baden-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Kabinett billigt \"Gebäudetyp E\" - Bauen soll wieder billiger werden",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Kabinett billigt \"Gebäudetyp E\" - Bauen soll wieder billiger werden",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/kabinett-gebaeudetyp-e-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Weihnachtsempfehlungen: Ratschläge für Unentschlossene",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Weihnachtsempfehlungen: Ratschläge für Unentschlossene",
+          "link": "https://www.faz.net/aktuell/feuilleton/debatten/buecher-filme-serien-geschenktipps-zu-weihnachten-201710072.html"
+        }
+      ]
+    },
+    {
+      "titel": "Energie: So wollen CDU/CSU und SPD das deutsche Stromsystem umbauen",
+      "medien": [
+        "Spiegel"
+      ],
+      "artikel": [
+        {
+          "quelle": "Spiegel",
+          "titel": "Energie: So wollen CDU/CSU und SPD das deutsche Stromsystem umbauen",
+          "link": "https://www.spiegel.de/wirtschaft/soziales/energie-so-wollen-cdu-csu-und-spd-das-deutsche-stromsystem-umgebauen-a-690f1210-6557-4728-a246-6687b46f0abb#ref=rss"
+        }
+      ]
+    },
+    {
+      "titel": "Arizona: Massencrash durch Staubsturm",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Arizona: Massencrash durch Staubsturm",
+          "link": "https://www.zdfheute.de/video/highway-crash-arizona-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Auktionsvorschau München: Frischer Wind für die Wand",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Auktionsvorschau München: Frischer Wind für die Wand",
+          "link": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/winter-auktionen-bei-ketterer-was-ist-zu-erwarten-accg-201717785.html"
+        }
+      ]
+    },
+    {
+      "titel": "Alicia Keys tritt bei Super Bowl 2027 auf",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Alicia Keys tritt bei Super Bowl 2027 auf",
+          "link": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Ultras Dynamo - das steckt hinter der Razzia",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Ultras Dynamo - das steckt hinter der Razzia",
+          "link": "https://www.tagesschau.de/investigativ/ndr/dynamo-dresden-ultras-razzia-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Nutzung generativer KI in Deutschland steigt",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Nutzung generativer KI in Deutschland steigt",
+          "link": "https://www.zdfheute.de/digitales/wie-viele-ki-nutzen-statistik-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "42 Prozent der Deutschen nutzen generative KI",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "42 Prozent der Deutschen nutzen generative KI",
+          "link": "https://www.zdfheute.de/video/zdfheute-xpress/ki-nutzung-steigt-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Dobrindt: Generelles Böllerverbot \"aktuell nicht zu erwarten\"",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Dobrindt: Generelles Böllerverbot \"aktuell nicht zu erwarten\"",
+          "link": "https://www.zdfheute.de/politik/deutschland/innenminister-dobrindt-boellerverbot-feuerwerk-silvester-innenministerkonferenz-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Anstatt Manschette: Wie verlässlich messen Smartwatches den Blutdruck?",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Anstatt Manschette: Wie verlässlich messen Smartwatches den Blutdruck?",
+          "link": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/blutdruck-per-smartwatch-messen-wie-verlaesslich-ist-das-accg-201659336.html"
+        }
+      ]
+    },
+    {
+      "titel": "Schwerer Sturm trifft Südkalifornien",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Schwerer Sturm trifft Südkalifornien",
+          "link": "https://www.zdfheute.de/panorama/kalifornien-sturm-ueberschwemmungen-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Unwetter in Südkalifornien: Straßen stehen unter Wasser",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Unwetter in Südkalifornien: Straßen stehen unter Wasser",
+          "link": "https://www.zdfheute.de/video/panorama-kalifornien-los-angeles-ueberschwemmung-video-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Werden Energiekosten für die Industrie zum Standort-Killer?",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Werden Energiekosten für die Industrie zum Standort-Killer?",
+          "link": "https://www.zdfheute.de/wirtschaft/energie-energiekosten-strompreise-gas-industrie-investition-deutschland-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Kombi-Impfstoff gegen Corona und Grippe erstmals verimpft",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Kombi-Impfstoff gegen Corona und Grippe erstmals verimpft",
+          "link": "https://www.zdfheute.de/ratgeber/gesundheit/impfung-grippe-covid-kombi-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Ende des Fonds Sexueller Missbrauch: „Sie wurden einfach überhört“",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Ende des Fonds Sexueller Missbrauch: „Sie wurden einfach überhört“",
+          "link": "https://taz.de/Ende-des-Fonds-Sexueller-Missbrauch/!6232841/"
+        }
+      ]
+    },
+    {
+      "titel": "Taschendiebe auf dem Weihnachtsmarkt: Die häufigsten Tricks",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Taschendiebe auf dem Weihnachtsmarkt: Die häufigsten Tricks",
+          "link": "https://www.zdfheute.de/ratgeber/taschentiebstahl-weihnachtsmarkt-tricks-diebstahl-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Bunte Weihnachtsparade begeistert Bolivien",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Bunte Weihnachtsparade begeistert Bolivien",
+          "link": "https://www.zdfheute.de/video/weihnachtsparade-in-bolivien-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Bürgerrechtsbewegung in den USA: Ein Traubenboykott gegen Hungerlöhne",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Bürgerrechtsbewegung in den USA: Ein Traubenboykott gegen Hungerlöhne",
+          "link": "https://taz.de/Buergerrechtsbewegung-in-den-USA/!6224502/"
+        }
+      ]
+    },
+    {
+      "titel": "Haushalte haben 2025 mehr Heizenergie verbraucht",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Haushalte haben 2025 mehr Heizenergie verbraucht",
+          "link": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Studien zum Renteneintritt: Früher in Rente, aber länger in Arbeit",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Studien zum Renteneintritt: Früher in Rente, aber länger in Arbeit",
+          "link": "https://taz.de/Studien-zum-Renteneintritt/!6235053/"
+        }
+      ]
+    },
+    {
+      "titel": "Spritpreisdeckel: Höchstpreise bald auch an Autobahntankstellen",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Spritpreisdeckel: Höchstpreise bald auch an Autobahntankstellen",
+          "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/spritpreisdeckel-diese-wichtigen-aenderungen-gelten-ab-januar-2027-accg-201736568.html"
+        }
+      ]
+    },
+    {
+      "titel": "Wie sich die Länder auf eine AfD-Landesregierung vorbereiten",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Wie sich die Länder auf eine AfD-Landesregierung vorbereiten",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-vorbereitung-auf-afd-regierung-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Debüt-EP des Berliner Sängers Trüstedt: Gut ist, was gut ist",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Debüt-EP des Berliner Sängers Trüstedt: Gut ist, was gut ist",
+          "link": "https://taz.de/Debuet-EP-des-Berliner-Saengers-Truestedt/!6231526/"
+        }
+      ]
+    },
+    {
+      "titel": "Burda vor Gericht: Der Boulevard ringt um Aufmerksamkeit",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Burda vor Gericht: Der Boulevard ringt um Aufmerksamkeit",
+          "link": "https://taz.de/Joerg-Pilawa-gegen-Burda-Verlag-Gericht-entscheidet-ueber-irrefuehrende-Fotomontage/!6234813/"
+        }
+      ]
+    },
+    {
+      "titel": "Intensivmediziner: Willen der Patienten berücksichtigen",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Intensivmediziner: Willen der Patienten berücksichtigen",
+          "link": "https://www.zdfheute.de/politik/deutschland/divi-notfallmedizin-intensivstationen-patienten-kongress-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Verteidigungsetat im Bundeshaushalt: Wenn der Geldabfluss verstopft ist",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Verteidigungsetat im Bundeshaushalt: Wenn der Geldabfluss verstopft ist",
+          "link": "https://taz.de/Verteidigungsetat-im-Bundeshaushalt/!6234741/"
+        }
+      ]
+    },
+    {
+      "titel": "Er will Kinder, sie nicht: Ist Co-Parenting die Lösung?",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Er will Kinder, sie nicht: Ist Co-Parenting die Lösung?",
+          "link": "https://www.zdfheute.de/video/panorama-kinderwunsch-coparenting-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Muster seit ETF-Boom: „Buy the dip“ als Erfolgsstrategie an der Börse",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Muster seit ETF-Boom: „Buy the dip“ als Erfolgsstrategie an der Börse",
+          "link": "https://www.faz.net/aktuell/finanzen/buy-the-dip-wie-anleger-mit-dax-ruecksetzern-und-etf-sparplaenen-vermoegen-aufbauen-accg-201733273.html"
+        }
+      ]
+    },
+    {
+      "titel": "Schwammstadt: Ein Hoch auf die Regentonne",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Schwammstadt: Ein Hoch auf die Regentonne",
+          "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/garten/regenwasser-sinnvoll-nutzen-so-sparen-sie-trinkwasser-und-kuehlen-staedte-accg-201658585.html"
+        }
+      ]
+    },
+    {
+      "titel": "Edo-Tokyo-Museum: Die Menschheitsmetropole",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Edo-Tokyo-Museum: Die Menschheitsmetropole",
+          "link": "https://www.faz.net/aktuell/reise/beruehmtes-stadtmuseum-in-tokio-wiedereroeffnet-accg-200958233.html"
+        }
+      ]
+    },
+    {
+      "titel": "Lösung der Riemannschen Vermutung: Bedroht KI die Mathematik?",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Lösung der Riemannschen Vermutung: Bedroht KI die Mathematik?",
+          "link": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Thorsten Frei: Rentenverhandlung \"auf der Zielgeraden\"",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Thorsten Frei: Rentenverhandlung \"auf der Zielgeraden\"",
+          "link": "https://www.zdfheute.de/video/politik-frei-lanz-rente-rentenstreit-video-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Dacia Spring: Zweiter Frühling",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Dacia Spring: Zweiter Frühling",
+          "link": "https://www.faz.net/aktuell/technik-motor/motor/dacia-spring-im-test-zweite-generation-mit-mehr-platz-und-250-km-reichweite-accg-201678361.html"
+        }
+      ]
+    },
+    {
+      "titel": "\"Die Nato hat die Lage im Griff\"",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "\"Die Nato hat die Lage im Griff\"",
+          "link": "https://www.zdfheute.de/politik/ausland/nato-treffen-bruessel-ukraine-krieg-russland-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Kompromiss beim Spritpreis: Regierung macht den Drei-Faktor-Deckel drauf",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Kompromiss beim Spritpreis: Regierung macht den Drei-Faktor-Deckel drauf",
+          "link": "https://taz.de/Kompromiss-beim-Spritpreis/!6235037/"
+        }
+      ]
+    },
+    {
+      "titel": "Kaulitz-Brüder verraten die Saal-Wette für die Show in Halle",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Kaulitz-Brüder verraten die Saal-Wette für die Show in Halle",
+          "link": "https://www.zdfheute.de/panorama/wetten-dass-kaulitz-saalwette-geburtstag-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Debatte über ein Böllerverbot: Volkes Wille",
+      "medien": [
+        "taz"
+      ],
+      "artikel": [
+        {
+          "quelle": "taz",
+          "titel": "Debatte über ein Böllerverbot: Volkes Wille",
+          "link": "https://taz.de/Debatte-um-ein-Boellerverbot/!6234802/"
+        }
+      ]
+    },
+    {
+      "titel": "Reparaturstau: KI findet 5000 Fritzbox-Schwachstellen – wer repariert sie?",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Reparaturstau: KI findet 5000 Fritzbox-Schwachstellen – wer repariert sie?",
+          "link": "https://www.faz.net/premium/digitalwirtschaft/kuenstliche-intelligenz/fritzbox-ki-findet-5000-schwachstellen-doch-die-reparatur-kommt-nicht-hinterher-accg-201735039.html"
+        }
+      ]
+    },
+    {
+      "titel": "Soziale Unterschiede: Was tun, wenn der beste Freund steinreich ist?",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Soziale Unterschiede: Was tun, wenn der beste Freund steinreich ist?",
+          "link": "https://www.faz.net/aktuell/wissen/geist-soziales/ungleiche-freundschaften-was-tun-wenn-der-kumpel-steinreich-ist-accg-201716935.html"
+        }
+      ]
+    },
+    {
+      "titel": "Am Times Square sollen Wünsche wahr werden",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Am Times Square sollen Wünsche wahr werden",
+          "link": "https://www.zdfheute.de/video/panorama-new-york-times-square-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Destillation: Was kleine KI-Modelle von großen lernen können, und was nicht",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Destillation: Was kleine KI-Modelle von großen lernen können, und was nicht",
+          "link": "https://www.faz.net/premium/digitalwirtschaft/kuenstliche-intelligenz/ki-destillation-was-kleine-modelle-wirklich-von-grossen-lernen-koennen-accg-201734697.html"
+        }
+      ]
+    },
+    {
+      "titel": "Kundendienst: Sierras KI-Agenten sollen bald Deutschlands Konzerne bedienen",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Kundendienst: Sierras KI-Agenten sollen bald Deutschlands Konzerne bedienen",
+          "link": "https://www.faz.net/premium/digitalwirtschaft/kuenstliche-intelligenz/bret-taylors-ki-firma-sierra-greift-das-lizenzgeschaeft-an-accg-201731432.html"
+        }
+      ]
+    },
+    {
+      "titel": "KI-Podcast: „KI-Steuer? Ich kann mir diese Bürokratie gar nicht vorstellen“",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "KI-Podcast: „KI-Steuer? Ich kann mir diese Bürokratie gar nicht vorstellen“",
+          "link": "https://www.faz.net/podcasts/f-a-z-digitalwirtschaft/f-a-z-kuenstliche-intelligenz-podcast/michael-huether-wie-ki-die-deutsche-wirtschaft-voranbringen-kann-201731304.html"
+        }
+      ]
+    },
+    {
+      "titel": "Podcast 15 Minuten: Böllerverbot, Ford-Produktionsstopp, Obdachloser sammelt Spenden",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "Podcast 15 Minuten: Böllerverbot, Ford-Produktionsstopp, Obdachloser sammelt Spenden",
+          "link": "https://www.tagesschau.de/multimedia/podcast/15-minuten/15min-podcast-boellerverbot-ford-spendensammlung-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "11KM-Podcast: Mietenkrise - warum ist Wohnen so teuer?",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "11KM-Podcast: Mietenkrise - warum ist Wohnen so teuer?",
+          "link": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-mietenkrise-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "So nutzen Kriminelle das Untergrund-Finanzsystem Hawala",
+      "medien": [
+        "tagesschau"
+      ],
+      "artikel": [
+        {
+          "quelle": "tagesschau",
+          "titel": "So nutzen Kriminelle das Untergrund-Finanzsystem Hawala",
+          "link": "https://www.tagesschau.de/investigativ/mdr/hawala-geldwaesche-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Das Leben der Eisberge",
+      "medien": [
+        "ZDFheute"
+      ],
+      "artikel": [
+        {
+          "quelle": "ZDFheute",
+          "titel": "Das Leben der Eisberge",
+          "link": "https://www.zdf.de/video/dokus/terra-x-112/terra-x-das-leben-der-eisberege-doku-100"
+        }
+      ]
+    },
+    {
+      "titel": "Kolumne „Midlife-Crisis“: Warum tun alle so, als sei KI eine super Sache?",
+      "medien": [
+        "FAZ"
+      ],
+      "artikel": [
+        {
+          "quelle": "FAZ",
+          "titel": "Kolumne „Midlife-Crisis“: Warum tun alle so, als sei KI eine super Sache?",
+          "link": "https://www.faz.net/aktuell/besser-leben/psychologie/einsamkeit-im-ki-zeitalter-warum-wir-mit-automaten-sprechen-accg-201730603.html"
+        }
+      ]
+    }
+  ],
+  "pro_quelle": {
+    "tagesschau": [
+      {
+        "titel": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+        "link": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
+      },
+      {
+        "titel": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
+        "link": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html"
+      },
+      {
+        "titel": "tagesschau 20:00 Uhr",
+        "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694156.html"
+      }
+    ],
+    "ZDFheute": [
+      {
+        "titel": "Linke: Würden CDU-Kandidaten in Sachsen-Anhalt unterstützen",
+        "link": "https://www.zdfheute.de/politik/deutschland/lanz-von-angern-throm-betschka-bsw-afd-siegmund-sachsen-anhalt-100.html"
+      },
+      {
+        "titel": "Knobloch und Friedman reisen nach Magdeburg",
+        "link": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-knobloch-friedman-besorgt-100.html"
+      },
+      {
+        "titel": "US-Gericht erlaubt Hinrichtung von Fort-Hood-Attentäter",
+        "link": "https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-erlaubnis-100.html"
+      }
+    ],
+    "Deutschlandfunk": [
+      {
+        "titel": "Medienbericht - Bundesregierung will Waffensysteme für den Weltraum beschaffen",
+        "link": "https://www.deutschlandfunk.de/bundesregierung-will-waffensysteme-fuer-den-weltraum-beschaffen-100.html"
+      },
+      {
+        "titel": "Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe",
+        "link": "https://www.deutschlandfunk.de/deutsche-botschaft-bei-kiew-beschaedigt-merz-verurteilt-angriffe-100.html"
+      },
+      {
+        "titel": "Brüssel - NATO-Außenminister äußern Besorgnis wegen Entwicklung des Ukraine-Krieges",
+        "link": "https://www.deutschlandfunk.de/nato-aussenminister-aeussern-besorgnis-wegen-entwicklung-des-ukraine-krieges-108.html"
+      }
+    ],
+    "Spiegel": [
+      {
+        "titel": "Russland und die Schattenflotte: Bundespolizei-Chef flog für Geheim-Gespräche nach Moskau",
+        "link": "https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-bundespolizei-chef-flog-fuer-geheim-gespraeche-nach-moskau-a-1b96a937-3f7b-4843-baf8-1410c7bfab4a#ref=rss"
+      },
+      {
+        "titel": "News: Verfassungsschutz wappnet sich gegen AfD, Nvidia-Chef Jensen Huang vor Senatsausschuss, Kinostart »You Can See Everything«",
+        "link": "https://www.spiegel.de/politik/deutschland/news-verfassungsschutz-wappnet-sich-gegen-afd-nvidia-chef-jensen-huang-vor-senatsausschuss-kinostart-you-can-see-everything-a-b27e06b4-28f5-4fd1-b95e-08fe329300b5#ref=rss"
+      },
+      {
+        "titel": "CDU in Sachsen-Anhalt: Zukunft der CDU steht in Magdeburg auf dem Spiel",
+        "link": "https://www.spiegel.de/politik/deutschland/cdu-in-sachsen-anhalt-zukunft-der-cdu-steht-in-magdeburg-auf-dem-spiel-a-af131eaa-1df1-4136-a629-8dee8849fc11#ref=rss"
+      }
+    ],
+    "Zeit Online": [
+      {
+        "titel": "Der Ruf des Unvollendeten: «Lange in meinem Kopf»: Grand-Slam-Frust belastete Zverev",
+        "link": "https://www.zeit.de/news/2026-12/03/lange-in-meinem-kopf-grand-slam-frust-belastete-zverev"
+      },
+      {
+        "titel": "Soziales: «Sicherheitsnetz» im Winter – wie Obdachlosen geholfen wird",
+        "link": "https://www.zeit.de/news/2026-12/03/sicherheitsnetz-im-winter-wie-obdachlosen-geholfen-wird"
+      },
+      {
+        "titel": "Wetter in Bayern: Achtung - es kann wieder glatt werden",
+        "link": "https://www.zeit.de/news/2026-12/03/achtung-es-kann-wieder-glatt-werden"
+      }
+    ],
+    "Süddeutsche": [
+      {
+        "titel": "Organisierte Kriminalität: „Gen-Z-Mafia“ in Deutschland: Jung, brutal und skrupellos",
+        "link": "https://www.sueddeutsche.de/panorama/genz-mafia-organisierte-kriminalitaet-bka-berlin-tuerkei-schutzgeld-gewalt-als-dienstleistung-daltons-li.3588325"
+      },
+      {
+        "titel": "USA: Militärhinrichtung in Texas kann nun doch vollzogen werden",
+        "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754"
+      },
+      {
+        "titel": "DFB-Pokal: Ebnoutalib schießt den BVB aus dem Pokal",
+        "link": "https://www.sueddeutsche.de/sport/dfb-pokal-achtelfinale-dortmund-bvb-eintracht-frankfurt-li.3590036"
+      }
+    ],
+    "FAZ": [
+      {
+        "titel": "Philantrophie: Warren Buffett und die Kunst des Gebens",
+        "link": "https://www.faz.net/aktuell/finanzen/warren-buffett-wie-der-investor-milliarden-fuer-das-wohl-der-welt-spendete-accg-201739335.html"
+      },
+      {
+        "titel": "Warren Buffett: Einer aus einer anderen Zeit",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/warren-buffett-ein-investor-dem-rendite-und-redlichkeit-gleich-viel-galten-201736933.html"
+      },
+      {
+        "titel": "Die Buffett-Strategie: Elf Millionen Prozent Rendite",
+        "link": "https://www.faz.net/aktuell/finanzen/buffett-wie-der-anti-boersen-zocker-11-millionen-prozent-rendite-schaffte-201736884.html"
+      }
+    ],
+    "Welt": [
+      {
+        "titel": "Schulze warnt vor „Experimentierfeld“ unter AfD",
+        "link": "https://www.welt.de/videos/video6b10f907901e76113b4659b8/sachsen-anhalt-schulze-warnt-vor-experimentierfeld-unter-afd.html"
+      },
+      {
+        "titel": "Laut Dobrindt könnten staatliche Akteure Tiefkühlschränke abgetaut haben",
+        "link": "https://www.welt.de/politik/deutschland/video6b10f8f0901e76113b4659b4/angriffe-auf-supermaerkte-laut-dobrindt-koennten-staatliche-akteure-tiefkuehlschraenke-abgetaut-haben.html"
+      },
+      {
+        "titel": "Richterin wird für Foto mit Joan Baez entlassen – jetzt verklagt sie die Trump-Regierung",
+        "link": "https://www.welt.de/vermischtes/article6b10ead3901e76113b46594d/einwanderungspolitik-richterin-wird-fuer-foto-mit-joan-baez-entlassen-jetzt-verklagt-sie-die-trump-regierung.html"
+      }
+    ],
+    "taz": [
+      {
+        "titel": "Verbot von KI für Nacktbilder: Jetzt sind die Männer dran",
+        "link": "https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/"
+      },
+      {
+        "titel": "Ostbeauftragte Kaiser zu Sachsen-Anhalt: „Das Schlimmste wäre, zu resignieren“",
+        "link": "https://taz.de/Ostbeauftragte-zu-Sachsen-Anhalt-Das-Schlimmste-waere-zu-resignieren/!6235039/"
+      },
+      {
+        "titel": "Spritpreisdeckel: Ein Geschenk an die Benzinlobby",
+        "link": "https://taz.de/Spritpreisdeckel-Oekologische-und-oekonomische-Fehlentscheidung/!6229948/"
+      }
+    ]
+  }
+}
