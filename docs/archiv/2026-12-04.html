@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 04.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Friday, 04. December 2026 &middot; 07:06 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">338 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Drohneneinschlag bei deutscher Botschaft - Wadephul: Russland nimmt bei Angriffen Schäden an ausländischen Botschaften bewusst in Kauf</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/wadephul-russland-nimmt-bei-angriffen-schaeden-an-auslaendischen-botschaften-bewusst-in-kauf-110.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Drohneneinschlag bei deutscher Botschaft - Wadephul: Russland nimmt bei Angriffen Schäden an ausländischen Botschaften bewusst in Kauf</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen</span></a></li><li><a href="https://www.zdfheute.de/politik/wadephul-osze-lugano-russland-russischer-botschafter-drohne-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Wadephul wirft Russland Provokation vor</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/merz-drohne-deutsche-botschaft-kiew-ukraine-krieg-russland-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Merz verurteilt Beschädigung deutscher Botschaft</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Befragung im Senat - Trump signalisiert Grenzen für Unterstützung von Nvidia-Chef Jensen Huang</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/trump-signalisiert-grenzen-fuer-unterstuetzung-von-nvidia-chef-jensen-huang-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Befragung im Senat - Trump signalisiert Grenzen für Unterstützung von Nvidia-Chef Jensen Huang</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Anhörung vor dem Senat: Die Demontage von Jensen Huang</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“</span></a></li><li><a href="https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Jensen Huang: Der »Ich weiß es nicht mehr so genau«-CEO von Nvidia in der Senatsanhörung</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>Liveblog Ukrainekrieg: Russischer Botschafter wirft Deutschland Eskalationskurs vor</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russischer-botschafter-wirft-deutschland-eskalationskurs-vor-faz-110683325.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Liveblog Ukrainekrieg: Russischer Botschafter wirft Deutschland Eskalationskurs vor</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/botschafter-einbestellung-ukraine-krieg-russland-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Bundesregierung bestellt russischen Botschafter ein</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ukraine/auf-russisch-zu-protestieren-reicht-nicht-201741473.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Angriff auf Kiew: Auf Russisch zu protestieren reicht nicht</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Magdeburg - CDU-Abgeordnete lehnen Kandidatin von SPD und Grünen für Ministerpräsidentenwahl in Sachsen-Anhalt ab</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/cdu-abgeordnete-lehnen-kandidatin-von-spd-und-gruenen-fuer-ministerpraesidentenwahl-in-sachsen-anhal-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Magdeburg - CDU-Abgeordnete lehnen Kandidatin von SPD und Grünen für Ministerpräsidentenwahl in Sachsen-Anhalt ab</span></a></li><li><a href="https://www.tagesschau.de/tagesthemen/video-1694850.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">SPD und Grüne schlagen gemeinsame Kandidatin für Ministerpräsidentenwahl in Sachsen-Anhalt vor</span></a></li><li><a href="https://taz.de/Gemeinsame-Kandidatin-gegen-die-AfD/!6235919/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Gemeinsame Kandidatin gegen die AfD: SPD und Grüne schlagen Arbeitsministerin vor</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Großbritannien - Schauspieler Russell Brand legt Berufung gegen Verurteilung wegen Vergewaltigung ein</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/schauspieler-russell-brand-legt-berufung-gegen-verurteilung-wegen-vergewaltigung-ein-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Großbritannien - Schauspieler Russell Brand legt Berufung gegen Verurteilung wegen Vergewaltigung ein</span></a></li><li><a href="https://www.zdfheute.de/panorama/prominente/russell-brand-berufung-urteil-haftstrafe-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Russell Brand legt Berufung gegen Urteil und Haftstrafe ein</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/kriminalitaet/russell-brand-legt-berufung-gegen-urteil-und-haftstrafe-ein-accg-201743213.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">SEXUALSTRAFTÄTER: Russell Brand legt Berufung gegen Urteil und Haftstrafe ein</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>Bei Dringlichkeit: Facharzttermin in sieben Tagen – klappt das?</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/linnemann-plant-sieben-tage-garantie-fuer-facharzttermine-201741540.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Bei Dringlichkeit: Facharzttermin in sieben Tagen – klappt das?</span></a></li><li><a href="https://www.sueddeutsche.de/politik/facharzttermin-sieben-tage-garantie-linnemann-li.3590459" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Facharzttermine: Patienten sollen nicht länger als sieben Tage warten müssen</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/facharzt-garantie-sieben-tage-linnemann-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Zum Facharzt binnen sieben Tagen: Linnemann plant Garantie</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Pistorius wendet sich erstmals auf Russisch an Putin</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/video/pistorius-russisch-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Pistorius wendet sich erstmals auf Russisch an Putin</span></a></li><li><a href="https://www.faz.net/video/pistorius-macht-putin-ansage-auf-russisch-201741857.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">„Potential für Eskalation“: Pistorius macht Putin Ansage auf Russisch</span></a></li><li><a href="https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6235619/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">+++ Nachrichten im Ukrainekrieg +++: Pistorius ermahnt Putin auf Russisch</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>&quot;Verheerende Woche für Kiew&quot;, Vassili Golod, ARD Kiew, zur Lage in Ukraine</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/video/video-1694904.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">&quot;Verheerende Woche für Kiew&quot;, Vassili Golod, ARD Kiew, zur Lage in Ukraine</span></a></li><li><a href="https://www.sueddeutsche.de/politik/ukraine-kiew-drohnenangriffe-russland-luftabwehr-saporischschija-charkiw-li.3590222" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Ukraine: Russland terrorisiert Kiew</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Aktuelles zum Krieg in der Ukraine</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Krieg in der Ukraine: Deutschland liefert Ukraine weitere Flugabwehrraketen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Israel: Eisenkot zeigt sich optimistisch über Regierungsbildung in Israel</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-regierungsbildung-israel-naftali-bennett-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Israel: Eisenkot zeigt sich optimistisch über Regierungsbildung in Israel</span></a></li><li><a href="https://www.deutschlandfunk.de/weitere-schritte-richtung-regierungsbildung-in-israel-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Eisenkot - Weitere Schritte Richtung Regierungsbildung in Israel</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Sachsen-Anhalt - AfD-Politiker führt künftig Kontrollgremium für Verfassungsschutz</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/afd-politiker-fuehrt-kuenftig-kontrollgremium-fuer-verfassungsschutz-110.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sachsen-Anhalt - AfD-Politiker führt künftig Kontrollgremium für Verfassungsschutz</span></a></li><li><a href="https://www.tagesschau.de/video/video-1694888.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">AfD-Politiker Rausch leitet künftig Verfassungsschutz-Kontrollgremium in Sachsen-Anhalt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Bonn - Prien stellt sich Teilnehmerfragen bei Kinder- und Jugendgipfel</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/prien-stellt-sich-teilnehmerfragen-bei-kinder-und-jugendgipfel-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bonn - Prien stellt sich Teilnehmerfragen bei Kinder- und Jugendgipfel</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/kinder-jugend-gipfel-bundesregierung-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Kinder- und Jugendgipfel in Bonn: Der Politik selbst Anregungen geben</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Treffen in Paris - Länder beraten bei internationaler Konferenz zu Vorgehen gegen russische Schattenflotte</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/laender-beraten-bei-internationaler-konferenz-zu-vorgehen-gegen-russische-schattenflotte-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Treffen in Paris - Länder beraten bei internationaler Konferenz zu Vorgehen gegen russische Schattenflotte</span></a></li><li><a href="https://taz.de/Vorgehen-gegen-russische-Schattenflotte/!6235724/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Vorgehen gegen russische Schattenflotte: Ahmetović will Bundestagsmandat prüfen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Mann stiehlt Rad von Mondfahrzeug – und bietet es auf Facebook an</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/vermischtes/article6b122643d08af517bfabcae2/raumfahrtbehoerde-nasa-mann-stiehlt-rad-von-mondfahrzeug-und-bietet-es-auf-facebook-an.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Mann stiehlt Rad von Mondfahrzeug – und bietet es auf Facebook an</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/kriminalitaet/rad-von-mondfahrzeug-gestohlen-und-bei-facebook-angeboten-accg-201743247.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">NASA: Rad von Mondfahrzeug gestohlen und bei Facebook angeboten</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Ruhrgebiet: Drei Teenager sterben bei Verkehrsunfall in Hamm</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/gesellschaft/ungluecke/drei-teenager-sterben-bei-verkehrsunfall-in-hamm-accg-201743228.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Ruhrgebiet: Drei Teenager sterben bei Verkehrsunfall in Hamm</span></a></li><li><a href="https://www.welt.de/vermischtes/article6b120da2d08af517bfabca62/ruhrgebiet-drei-teenager-sterben-bei-verkehrsunfall-fahrerin-war-erst-19-jahre-alt.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Drei Teenager sterben bei Verkehrsunfall – Fahrerin war erst 19 Jahre alt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>&quot;Glauben Sie etwa, dass Elvis noch lebt?&quot;</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/video/wirtschaft-jensen-huang-senat-befragung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;Glauben Sie etwa, dass Elvis noch lebt?&quot;</span></a></li><li><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-us-kongress-jeffrey-epstein-todesstrafe-li.3588754" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">USA: „Glauben Sie, dass Elvis noch lebt?“: US-Senatoren befragen Nvidia-Chef</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>Newsblog zu den Landtagswahlen: Sachsen-Anhalts Sozialministerin Petra Grimm-Benne soll gegen Siegmund antreten – Kritik von der CDU</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-petra-grimm-benne-gegenkandidatin-li.3590083" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Newsblog zu den Landtagswahlen: Sachsen-Anhalts Sozialministerin Petra Grimm-Benne soll gegen Siegmund antreten – Kritik von der CDU</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-ministerpraesidenten-wahl-gegenkandidatin-grimm-benne-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Petra Grimm-Benne tritt gegen Ulrich Siegmund an</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Nvidia-Chef Huang geht von Chips-Schmuggel nach China aus</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Kunstwelt-Ranking „Power 100“: Ibrahim Mahama wieder ganz oben</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Power-100-Liste-der-Zeitschrift-Art-Review-Ueber-wen-in-der-Kunstwelt-gesprochen-wird/!6235652/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Kunstwelt-Ranking „Power 100“: Ibrahim Mahama wieder ganz oben</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/kunstmarkt/kunstweltranking-power-100-im-jahr-2026-accg-201738500.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Kunstwelt-ranking: Ibrahim Mahama steht wieder an der Spitze der „Power 100“</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">20</span>
+          <h3>EU: Meta tut nicht genug gegen betrügerische Online-Inserate</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/eu-strafe-instagram-facebook-meta-droht-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">EU: Meta tut nicht genug gegen betrügerische Online-Inserate</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">21</span>
+          <h3>Regierung plant &quot;Sieben-Tage-Garantie&quot; für Facharzttermine</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Regierung plant &quot;Sieben-Tage-Garantie&quot; für Facharzttermine</span></a></li><li><a href="https://www.phoenix.de/die-woche-a-5251244.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;Sieben-Tage-Garantie für besonders dringliche Facharzttermine&quot;</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">22</span>
+          <h3>Historiker Moshe Zimmermann ist tot: Ein liberaler, weltoffener Zionist</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Moshe-Zimmermann-ist-tot/!6235720/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Historiker Moshe Zimmermann ist tot: Ein liberaler, weltoffener Zionist</span></a></li><li><a href="https://www.zdfheute.de/panorama/moshe-zimmermann-tod-israel-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Israelischer Historiker Moshe Zimmermann gestorben</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">23</span>
+          <h3>Nachruf auf Maceo Parker: 2 Prozent Jazz, 98 Prozent Funk?</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/feuilleton/musik-und-buehne/mr-funk-nachruf-auf-den-saxophonisten-maceo-parker-201741471.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Nachruf auf Maceo Parker: 2 Prozent Jazz, 98 Prozent Funk?</span></a></li><li><a href="https://taz.de/Funkmusiker-Maceo-Parker-verstorben/!6235666/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Funkmusiker Maceo Parker verstorben: 2 Prozent Jazz, 98 Prozent funkiges Zeug</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">24</span>
+          <h3>Sturzflut im Himalaya: Nepal erklärt fast 4.000 Vermisste für tot</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Sturzflut-im-Himalaya/!6235759/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Sturzflut im Himalaya: Nepal erklärt fast 4.000 Vermisste für tot</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html" target="_blank" rel="noopener">Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten</a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1694786.html" target="_blank" rel="noopener">tagesschau 20:00 Uhr</a></li><li><a href="https://www.tagesschau.de/video/video-1694888.html" target="_blank" rel="noopener">AfD-Politiker Rausch leitet künftig Verfassungsschutz-Kontrollgremium in Sachsen-Anhalt</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/ausland/maybrit-illner-ki-boom-sicherheit-gesetze-100.html" target="_blank" rel="noopener">Lauterbach: Trump ist bei KI ein Sicherheitsrisiko</a></li><li><a href="https://www.zdfheute.de/politik/deutschland/lanz-spd-111-thesen-papier-programm-lies-weidenfeld-reddig-100.html" target="_blank" rel="noopener">SPD-Politiker Olaf Lies kritisiert Thesenpapier der Partei</a></li><li><a href="https://www.zdfheute.de/panorama/prominente/russell-brand-berufung-urteil-haftstrafe-100.html" target="_blank" rel="noopener">Russell Brand legt Berufung gegen Urteil und Haftstrafe ein</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/cdu-abgeordnete-lehnen-kandidatin-von-spd-und-gruenen-fuer-ministerpraesidentenwahl-in-sachsen-anhal-100.html" target="_blank" rel="noopener">Magdeburg - CDU-Abgeordnete lehnen Kandidatin von SPD und Grünen für Ministerpräsidentenwahl in Sachsen-Anhalt ab</a></li><li><a href="https://www.deutschlandfunk.de/afd-politiker-fuehrt-kuenftig-kontrollgremium-fuer-verfassungsschutz-110.html" target="_blank" rel="noopener">Sachsen-Anhalt - AfD-Politiker führt künftig Kontrollgremium für Verfassungsschutz</a></li><li><a href="https://www.deutschlandfunk.de/trump-signalisiert-grenzen-fuer-unterstuetzung-von-nvidia-chef-jensen-huang-102.html" target="_blank" rel="noopener">Befragung im Senat - Trump signalisiert Grenzen für Unterstützung von Nvidia-Chef Jensen Huang</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-aufs-netz-rast-eine-neue-ki-bedrohung-zu-a-d0146252-4d5f-4da1-9234-f72bdb860f75#ref=rss" target="_blank" rel="noopener">Künstliche Intelligenz: Aufs Netz rast eine neue KI-Bedrohung zu</a></li><li><a href="https://www.spiegel.de/politik/deutschland/news-katherina-reiche-gegen-eeg-kompromiss-bitcoin-stuerzt-ab-jensen-huang-raeumt-chip-abfluss-ein-a-249b212f-61c9-4e00-a6b8-81174db0474f#ref=rss" target="_blank" rel="noopener">News: Katherina Reiche gegen EEG-Kompromiss, Bitcoin stürzt ab, Jensen Huang räumt Chip-Abfluss ein</a></li><li><a href="https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss" target="_blank" rel="noopener">Jensen Huang: Der »Ich weiß es nicht mehr so genau«-CEO von Nvidia in der Senatsanhörung</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/news/2026-12/04/flauschige-weihnachtsmission-neue-chance-fuer-alte-teddys" target="_blank" rel="noopener">Gegen die Wegwerfgesellschaft: Flauschige Weihnachtsmission: Neue Chance für alte Teddys</a></li><li><a href="https://www.zeit.de/wissenschaft/2026-12/geminiden-sternschnuppen-dezember-meteore-gxe" target="_blank" rel="noopener">Astronomie: Sternschnuppenregen der Geminiden erwartet</a></li><li><a href="https://www.zeit.de/news/2026-12/04/schwangere-bei-unfall-verletzt-fahrer-alkoholisiert" target="_blank" rel="noopener">Alkohol am Steuer: Schwangere bei Unfall verletzt - Fahrer alkoholisiert</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/medien/sendung-rezension-lobo-ki-risiken-li.3589812" target="_blank" rel="noopener">„Maybrit Illner“ über Tech-Bosse: Eine bemerkenswerte öffentliche Therapiesitzung über Tech-Milliardäre</a></li><li><a href="https://www.sueddeutsche.de/politik/huang-alice-spionage-sex-ki-kongress-senator-bankenausschuss-republikaner-demokraten-nvidia-trump-li.3590596" target="_blank" rel="noopener">Nvidia-Chef Huang: Kongress: „Sie haben Ihr Land verraten!“</a></li><li><a href="https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-petra-grimm-benne-gegenkandidatin-li.3590083" target="_blank" rel="noopener">Newsblog zu den Landtagswahlen: Sachsen-Anhalts Sozialministerin Petra Grimm-Benne soll gegen Siegmund antreten – Kritik von der CDU</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html" target="_blank" rel="noopener">Anhörung vor dem Senat: Die Demontage von Jensen Huang</a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html" target="_blank" rel="noopener">Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“</a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/nvidia-chips-in-china-wie-washington-die-westliche-sicherheit-verspielte-201736280.html" target="_blank" rel="noopener">Nvidia-Affäre: Die Sicherheit verhökert</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/politik/deutschland/video6b124a5ad08af517bfabcc66/geheime-unterlagen-verfassungsschutz-plant-laut-medienberichten-v-leute-aus-sachsen-anhalt-abzuziehen.html" target="_blank" rel="noopener">Verfassungsschutz plant laut Medienberichten, V-Leute aus Sachsen-Anhalt abzuziehen</a></li><li><a href="https://www.welt.de/wissenschaft/plus6b08201e1d0c4f9ebad70d15/landwirtschaft-wachse-oder-weiche-die-stille-enteignung-der-deutschen-bauern.html" target="_blank" rel="noopener">„Wachse oder weiche“ – der Kampf um Deutschlands Äcker</a></li><li><a href="https://www.welt.de/politik/ausland/video6b124ab6d08af517bfabcc72/ukraine-krieg-rubio-soll-an-putins-absichten-zweifeln-berlin-prangert-moskaus-ruchloses-verhalten-an.html" target="_blank" rel="noopener">Rubio soll an Putins Absichten zweifeln – Berlin prangert Moskaus „ruchloses Verhalten“ an</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Gruenen-Chef-Felix-Banaszak/!6235716/" target="_blank" rel="noopener">Grünen-Chef Felix Banaszak: „Ich biedere mich nicht bei den Rechten an“</a></li><li><a href="https://taz.de/Ausschreibung-fuer-neue-Gaskraftwerke/!6235657/" target="_blank" rel="noopener">Ausschreibung für neue Gaskraftwerke: Mit dem Kesselwagen in die Energiewende</a></li><li><a href="https://taz.de/Koalitionsverhandlungen-in-Israel/!6235707/" target="_blank" rel="noopener">Koalitionsverhandlungen in Israel: Bennett, der Opportunist</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b124a5ad08af517bfabcc66/geheime-unterlagen-verfassungsschutz-plant-laut-medienberichten-v-leute-aus-sachsen-anhalt-abzuziehen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Verfassungsschutz plant laut Medienberichten, V-Leute aus Sachsen-Anhalt abzuziehen</span></a></li><li><a href="https://www.zeit.de/news/2026-12/04/flauschige-weihnachtsmission-neue-chance-fuer-alte-teddys" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Gegen die Wegwerfgesellschaft: Flauschige Weihnachtsmission: Neue Chance für alte Teddys</span></a></li><li><a href="https://www.welt.de/wissenschaft/plus6b08201e1d0c4f9ebad70d15/landwirtschaft-wachse-oder-weiche-die-stille-enteignung-der-deutschen-bauern.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Wachse oder weiche“ – der Kampf um Deutschlands Äcker</span></a></li><li><a href="https://www.tagesschau.de/video/video-1694902.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Eine Woche schwerer russischer Angriffe auf die Ukraine</span></a></li><li><a href="https://www.zeit.de/wissenschaft/2026-12/geminiden-sternschnuppen-dezember-meteore-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Astronomie: Sternschnuppenregen der Geminiden erwartet</span></a></li><li><a href="https://www.zdfheute.de/briefing/sachsen-anhalt-afd-wirtschaft-neuhann-zdfheute-update-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Wirtschaftsrisiko AfD?</span></a></li><li><a href="https://www.zeit.de/news/2026-12/04/schwangere-bei-unfall-verletzt-fahrer-alkoholisiert" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Alkohol am Steuer: Schwangere bei Unfall verletzt - Fahrer alkoholisiert</span></a></li><li><a href="https://www.zeit.de/news/2026-12/04/mit-welchem-song-helene-fischer-neue-wege-geht" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">«Berühr mich»: Mit welchem Song Helene Fischer neue Wege geht</span></a></li><li><a href="https://www.zdfheute.de/video/ratgeber-finanztipps-jahreswechsel-2026-2027-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Drei Finanztipps zum Jahreswechsel</span></a></li><li><a href="https://www.spiegel.de/wirtschaft/soziales/dachdecker-wehren-sich-gegen-rolle-in-rentendebatte-a-c38dfd76-72d5-4c2a-9b7f-915e54757182#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Dachdecker wehren sich gegen Rolle in Rentendebatte</span></a></li><li><a href="https://www.faz.net/aktuell/wissen/erde-klima/hitzesommer-kostet-eu-laendern-112-milliarden-euro-an-wirtschaftsleistung-accg-201743040.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">112 Milliarden Verluste: Der Sommer kommt Europa teuer zu stehen</span></a></li><li><a href="https://www.welt.de/politik/ausland/video6b124ab6d08af517bfabcc72/ukraine-krieg-rubio-soll-an-putins-absichten-zweifeln-berlin-prangert-moskaus-ruchloses-verhalten-an.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Rubio soll an Putins Absichten zweifeln – Berlin prangert Moskaus „ruchloses Verhalten“ an</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin</span></a></li><li><a href="https://www.zeit.de/news/2026-12/04/frontalcrash-auf-b5-mann-lebensgefaehrlich-verletzt" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Unfall: Frontalcrash auf B5: Mann lebensgefährlich verletzt</span></a></li><li><a href="https://www.deutschlandfunk.de/ukraine-krieg-usa-beraten-mit-vertretern-aus-berlin-london-und-paris-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Washington - Ukraine-Krieg: USA beraten mit Vertretern aus Berlin, London und Paris</span></a></li><li><a href="https://www.deutschlandfunk.de/oppositionspolitiker-edmundo-gonz-lez-zurueck-in-venezuela-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Caracas - Oppositionspolitiker Edmundo González zurück in Venezuela</span></a></li><li><a href="https://www.deutschlandfunk.de/nordrhein-westfalens-landtag-debattiert-ueber-aus-der-auto-produktion-bei-ford-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sondersitzung - Nordrhein-Westfalens Landtag debattiert über Aus der Auto-Produktion bei Ford</span></a></li><li><a href="https://www.deutschlandfunk.de/deutschland-will-auch-2027-aufnahme-von-fluechtlingen-aus-anderen-eu-laendern-vermeiden-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Migration - Deutschland will auch 2027 Aufnahme von Flüchtlingen aus anderen EU-Ländern vermeiden</span></a></li><li><a href="https://www.deutschlandfunk.de/ex-praesident-vucic-ruft-zu-boykott-bei-praesidentschaftswahl-im-dezember-auf-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Serbien - Ex-Präsident Vucic ruft zu Boykott bei Präsidentschaftswahl im Dezember auf</span></a></li><li><a href="https://www.deutschlandfunk.de/musikpreis-1live-krone-verliehen-wdr-sender-reagiert-auf-kritik-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bielefeld - Musikpreis &quot;1Live Krone&quot; verliehen - WDR-Sender reagiert auf Kritik</span></a></li><li><a href="https://www.deutschlandfunk.de/keine-aenderungen-im-dax-befesa-verdraengt-suss-microtec-aus-dem-mdax-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Deutsche Börse - Keine Änderungen im Dax - Befesa verdrängt Suss Microtec aus dem MDax</span></a></li><li><a href="https://www.deutschlandfunk.de/erste-stromautobahn-soll-heute-eroeffnet-werden-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Energie - Erste &quot;Stromautobahn&quot; soll heute eröffnet werden</span></a></li><li><a href="https://www.deutschlandfunk.de/erstmals-mehr-reine-e-autos-als-hybride-verkauft-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Deutschland - Erstmals mehr reine E-Autos als Hybride verkauft</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 04.12.2026 um 07:06 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
