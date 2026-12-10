@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 10.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Thursday, 10. December 2026 &middot; 22:01 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">383 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Nahost - Eisenkot löst Netanjahu als israelischer Ministerpräsident ab</h3>
+          <div class="zaehler">
+            <b>9</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/eisenkot-loest-netanjahu-als-israelischer-ministerpraesident-ab-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nahost - Eisenkot löst Netanjahu als israelischer Ministerpräsident ab</span></a></li><li><a href="https://www.tagesschau.de/eilmeldung/eisenkot-wird-premier-in-israel-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Israel: Eisenkot löst Netanjahu als Premierminister ab</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/gadi-eisenkot-als-israels-neuer-premier-was-wird-er-wirklich-anders-machen-201762496.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Wechsel in Israel: Eisenkot wird nicht alles anders machen als Netanjahu</span></a></li><li><a href="https://taz.de/Regierungswechsel-in-Israel/!6237883/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Regierungswechsel in Israel: Gadi Eisenkot ist neuer Ministerpräsident in Israel</span></a></li><li><a href="https://www.zeit.de/news/2026-12/10/eisenkot-kuendigt-politischen-kurswechsel-in-israel-an" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Machtwechsel in Israel: Eisenkot löst Netanjahu ab – Israels neue Regierung startet</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-58-der-120-knessetabgeordneten-stimmen-fuer-eisenkot-faz-200583539.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Liveblog Nahost: 58 der 120 Knessetabgeordneten stimmen für Eisenkot</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b1b08afd4bc975648bf51c6/machtwechsel-netanjahu-abgeloest-eisenkot-ist-neuer-ministerpraesident-israels.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Netanjahu abgelöst – Eisenkot ist neuer Ministerpräsident Israels</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-12/eisenkot-gewinnt-vertrauensabstimmung-und-loest-netanjahu-ab" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Israel: Gadi Eisenkot ist neuer Ministerpräsident von Israel</span></a></li><li><a href="https://www.zeit.de/news/2026-12/10/eisenkot-ist-neuer-israelischer-ministerpraesident" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Wahlen: Eisenkot ist neuer israelischer Ministerpräsident</span></a></li><li><a href="https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-benjamin-netanjahu-premierminister-regierung-li.3594457" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Israel: Eisenkot löst Netanjahu als Premierminister ab</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Israel: Gadi Eisenkot ist neuer Ministerpräsident</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/gadi-eisenkot-ist-neuer-ministerpraesident-israels-201762554.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Abstimmung in Knesset: Eisenkot löst Netanjahu als Ministerpräsident Israels ab</span></a></li><li><a href="https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Israel: Eisenkot wird nach Knesset-Abstimmung neuer Ministerpräsident</span></a></li><li><a href="https://taz.de/Abstimmung-ueber-Israels-neue-Regierung/!6237688/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Abstimmung über Israels neue Regierung: Mit welchen Stimmen Eisenkot rechnen kann</span></a></li><li><a href="https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wird-eisenkot-neuer-israelischer-ministerpraesident-faz-fruehdenker-201761501.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">F.A.Z. Frühdenker: Wird Eisenkot neuer israelischer Ministerpräsident?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>EU-Kommissionspräsidentin - Ursula von der Leyen strebt keine dritte Amtszeit an</h3>
+          <div class="zaehler">
+            <b>7</b>
+            <div class="balken"><i style="width:78%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/ursula-von-der-leyen-strebt-keine-dritte-amtszeit-an-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">EU-Kommissionspräsidentin - Ursula von der Leyen strebt keine dritte Amtszeit an</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören</span></a></li><li><a href="https://www.spiegel.de/politik/ursula-von-der-leyen-keine-dritte-amtszeit-als-eu-kommissionspraesidentin-a-759749c0-ab77-432a-9130-785930b0e5a3#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Ursula von der Leyen: Keine dritte Amtszeit als EU-Kommissionspräsidentin</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/von-der-leyen-strebt-keine-verlaengerung-an-der-kommissionsspitze-an-201765193.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Nachfolge unklar: Von der Leyen verzichtet auf dritte Amtszeit als EU-Kommissionschefin</span></a></li><li><a href="https://www.zeit.de/news/2026-12/10/von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Europäische Kommission: Von der Leyen will 2029 als EU-Kommissionschefin aufhören</span></a></li><li><a href="https://www.sueddeutsche.de/politik/ursula-von-der-leyen-eu-kommission-bruessel-ende-amtszeit-li.3594453" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Brüssel: Von der Leyen will 2029 als EU-Kommissionschefin aufhören</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b1b0309cb5b5040a94f4d3a/ursula-von-der-leyen-will-2029-als-eu-kommissionspraesidentin-aufhoeren-ich-denke-dass-es-zeit-ist.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Keine dritte Amtszeit – Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-12/ursula-von-der-leyen-eu-kommission-dritte-amtszeit" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Ursula von der Leyen: EU-Kommissionspräsidentin von der Leyen will keine dritte Amtszeit</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>Berlin - Ministerpräsidentenkonferenz: Kanzler Merz betont Einigkeit trotz Differenzen mit AfD-Regierungschef Siegmund</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/ministerpraesidentenkonferenz-kanzler-merz-betont-einigkeit-trotz-differenzen-mit-afd-regierungschef-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Berlin - Ministerpräsidentenkonferenz: Kanzler Merz betont Einigkeit trotz Differenzen mit AfD-Regierungschef Siegmund</span></a></li><li><a href="https://www.zeit.de/news/2026-12/10/afd-zieht-in-ministerpraesidentenkonferenz-ein" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Ministerpräsidentenkonferenz: Kein Weihnachtsfrieden für Siegmund auf der Berliner Bühne</span></a></li><li><a href="https://www.zeit.de/news/2026-12/10/siegmund-kritisiert-isolation-in-mpk-als-kindergarten" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Ministerpräsidentenkonferenz: Siegmund kritisiert Isolation in MPK als «Kindergarten»</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1699226.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Sachsen-Anhalts Finanzminister Kurth verhängt Haushaltssperre</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1699220.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Ministerpräsidentenkonferenz erstmals mit AfD-Regierungschef Siegmund aus Sachsen-Anhalt</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1699222.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Moritz Rödle, ARD Berlin, mit Einschätzungen zur Ministerpräsidentenkonferenz</span></a></li><li><a href="https://taz.de/Ministerpraesidentenkonferenz-in-Berlin/!6237605/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Ministerpräsidentenkonferenz in Berlin: Das erste Mal mit einem Rechtsextremen</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/ministerpraesidenten-konferenz-merz-schnieder-lies-pressekonferenz-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Ukraine-Hilfe: &quot;Erkennbar war Herr Siegmund anderer Meinung&quot;</span></a></li><li><a href="https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-erkennbar-war-herr-siegmund-anderer-meinung-gibt-merz-zu-sachsen-anhalt-erlaesst-haushaltssperre-liveticker.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Erkennbar war Herr Siegmund anderer Meinung“, gibt Merz zu – Sachsen-Anhalt erlässt Haushaltssperre</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-haushaltssperre-afd-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Sachsen-Anhalts Finanzminister erlässt Haushaltssperre</span></a></li><li><a href="https://www.phoenix.de/ministerpraesidentenkonfe-a-5253751.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Nach der Ministerpräsidentenkonferenz: PK mit Bundeskanzler Merz</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre</span></a></li><li><a href="https://taz.de/-Nachrichten-zu-Sachsen-Anhalt-/!6237536/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">+++ Nachrichten zu Sachsen-Anhalt +++: „Keine Normalität“ mit Siegmund</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Die erste Ministerpräsidentenkonferenz mit Siegmund</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Landgericht München - Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Ex-Vorstandschef Braun</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-ex-vorstandschef-braun-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Landgericht München - Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Ex-Vorstandschef Braun</span></a></li><li><a href="https://www.spiegel.de/wirtschaft/wirecard-prozess-staatsanwaeltin-beantragt-13-jahre-haft-fuer-markus-braun-a-04172490-741b-47fd-b636-18ad0c1a667b#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Wirecard-Prozess: Staatsanwältin beantragt 13 Jahre Haft für Markus Braun</span></a></li><li><a href="https://www.zdfheute.de/wirtschaft/unternehmen/wirecard-chef-markus-braun-haft-anklage-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Wirecard-Skandal: 13 Jahre Haft für Braun gefordert</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/wirecard-prozess-staatsanwaltschaft-fordert-13-jahre-haft-fuer-ex-wirecard-chef-markus-braun-201761394.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">WIrecard-Prozess: Staatsanwälte fordern 13 Jahre Haft für Markus Braun</span></a></li><li><a href="https://www.sueddeutsche.de/wirtschaft/wirecard-markus-braun-prozess-staatsanwaltschaft-urteil-li.3593158" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Strafprozess: Anklage fordert 13 Jahre Haft für Ex-Wirecard-Boss Braun</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Fußball - Hoffenheim gewinnt in Europa League - Sieg für Freiburg in der Conference League</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:56%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/hoffenheim-gewinnt-in-europa-league-sieg-fuer-freiburg-in-der-conference-league-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fußball - Hoffenheim gewinnt in Europa League - Sieg für Freiburg in der Conference League</span></a></li><li><a href="https://www.zeit.de/sport/2026-12/eruopa-league-anderlecht-hoffenheim-leverkusen-besiktas" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Europa League: TSG 1899 Hoffenheim gewinnt gegen RSC Anderlecht</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-conference-league-sc-freiburg-panathinaikos-athen-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Freiburg rückt Weiterkommen in der Conference League näher</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-hoffenheim-dominiert-anderlecht-europa-league-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Hattrick Asllani: TSG Hoffenheim dominiert RSC Anderlecht</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/tsg-hoffenheim-siegt-in-europa-league-4-1-bei-rsc-anderlecht-201210591.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">4:1 in Europa League: Hoffenheim zeigt es Anderlecht und gewinnt deutlich</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/sc-freiburg-besiegt-panathinaikos-athen-in-conference-league-2-1-201305717.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Conference League: Ein Freiburger Doppelschlag dreht die Partie gegen Athen</span></a></li><li><a href="https://www.sportschau.de/regional/swr/swr-dreierpack-asllani-hoffenheim-ueberrollt-den-rsc-anderlecht-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Hoffenheim überrollt den RSC Anderlecht</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>Finanzen - EU macht Weg für digitalen Euro frei - Unterhändler einigen sich auf Rechtsrahmen</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:56%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/eu-macht-weg-fuer-digitalen-euro-frei-unterhaendler-einigen-sich-auf-rechtsrahmen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Finanzen - EU macht Weg für digitalen Euro frei - Unterhändler einigen sich auf Rechtsrahmen</span></a></li><li><a href="https://www.faz.net/aktuell/finanzen/digitaler-euro-was-das-neue-eu-zahlungsmittel-fuer-verbraucher-bedeutet-201694679.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Alternativen zu Kreditkarten: Der digitale Euro kommt, das Bargeld bleibt</span></a></li><li><a href="https://taz.de/Digitaler-Euro-beschlossen/!6237573/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Digitaler Euro beschlossen: Anonym und bis 3.000 Euro</span></a></li><li><a href="https://taz.de/Neues-Zahlungsmittel-ab-2029/!6237533/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Neues Zahlungsmittel ab 2029: Digitaler Euro soll kommen</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen</span></a></li><li><a href="https://www.zdfheute.de/wirtschaft/eu-digitaler-euro-rechtsrahmen-einigung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Neues Zahlungsmittel: Digitaler Euro rückt näher</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>„Die SPD wird, wenn Manuela Schwesig gewählt wird, an Stärke gewinnen“</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:56%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/politik/deutschland/video6b1ae08cd4bc975648bf4f33/parteivorsitz-die-spd-wird-wenn-manuela-schwesig-gewaehlt-wird-an-staerke-gewinnen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Die SPD wird, wenn Manuela Schwesig gewählt wird, an Stärke gewinnen“</span></a></li><li><a href="https://taz.de/Erwartungen-an-Manuela-Schwesig/!6237606/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Erwartungen an Manuela Schwesig: Messias mit sozialdemokratischem Antlitz</span></a></li><li><a href="https://www.sueddeutsche.de/meinung/spd-vorsitz-manuela-schwesig-friedrich-merz-kommentar-li.3593961" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Manuela Schwesig: Mit ihr als SPD-Chefin kann sich Merz warm anziehen</span></a></li><li><a href="https://www.zdfheute.de/video/schwesig-minister-frauen-video-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Manuela Schwesig will Signal an Frauen senden</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/manuela-schwesig-waere-als-spd-chefin-zur-polarisierung-bereit-201762637.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Manuela Schwesig: Die Frau gegen Schwarz</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>Sachsen-Anhalt - AfD-Fraktion reicht Antrag zur Kündigung von Rundfunkstaatsverträgen ein - Haushaltsperre verhängt</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:44%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/afd-fraktion-reicht-antrag-zur-kuendigung-von-rundfunkstaatsvertraegen-ein-haushaltsperre-verhaengt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sachsen-Anhalt - AfD-Fraktion reicht Antrag zur Kündigung von Rundfunkstaatsverträgen ein - Haushaltsperre verhängt</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b1abec302a74c0ab78482b1/sachsen-anhalt-antrag-der-afd-fraktion-landtag-befasst-sich-mit-kuendigung-der-rundfunkvertraege.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Antrag der AfD-Fraktion – Landtag befasst sich mit Kündigung der Rundfunkverträge</span></a></li><li><a href="https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-rundfunk-kuendigung-li.3591920" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Newsblog zu Sachsen-Anhalt: AfD-Fraktion in Sachsen-Anhalt beantragt Kündigung von Rundfunkstaatsverträgen</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/afd-medien-staatsvertraege-sachsen-anhalt-kuendigung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">AfD-Fraktion beantragt Kündigung von Rundfunkverträgen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Landgericht Berlin - Staatsanwaltschaft fordert in Mautprozess Geldstrafe für Ex-Bundesverkehrsminister Scheuer</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:33%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/staatsanwaltschaft-fordert-in-mautprozess-geldstrafe-fuer-ex-bundesverkehrsminister-scheuer-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Landgericht Berlin - Staatsanwaltschaft fordert in Mautprozess Geldstrafe für Ex-Bundesverkehrsminister Scheuer</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/scheuer-prozess-pkw-maut-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Pkw-Maut: Staatsanwaltschaft fordert Geldstrafe für Scheuer</span></a></li><li><a href="https://taz.de/Nach-Maut-Desaster/!6237576/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Nach Maut-Desaster: Staatsanwalt fordert Geldstrafe für Ex-Minister Scheuer</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Krieg in der Ukraine - Rubio rechnet nicht mit baldigem Durchbruch bei Gesprächen</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:33%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/rubio-rechnet-nicht-mit-baldigem-durchbruch-bei-gespraechen-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Krieg in der Ukraine - Rubio rechnet nicht mit baldigem Durchbruch bei Gesprächen</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-selenskij-kaliningrad-russland-li.3585810" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Krieg in der Ukraine: 40 000 Soldaten in Kaliningrad: Selenskij warnt vor Plänen Russlands</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>OpenAI - KI-Entwickler stellt Studie zu Verbrauch von Wasser und Strom seines Modells ChatGPT vor</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:33%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/ki-entwickler-stellt-studie-zu-verbrauch-von-wasser-und-strom-seines-modells-chatgpt-vor-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">OpenAI - KI-Entwickler stellt Studie zu Verbrauch von Wasser und Strom seines Modells ChatGPT vor</span></a></li><li><a href="https://www.spiegel.de/netzwelt/web/chatgpt-und-sein-strom-und-wasserverbrauch-neue-zahlen-von-openai-a-ba5dd876-767a-4da0-8ddc-dbc4efdf6d70#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">ChatGPT und sein Strom- und Wasserverbrauch: Neue Zahlen von OpenAI</span></a></li><li><a href="https://taz.de/Neue-Studie-von-OpenAI/!6237557/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Neue Studie von OpenAI: Wieviel Wasser und Strom ChatGPT verbraucht</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Hochschule Hannover: Verdächtiger nach Angriff auf Professor gefasst</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:33%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/panorama/justiz/hochschule-hannover-verdaechtiger-nach-angriff-auf-professor-gefasst-a-73fb4ff1-98c3-47cf-9c5b-96f052ad092d#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Hochschule Hannover: Verdächtiger nach Angriff auf Professor gefasst</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/kriminalitaet/verdaechtiger-nach-angriff-auf-hochschulprofessor-gefasst-201764659.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Hannover: Verdächtiger nach Angriff auf Hochschulprofessor gefasst</span></a></li><li><a href="https://www.welt.de/vermischtes/article6b1ac6d5cb5b5040a94f47ab/hannover-professor-an-hochschule-niedergestochen-polizei-fasst-verdaechtigen-nach-messer-attacke.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Professor an Hochschule niedergestochen – Polizei fasst Verdächtigen nach Messer-Attacke</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Auf die wichtigste Frage hat Putin keine Antwort</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:33%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/ausland/wladimir-putin-pressekonferenz-2026-ukraine-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Auf die wichtigste Frage hat Putin keine Antwort</span></a></li><li><a href="https://www.sueddeutsche.de/politik/russland-krieg-ukraine-putin-jahrespressekonferenz-buergerfragen-europa-li.3594008" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Russland: Besonders viele fragen Putin nach dem Kriegsende</span></a></li><li><a href="https://www.faz.net/podcasts/der-geschichtspodcast/genozidvorwurf-gegen-israel-was-daran-ist-linker-kampfbegriff-qa-zur-folge-mit-jan-gerber-201759033.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">der geschichtspodcast: Fragen und Antworten zu Die Allianz von Linksextremen und palästinensischen Terroristen seit den 70ern</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Bundestag beschließt neue Regeln für Windkraft und Solarstrom</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/deutschland/bundestag-neue-regeln-windkraft-solarstrom-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Bundestag beschließt neue Regeln für Windkraft und Solarstrom</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1699228.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundestag beschließt weiterhin Förderung von kleinen Solaranlangen</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundestag beschließt neue Regeln für Wind- und Solarstrom</span></a></li><li><a href="https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Schneller Wohnungen planen: Bundestag beschließt neues Baurecht</span></a></li><li><a href="https://www.tagesschau.de/multimedia/podcast/15-minuten/15minuten-widerspruchsloesung-organspende-rueckkehr-syrien-weihnachtsbaeume-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Podcast 15 Minuten: Widerspruchsregelung bei Organspende, Rückkehr nach Syrien?</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Organspende: Bundestag beschließt Widerspruchsregelung</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>ARD-Informationen - SPD-Chef Klingbeil sucht offenbar Kandidaten für neuen Parteivorsitz - Bremens Bürgermeister Bovenschulte angesprochen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/spd-chef-klingbeil-sucht-offenbar-kandidaten-fuer-neuen-parteivorsitz-bremens-buergermeister-bovensc-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">ARD-Informationen - SPD-Chef Klingbeil sucht offenbar Kandidaten für neuen Parteivorsitz - Bremens Bürgermeister Bovenschulte angesprochen</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Klingbeil will offenbar Bovenschulte als möglichen Nachfolger</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>Stockholm/Oslo - Nobelpreise für Literatur und Wissenschaftskategorien vergeben - Völkerrechtlerin Pillay mit Friedensnobelpreis geehrt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/nobelpreise-fuer-literatur-und-wissenschaftskategorien-vergeben-voelkerrechtlerin-pillay-mit-frieden-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Stockholm/Oslo - Nobelpreise für Literatur und Wissenschaftskategorien vergeben - Völkerrechtlerin Pillay mit Friedensnobelpreis geehrt</span></a></li><li><a href="https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>Sport - DFB: Kompassmodell für Fußball-Regionalliga soll kommen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/dfb-kompassmodell-fuer-fussball-regionalliga-soll-kommen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sport - DFB: Kompassmodell für Fußball-Regionalliga soll kommen</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/regionalliga-reform-kompassmodell-soll-laut-dfb-kommen-201764849.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Durchbruch im Streit: Kompassmodell für Fußball-Regionalliga soll kommen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>&quot;Time&quot;-Magazin - Anthropic-Chef Dario Amodei zur Person des Jahres gekürt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/anthropic-chef-dario-amodei-zur-person-des-jahres-gekuert-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">&quot;Time&quot;-Magazin - Anthropic-Chef Dario Amodei zur Person des Jahres gekürt</span></a></li><li><a href="https://www.spiegel.de/netzwelt/dario-amodei-time-magazin-kuert-anthropic-chef-als-person-des-jahres-a-198d957c-0916-42f2-88f9-994a8a502cae#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Dario Amodei: »Time«-Magazin kürt Anthropic-Chef als »Person des Jahres«</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Jährliche Pressekonferenz - Putin: Russland wird Militärpräsenz in Kaliningrad verstärken</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/putin-russland-wird-militaerpraesenz-in-kaliningrad-verstaerken-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Jährliche Pressekonferenz - Putin: Russland wird Militärpräsenz in Kaliningrad verstärken</span></a></li><li><a href="https://www.spiegel.de/ausland/russland-wladimir-putin-will-die-militaerpraesenz-in-kaliningrad-verstaerken-a-c1e519e4-abb1-428a-ac8c-b8eeea131b71#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Russland: Wladimir Putin will die Militärpräsenz in Kaliningrad verstärken</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">20</span>
+          <h3>Bildungssystem - Verband: Sachsen-Anhalts Schulen drohen durch Lehrer-Abwanderung nach Siegmund-Wahl noch größere Personalengpässe</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/verband-sachsen-anhalts-schulen-drohen-durch-lehrer-abwanderung-nach-siegmund-wahl-noch-groessere-pe-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bildungssystem - Verband: Sachsen-Anhalts Schulen drohen durch Lehrer-Abwanderung nach Siegmund-Wahl noch größere Personalengpässe</span></a></li><li><a href="https://taz.de/Nach-der-Siegmund-Wahl-in-Sachsen-Anhalt/!6237626/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Nach der Siegmund-Wahl in Sachsen-Anhalt: Kröber bleibt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">21</span>
+          <h3>Finalduell in Genf: „Ich bin so müde“: Sindarow erstmals Schach-Weltmeister</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/sport/mehr-sport/jawochir-sindarow-besiegt-gukesh-dommaraju-und-ist-schach-weltmeister-2026-201765098.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Finalduell in Genf: „Ich bin so müde“: Sindarow erstmals Schach-Weltmeister</span></a></li><li><a href="https://www.zdfheute.de/sport/schach-jawochir-sindarow-weltmeister-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Usbeke Sindarow wird zum ersten Mal Schach-Weltmeister</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">22</span>
+          <h3>Schach-WM: Javokhir Sindarov zum ersten Mal Schachweltmeister</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/sport/2026-12/javokhir-sindarov-zum-ersten-mal-schach-weltmeister" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Schach-WM: Javokhir Sindarov zum ersten Mal Schachweltmeister</span></a></li><li><a href="https://www.spiegel.de/sport/schach/schach-wm-javokhir-sindarov-gewinnt-die-weltmeisterschaft-a-9f85b490-c906-4d1a-8186-72cdaec73c4c#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Schach-WM: Javokhir Sindarov gewinnt die Weltmeisterschaft</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">23</span>
+          <h3>Trump will Zollpause mit China verlängern - weitere Gespräche geplant</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Trump will Zollpause mit China verlängern - weitere Gespräche geplant</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-werden-pause-im-handelsstreit-mit-china-verlaengern-201764627.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Zeit für Gespräche: Trump: Werden Pause im Handelsstreit mit China verlängern</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">24</span>
+          <h3>Wohnungskontrollen: 3000 zweckentfremdete Wohnungen gesichert</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/hamburg-fast-3000-zweckentfremdete-wohnungen-zurueck-auf-den-markt-201763996.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Wohnungskontrollen: 3000 zweckentfremdete Wohnungen gesichert</span></a></li><li><a href="https://www.welt.de/regionales/hamburg/article6b1ab8fa02a74c0ab78481af/ferienwohnungen-3000-zweckentfremdete-wohnungen-sollen-gesichert-worden-sein.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">3000 zweckentfremdete Wohnungen sollen „gesichert“ worden sein</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">25</span>
+          <h3>Vereinbarte Debatte zum Tag der Menschenrechte</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5254111" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Vereinbarte Debatte zum Tag der Menschenrechte</span></a></li><li><a href="https://www.tagesschau.de/multimedia/bilder/blickpunkte-10618.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Tag der Menschenrechte, Pilger und Popocatepetl, Weihnachtsbaum aus Plastik</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">26</span>
+          <h3>Mission zum Merkur: BepiColombo ist erfolgreich in zwei Sonden getrennt worden</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/wissen/weltraum/bepicolombo-esa-und-jaxa-feiern-erfolgreiche-trennung-der-merkur-sonden-201763250.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Mission zum Merkur: BepiColombo ist erfolgreich in zwei Sonden getrennt worden</span></a></li><li><a href="https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Mission im Weltall: Merkur-Sonde BepiColombo erfolgreich getrennt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">27</span>
+          <h3>EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt</span></a></li><li><a href="https://taz.de/Einigung-in-der-EU-fuer-den-Krisenfall/!6237574/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Einigung in der EU für den Krisenfall: Panzer haben Vorfahrt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">28</span>
+          <h3>VfB Stuttgart enttäuscht gegen Lille</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/sport/fussball-champions-league/video/vfb-stuttgart-lille-osc-6-spieltag-zusammenfassung-saison-2026-27-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">VfB Stuttgart enttäuscht gegen Lille</span></a></li><li><a href="https://www.sportschau.de/fussball/championsleague/vfb-verliert-auch-gegen-lille-krise-spitzt-sich-zu,spielbericht-vfb-stuttgart-osc-lille-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Stuttgart verliert auch gegen Lille - Krise spitzt sich zu</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/eilmeldung/eisenkot-wird-premier-in-israel-100.html" target="_blank" rel="noopener">Israel: Eisenkot löst Netanjahu als Premierminister ab</a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1699240.html" target="_blank" rel="noopener">tagesschau 20:00 Uhr</a></li><li><a href="https://www.tagesschau.de/video/video-1698958.html" target="_blank" rel="noopener">Markus Reher, RBB, zur ersten Ministerpräsidentenkonferenz mit der AfD</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-ministerien-umbau-unsicherheit-100.html" target="_blank" rel="noopener">Beamtin in Sachsen-Anhalt: &quot;Mir kommen echt die Tränen&quot;</a></li><li><a href="https://www.zdfheute.de/politik/deutschland/liveblog-sachsen-anhalt-ulrich-siegmund-ministerpraesidentenkonferenz-berlin-100.html" target="_blank" rel="noopener">Siegmund-Wahl: Reaktionen und Entwicklungen im Liveblog</a></li><li><a href="https://www.zdfheute.de/politik/mpk-ministerpraesidenten-siegmund-afd-merz-100.html" target="_blank" rel="noopener">Warum Deutschland jetzt von Siegmund mitregiert wird</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/eisenkot-loest-netanjahu-als-israelischer-ministerpraesident-ab-100.html" target="_blank" rel="noopener">Nahost - Eisenkot löst Netanjahu als israelischer Ministerpräsident ab</a></li><li><a href="https://www.deutschlandfunk.de/ursula-von-der-leyen-strebt-keine-dritte-amtszeit-an-100.html" target="_blank" rel="noopener">EU-Kommissionspräsidentin - Ursula von der Leyen strebt keine dritte Amtszeit an</a></li><li><a href="https://www.deutschlandfunk.de/spd-chef-klingbeil-sucht-offenbar-kandidaten-fuer-neuen-parteivorsitz-bremens-buergermeister-bovensc-102.html" target="_blank" rel="noopener">ARD-Informationen - SPD-Chef Klingbeil sucht offenbar Kandidaten für neuen Parteivorsitz - Bremens Bürgermeister Bovenschulte angesprochen</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384#ref=rss" target="_blank" rel="noopener">Israel: Eisenkot wird nach Knesset-Abstimmung neuer Ministerpräsident</a></li><li><a href="https://www.spiegel.de/politik/ursula-von-der-leyen-keine-dritte-amtszeit-als-eu-kommissionspraesidentin-a-759749c0-ab77-432a-9130-785930b0e5a3#ref=rss" target="_blank" rel="noopener">Ursula von der Leyen: Keine dritte Amtszeit als EU-Kommissionspräsidentin</a></li><li><a href="https://www.spiegel.de/geschichte/nazi-archiv-wehrmacht-sa-ss-ns-frauenschaft-recherchieren-sie-ihre-familiengeschichte-a-eaa2fa5a-42f3-4cfa-a4a0-7c7cfcc628d9#ref=rss" target="_blank" rel="noopener">Nazi-Archiv: Wehrmacht, SA, SS, NS-Frauenschaft – Recherchieren Sie Ihre Familiengeschichte</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/news/2026-12/10/afd-zieht-in-ministerpraesidentenkonferenz-ein" target="_blank" rel="noopener">Ministerpräsidentenkonferenz: Kein Weihnachtsfrieden für Siegmund auf der Berliner Bühne</a></li><li><a href="https://www.zeit.de/news/2026-12/10/nicky-hilton-loest-mit-hummersalat-anekdote-debatte-aus" target="_blank" rel="noopener">Beschwerde über Nanny: Kein Hummer für die Nanny? Nicky Hilton entschuldigt sich</a></li><li><a href="https://www.zeit.de/sport/2026-12/eruopa-league-anderlecht-hoffenheim-leverkusen-besiktas" target="_blank" rel="noopener">Europa League: TSG 1899 Hoffenheim gewinnt gegen RSC Anderlecht</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/politik/israel-gadi-eisenkot-benjamin-netanjahu-premierminister-regierung-li.3594457" target="_blank" rel="noopener">Israel: Eisenkot löst Netanjahu als Premierminister ab</a></li><li><a href="https://www.sueddeutsche.de/politik/ursula-von-der-leyen-eu-kommission-bruessel-ende-amtszeit-li.3594453" target="_blank" rel="noopener">Brüssel: Von der Leyen will 2029 als EU-Kommissionschefin aufhören</a></li><li><a href="https://www.sueddeutsche.de/politik/merz-siegmund-ministerpraesidentenkonferenz-afd-kanzleramt-li.3594208" target="_blank" rel="noopener">Merz über Treffen mit Siegmund: „Zwischendurch habe ich nicht daran denken müssen, dass der da sitzt“</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/politik/ausland/gadi-eisenkot-ist-neuer-ministerpraesident-israels-201762554.html" target="_blank" rel="noopener">Abstimmung in Knesset: Eisenkot löst Netanjahu als Ministerpräsident Israels ab</a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/gadi-eisenkot-als-israels-neuer-premier-was-wird-er-wirklich-anders-machen-201762496.html" target="_blank" rel="noopener">Wechsel in Israel: Eisenkot wird nicht alles anders machen als Netanjahu</a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-58-der-120-knessetabgeordneten-stimmen-fuer-eisenkot-faz-200583539.html" target="_blank" rel="noopener">Liveblog Nahost: 58 der 120 Knessetabgeordneten stimmen für Eisenkot</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/politik/ausland/article6b1b08afd4bc975648bf51c6/machtwechsel-netanjahu-abgeloest-eisenkot-ist-neuer-ministerpraesident-israels.html" target="_blank" rel="noopener">Netanjahu abgelöst – Eisenkot ist neuer Ministerpräsident Israels</a></li><li><a href="https://www.welt.de/politik/deutschland/article6b1afaeccb5b5040a94f4c8c/ulrich-siegmund-es-ist-alles-noch-viel-schlimmer-als-ich-es-vermutet-habe-afd-ministerpraesident-rechnet-mit-laenderchefs-ab.html" target="_blank" rel="noopener">„Es ist alles noch viel schlimmer, als ich es vermutet habe“ – Siegmund rechnet mit Länderchefs ab</a></li><li><a href="https://www.welt.de/politik/ausland/article6b1b0309cb5b5040a94f4d3a/ursula-von-der-leyen-will-2029-als-eu-kommissionspraesidentin-aufhoeren-ich-denke-dass-es-zeit-ist.html" target="_blank" rel="noopener">Keine dritte Amtszeit – Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Umgang-mit-Rechtsextremen/!6237594/" target="_blank" rel="noopener">Umgang mit Rechtsextremen: Küsst die Faschisten, wo ihr sie trefft!</a></li><li><a href="https://taz.de/Regierungswechsel-in-Israel/!6237883/" target="_blank" rel="noopener">Regierungswechsel in Israel: Gadi Eisenkot ist neuer Ministerpräsident in Israel</a></li><li><a href="https://taz.de/Organspende/!6237621/" target="_blank" rel="noopener">Organspende: Zeit, etwas zurückzugeben</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.deutschlandfunk.de/aufsichtsrat-stimmt-pakt-zur-standortsicherung-zu-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Mercedes-Benz - Aufsichtsrat stimmt Pakt zur Standortsicherung zu</span></a></li><li><a href="https://www.deutschlandfunk.de/reform-der-oekostromfoerderung-und-netzpaket-sowie-neues-baurecht-gebilligt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundestag - Reform der Ökostromförderung und Netzpaket sowie neues Baurecht gebilligt</span></a></li><li><a href="https://www.deutschlandfunk.de/staedte-ranking-luftqualitaet-in-deutschen-grossstaedten-im-eu-vergleich-nur-im-mittelfeld-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Organisation &quot;Transport &amp; Environment&quot; - Städte-Ranking: Luftqualität in deutschen Großstädten im EU-Vergleich nur im Mittelfeld</span></a></li><li><a href="https://www.deutschlandfunk.de/bundeswehrsoldat-angegriffen-und-verletzt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Köln - Bundeswehrsoldat angegriffen und verletzt</span></a></li><li><a href="https://www.deutschlandfunk.de/beratungen-ueber-kuenftigen-eu-haushalt-werden-auf-januar-verschoben-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Brüssel - Beratungen über künftigen EU-Haushalt werden auf Januar verschoben</span></a></li><li><a href="https://www.deutschlandfunk.de/13-jaehrige-haftstrafe-wegen-messerattacke-an-berliner-holocaust-mahnmal-ist-rechtskraeftig-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundesgerichtshof - 13-jährige Haftstrafe wegen Messerattacke an Berliner Holocaust-Mahnmal ist rechtskräftig</span></a></li><li><a href="https://www.deutschlandfunk.de/schiffe-aus-mittelmeer-zurueckbeordert-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Deutsche Marine - Schiffe aus Mittelmeer zurückbeordert</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat</span></a></li><li><a href="https://www.zeit.de/news/2026-12/10/nicky-hilton-loest-mit-hummersalat-anekdote-debatte-aus" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Beschwerde über Nanny: Kein Hummer für die Nanny? Nicky Hilton entschuldigt sich</span></a></li><li><a href="https://www.deutschlandfunk.de/libanesische-hisbollah-miliz-blockiert-zugang-zu-regierungssitz-in-beirut-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Konflikt um Entwaffnung - Libanesische Hisbollah-Miliz blockiert Zugang zu Regierungssitz in Beirut</span></a></li><li><a href="https://www.deutschlandfunk.de/grossbritannien-verhaengt-visasperre-gegen-staatsbuerger-aus-eritrea-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Migration - Großbritannien verhängt Visasperre gegen Staatsbürger aus Eritrea</span></a></li><li><a href="https://www.deutschlandfunk.de/mehrjaehrige-haftstrafe-fuer-journalisten-von-nowaja-gaseta-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Russland - Mehrjährige Haftstrafe für Journalisten von &quot;Nowaja Gaseta&quot;</span></a></li><li><a href="https://www.deutschlandfunk.de/erneut-raketen-in-richtung-meer-abgefeuert-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nordkorea - Erneut Raketen in Richtung Meer abgefeuert</span></a></li><li><a href="https://www.deutschlandfunk.de/eu-erreicht-einigung-auf-schnellere-verlegung-von-truppen-von-land-zu-land-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Verteidigung - EU erreicht Einigung auf schnellere Verlegung von Truppen von Land zu Land</span></a></li><li><a href="https://www.deutschlandfunk.de/daenische-ministerpraesidentin-frederiksen-wegen-aussagen-zur-migrationspolitik-in-der-kritik-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Umstrittene Begriffe - Dänische Ministerpräsidentin Frederiksen wegen Aussagen zur Migrationspolitik in der Kritik</span></a></li><li><a href="https://www.deutschlandfunk.de/mohring-wehrt-sich-gegen-ausschluss-aus-der-cdu-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Staatssekretär in Sachsen-Anhalt - Mohring wehrt sich gegen Ausschluss aus der CDU</span></a></li><li><a href="https://www.deutschlandfunk.de/schuster-juedische-gemeinden-sorgen-sich-um-schutz-und-unterstuetzung-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">AfD-Regierung in Sachsen-Anhalt - Schuster: &quot;Jüdische Gemeinden sorgen sich um Schutz und Unterstützung&quot;</span></a></li><li><a href="https://www.deutschlandfunk.de/dfb-sportgericht-lehnt-kimmichs-einspruch-ab-bayern-star-bleibt-fuer-drei-spiele-gesperrt-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fußball - DFB-Sportgericht lehnt Kimmichs Einspruch ab - Bayern-Star bleibt für drei Spiele gesperrt</span></a></li><li><a href="https://www.deutschlandfunk.de/copernicus-meldet-neuen-temperaturrekord-im-november-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">EU-Klimadienst - Copernicus meldet neuen Temperaturrekord im November</span></a></li><li><a href="https://www.deutschlandfunk.de/rwi-untersuchung-spritpreisdeckel-bringt-autofahrern-nur-wenige-euro-freie-tankstellen-protestieren-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Energiepreise - RWI-Untersuchung: Spritpreisdeckel bringt Autofahrern nur wenige Euro, freie Tankstellen protestieren</span></a></li><li><a href="https://www.deutschlandfunk.de/teuerungsrate-sinkt-in-deutschland-auf-2-6-prozent-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Inflation - Teuerungsrate sinkt in Deutschland auf 2,6 Prozent</span></a></li><li><a href="https://www.deutschlandfunk.de/deutschland-will-sechs-laendern-entwicklungshilfe-schulden-erlassen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Medienbericht - Deutschland will sechs Ländern Entwicklungshilfe-Schulden erlassen</span></a></li><li><a href="https://www.deutschlandfunk.de/aerztepraesident-und-gruenen-politikerin-lang-begruessen-widerspruchsloesung-patientenschuetzer-krit-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Organspende - Ärztepräsident und Grünen-Politikerin Lang begrüßen Widerspruchslösung – Patientenschützer kritisieren Beschluss</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 10.12.2026 um 22:01 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
