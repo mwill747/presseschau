@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 11.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Friday, 11. December 2026 &middot; 23:08 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">348 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Krieg in der Ukraine: Feuerpausen über Feiertage: Moskau und Kiew zeigen sich offen für Trumps Vorschlag</h3>
+          <div class="zaehler">
+            <b>8</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-trump-putin-feuerpause-waffenruhe-weihnachten-kiew-li.3585810" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Krieg in der Ukraine: Feuerpausen über Feiertage: Moskau und Kiew zeigen sich offen für Trumps Vorschlag</span></a></li><li><a href="https://www.deutschlandfunk.de/kreml-sagt-befristete-feuerpausen-zu-25-tote-bei-russischen-angriffen-auf-nahverkehr-in-der-ukraine-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Ukraine-Krieg - Kreml sagt befristete Feuerpausen zu - 25 Tote bei russischen Angriffen auf Nahverkehr in der Ukraine</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Putin stimmt laut Trump zwei Feuerpausen zu</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Trump: Putin stimmt zwei kurzen Feuerpausen zu</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-12/saporischschja-russland-angriff-nahverkehr-bus" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Krieg in der Ukraine: 25 Menschen durch Angriffe auf Busse in Saporischschja getötet</span></a></li><li><a href="https://www.welt.de/politik/ausland/video6b1c3fc8d8b5a556c436d92d/ukraine-krieg-putin-stimmt-mehrtaegiger-waffenruhe-zu-gefangenenaustausch-steht-offenbar-kurz-bevor.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Putin stimmt mehrtägiger Waffenruhe zu – Gefangenenaustausch steht offenbar kurz bevor</span></a></li><li><a href="https://www.spiegel.de/ausland/ukraine-wladimir-putin-telefoniert-mit-donald-trump-und-ist-offenbar-zu-waffenruhe-bereit-a-f8a8b507-496b-4394-9340-ddbf91bd4888#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Ukraine: Wladimir Putin telefoniert mit Donald Trump - und ist offenbar zu Waffenruhe bereit</span></a></li><li><a href="https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Krieg gegen die Ukraine: Putin stimmt laut Trump zwei Feuerpausen über den Jahreswechsel zu</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-trump-putin-hat-zwei-feuerpausen-zugestimmt-i-faz-110683325.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Liveblog Ukrainekrieg: Trump: Putin hat zwei Feuerpausen zugestimmt</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/angriff-bus-saporischschja-ukraine-krieg-russland-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Ukraine: 25 Tote bei russischen Angriffen auf Busse</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Neue Parteispitze - Klingbeil kandidiert nicht erneut als SPD-Vorsitzender</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:75%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/klingbeil-kandidiert-nicht-erneut-als-spd-vorsitzender-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Neue Parteispitze - Klingbeil kandidiert nicht erneut als SPD-Vorsitzender</span></a></li><li><a href="https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Klingbeil kandidiert nicht wieder als SPD-Chef</span></a></li><li><a href="https://www.sueddeutsche.de/politik/spd-parteivorsitz-lars-klingbeil-verzicht-li.3594942" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">SPD: Moin und Tschüss: Klingbeil tritt nicht mehr als SPD-Chef an</span></a></li><li><a href="https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Klingbeil kandidiert nicht wieder als SPD-Chef</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b1c2e5068370b80b0982628/parteitag-im-januar-klingbeil-kandidiert-nicht-wieder-als-spd-chef.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Klingbeil kandidiert nicht wieder als SPD-Chef</span></a></li><li><a href="https://taz.de/Parteispitze-der-SPD/!6238020/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Parteispitze der SPD: Klingbeil will nicht mehr SPD-Chef sein</span></a></li><li><a href="https://www.welt.de/politik/deutschland/article6b1c1f5068370b80b0982458/spd-klingbeil-kandidiert-nicht-wieder-als-parteichef.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Klingbeil kandidiert nicht wieder als SPD-Chef</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>&quot;American Pie&quot; - US-Sänger Don McLean gestorben</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:75%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/us-saenger-don-mclean-gestorben-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">&quot;American Pie&quot; - US-Sänger Don McLean gestorben</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/musik-und-buehne/american-pie-saenger-don-mclean-gestorben-201767211.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Don mclean gestorben: Ein amerikanischer Junge, der nicht in diese Welt passte</span></a></li><li><a href="https://www.spiegel.de/kultur/musik/don-mclean-ist-tot-der-american-pie-saenger-und-sein-einfluss-auf-den-pop-a-0fa43f6b-3889-4c5f-bf84-ee750519c3d6#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Don McLean ist tot: Der »American Pie«-Sänger und sein Einfluss auf den Pop</span></a></li><li><a href="https://www.zdfheute.de/video/don-mclean-verstorben-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;American Pie&quot;-Sänger Don McLean mit 81 Jahren gestorben</span></a></li><li><a href="https://www.zdfheute.de/panorama/prominente/don-mclean-american-pie-saenger-tot-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;American Pie&quot;-Sänger Don McLean ist tot</span></a></li><li><a href="https://taz.de/US-Songwriter-Don-McLean-ist-gestorben/!6237919/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">US-Songwriter Don McLean ist gestorben: Sie nahmen den letzten Zug an die Küste</span></a></li><li><a href="https://www.tagesschau.de/kultur/tod-don-mclean-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">&quot;American Pie&quot;-Sänger Don McLean mit 81 Jahren gestorben</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Gesellschaft für deutsche Sprache - Wort des Jahres ist &quot;Anpassungskrise&quot;</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:62%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/wort-des-jahres-ist-anpassungskrise-112.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Gesellschaft für deutsche Sprache - Wort des Jahres ist &quot;Anpassungskrise&quot;</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/wort-des-jahres-2026-warum-anpassungskrise-201767160.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Wort des Jahres 2026: Ein Wort für mehr als ein Jahr</span></a></li><li><a href="https://taz.de/Gesellschaft-fuer-deutsche-Sprache/!6237966/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Gesellschaft für deutsche Sprache: Wort des Jahres 2026 ist „Anpassungskrise“</span></a></li><li><a href="https://www.tagesschau.de/inland/gesellschaft/wort-des-jahres-anpassungskrise-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Gesellschaft für deutsche Sprache - &quot;Anpassungskrise&quot; ist Wort des Jahres</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/anpassungskrise-wort-des-jahres-2026-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;Anpassungskrise&quot; ist &quot;Wort des Jahres&quot;</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Fußball-Bundesliga - HSV verliert mit 1:3 gegen Schalke</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:62%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/hsv-verliert-mit-1-3-gegen-schalke-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fußball-Bundesliga - HSV verliert mit 1:3 gegen Schalke</span></a></li><li><a href="https://www.sportschau.de/fussball/bundesliga/schalke-04-mit-sternstunde-beim-hsv,spielbericht-bundesliga-hamburg-schalke-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Überforderter HSV: Schalke 04 feiert Befreiungsschlag</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/bundesliga/schalke-04-beim-hamburger-sv-wie-entfesselt-201720248.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">3:0 beim HSV: Schalke in Hamburg wie entfesselt</span></a></li><li><a href="https://www.zeit.de/news/2026-12/11/schalke-schockt-schwachen-hsv-und-beendet-sieglos-serie" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Fußball-Bundesliga: Schalke schockt schwachen HSV und beendet Sieglos-Serie</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-hamburger-sv-fc-schalke-04-tore-ergebnis-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entfesseltes Schalke mit Befreiungsschlag gegen Hamburg</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>Fußball - Auslosung für DFB-Frauen - Norwegen, Südkorea und Ghana oder Haiti</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:62%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/auslosung-fuer-dfb-frauen-norwegen-suedkorea-und-ghana-oder-haiti-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fußball - Auslosung für DFB-Frauen - Norwegen, Südkorea und Ghana oder Haiti</span></a></li><li><a href="https://www.zeit.de/sport/2026-12/fussball-wm-frauen-2027-auslosung-gruppen-deutschland-norwegen-suedkorea" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Fußball-WM der Frauen 2027: Deutsche Fußballerinnen treffen bei WM 2027 auf Norwegen und Südkorea</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/dfb-team-mit-loesbaren-aufgaben-bei-auslosung-zur-frauenfussball-wm-2027-201768598.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">AUslosung in Rio: DFB-Frauen treffen bei WM auf Norwegen und Südkorea</span></a></li><li><a href="https://www.welt.de/sport/fussball/article6b1c25a7496b28e5683f2a36/wm-gruppen-ausgelost-deutsche-frauen-treffen-auf-norwegen-und-suedkorea-dritter-gegner-steht-noch-nicht-fest.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Deutsche Frauen treffen auf Norwegen und Südkorea – dritter Gegner steht noch nicht fest</span></a></li><li><a href="https://www.sportschau.de/fussball/fifa-frauen-wm/auslosung-fifa-frauen-weltmeisterschaft-brasilien-dfb-frauen-gruppe,auslosung-fifa-frauen-wm-2027-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Frauen-WM 2027: DFB-Frauen in Gruppe mit Norwegen, Südkorea und Haiti oder Ghana</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Bundestagsbeschluss - Wohngelderhöhung 2027 fällt aus</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/wohngelderhoehung-2027-faellt-aus-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundestagsbeschluss - Wohngelderhöhung 2027 fällt aus</span></a></li><li><a href="https://www.deutschlandfunk.de/bundestag-stimmt-fuer-erste-stufe-der-pflegereform-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sozialversicherung - Bundestag stimmt für erste Stufe der Pflegereform</span></a></li><li><a href="https://www.deutschlandfunk.de/bundestag-beschliesst-spritpreisdeckel-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Benzin und Diesel - Bundestag beschließt Spritpreisdeckel</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1699808.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundestag beschließt Änderungen für die Kraftstoffpreise</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Pflegereform im Bundestag: Wer künftig mehr zahlen soll</span></a></li><li><a href="https://taz.de/Wohngelderhoehung-faellt-2027-aus/!6237941/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Wohngelderhöhung fällt 2027 aus: „Zickzackkurs mit Existenzängsten“</span></a></li><li><a href="https://taz.de/Reform-im-Bundestag/!6237954/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Reform im Bundestag: Pflege-Spargesetz verabschiedet</span></a></li><li><a href="https://www.faz.net/video/bundestag-beschliesst-spritpreisdeckel-fuer-2027-201768091.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Abschaffung der zwölf-Uhr Regel: Bundestag beschließt Spritpreisdeckel für 2027</span></a></li><li><a href="https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/bei-der-pflege-geht-es-nicht-nur-um-zahlen-201767163.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Reform im Bundestag: Bei der Pflege geht es nicht nur um Zahlen</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundestag beschließt schwarz-rote Pflegereform</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>Deutsche Handballerinnen lassen Polen keine Chance</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Deutsche Handballerinnen lassen Polen keine Chance</span></a></li><li><a href="https://www.zeit.de/sport/2026-12/handball-em-frauen-deutschland-polen-antje-doell" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Handball-EM: Handballerinnen holen gegen Polen vierten Sieg in Folge</span></a></li><li><a href="https://www.welt.de/sport/handball/article6b1c37f9496b28e5683f2c75/kantersieg-gegen-polen-deutschlands-handballerinnen-stuermen-in-richtung-halbfinale.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Deutschlands Handballerinnen stürmen in Richtung Halbfinale</span></a></li><li><a href="https://www.faz.net/aktuell/sport/mehr-sport/deutsche-handball-frauen-stuermen-bei-wm-zum-sieg-gegen-polen-201768717.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Sieg gegen Polen: Handballerinnen stürmen Richtung EM-Halbfinale</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>„Alle be- und entlastenden Dinge“ – Innenminister fordert Verfassungsschutz-Unterlagen zur AfD an</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:50%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-innenminister-fordert-verfassungsschutz-unterlagen-an-liveticker.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Alle be- und entlastenden Dinge“ – Innenminister fordert Verfassungsschutz-Unterlagen zur AfD an</span></a></li><li><a href="https://www.zeit.de/politik/deutschland/2026-12/matthias-buettner-afd-innenminister-sachsen-anhalt-verfassungsschutz" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Matthias Büttner: AfD in Sachsen-Anhalt fordert Verfassungsschutz-Unterlagen an</span></a></li><li><a href="https://taz.de/Staatssekretaerin-im-Umweltministerium/!6237998/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Staatssekretärin im Umweltministerium: AfD verliert in Sachsen-Anhalt erstes Regierungsmitglied</span></a></li><li><a href="https://www.tagesschau.de/investigativ/ndr-wdr/afd-sachsen-anhalt-vetternwirtschaft-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">AfD Sachsen-Anhalt: Neuer Verdacht von Vetternwirtschaft</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Regierungswechsel in Israel: Auf Nimmerwiedersehen!?</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Regierungswechsel-in-Israel/!6234356/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Regierungswechsel in Israel: Auf Nimmerwiedersehen!?</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/gadi-eisenkots-regierung-wie-lange-haelt-die-wackelige-koalition-201767286.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Israel: Eisenkots Regierung könnte in ein paar Monaten scheitern</span></a></li><li><a href="https://www.tagesschau.de/kommentar/israel-netanjahu-ende-aera-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Kommentar zu Regierungswechsel in Israel: Noch kein Neuanfang</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Neue Regierung Eisenkot: Israel zwischen &quot;Heilung&quot; und Kampfansage</span></a></li><li><a href="https://taz.de/Regierungswechsel-in-Israel/!6237637/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Regierungswechsel in Israel: Gadi Eisenkot ist neuer Ministerpräsident</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Newsblog zu Sachsen-Anhalt: Staatssekretärin in Siegmunds Regierung tritt Amt nicht an</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-staatssekretaerin-absage-einsparung-li.3591920" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Newsblog zu Sachsen-Anhalt: Staatssekretärin in Siegmunds Regierung tritt Amt nicht an</span></a></li><li><a href="https://www.welt.de/politik/article6b1c3becc7eb3296e00eafd8/afd-staatssekretaerin-in-siegmunds-regierung-tritt-ihr-amt-nicht-an.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Aufgrund persönlicher Änderungen“ – Staatssekretärin in Siegmunds Regierung tritt Amt nicht an</span></a></li><li><a href="https://www.sueddeutsche.de/politik/afd-sachsen-anhalt-siegmund-mpk-bundeslaender-finanzausgleich-li.3592765" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Sachsen-Anhalt: Wie die anderen Bundesländer mit der Regierung Siegmund umgehen wollen</span></a></li><li><a href="https://taz.de/Kulturstaatssekretaer-in-Sachsen-Anhalt/!6237934/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Staatssekretär in Sachsen-Anhalt: Mann mit geknickter Laufbahn</span></a></li><li><a href="https://taz.de/Neue-Regierung-in-Sachsen-Anhalt/!6237911/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Neue Regierung in Sachsen-Anhalt: 3 Tage, 2 Skandale</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Sachsen-Anhalt: So geht es für Siegmund heute weiter</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/deutschland/liveblog-sachsen-anhalt-siegmund-afd-entwicklungen-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Sachsen-Anhalt: So geht es für Siegmund heute weiter</span></a></li><li><a href="https://www.sueddeutsche.de/politik/ulrich-siegmund-sachsen-anhalt-afd-haushaltssperre-ministerpraesident-li.3594698" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Sachsen-Anhalt: Siegmund trifft auf den Regierungsalltag</span></a></li><li><a href="https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-ulrich-siegmund-afd-kabinett-sachsen-anhalt-li.3594789" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Podcast „Auf den Punkt“: Siegmunds Gruselkabinett: So radikal ist die AfD-Regierung in Sachsen-Anhalt</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/ulrich-siegmund-spricht-in-seinem-video-von-einem-grossen-konfliktbereich-201766190.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Sachsen-Anhalt: Im Video beschwert sich Siegmund über Ausgrenzung und „ein paar Kekse“</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Hopp und Littler starten mit Siegen in Darts-WM</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/sport/mehr-sport/hopp-und-littler-starten-mit-siegen-in-darts-wm-201769004.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Hopp und Littler starten mit Siegen in Darts-WM</span></a></li><li><a href="https://www.zeit.de/news/2026-12/11/darts-profi-hopp-kaempft-sich-bei-wm-in-die-zweite-runde" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Jahreshöhepunkt in London: Darts-WM: Hopp und Littler ziehen in Runde zwei ein</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Posten unter der AfD-Regierung in Sachsen-Anhalt - CDU-Vorstand für Parteiausschluss von Mike Mohring</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/cdu-vorstand-fuer-parteiausschluss-von-mike-mohring-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Posten unter der AfD-Regierung in Sachsen-Anhalt - CDU-Vorstand für Parteiausschluss von Mike Mohring</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Politische Debatte - Justizministerin Hubig (SPD) für Arbeitsgruppe zu AfD-Verbotsverfahren</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/justizministerin-hubig-spd-fuer-arbeitsgruppe-zu-afd-verbotsverfahren-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Politische Debatte - Justizministerin Hubig (SPD) für Arbeitsgruppe zu AfD-Verbotsverfahren</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Hubig wirbt für Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>Zyklon auf den Malediven - Tausende Menschen evakuiert</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/tausende-menschen-evakuiert-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Zyklon auf den Malediven - Tausende Menschen evakuiert</span></a></li><li><a href="https://www.zdfheute.de/panorama/malediven-zyklon-evakuierung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Erster Zyklon seit 150 Jahren trifft auf Malediven</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>Game Awards - &quot;GTA VI&quot; ist Videospiel des Jahres</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/gta-vi-ist-videospiel-des-jahres-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Game Awards - &quot;GTA VI&quot; ist Videospiel des Jahres</span></a></li><li><a href="https://www.zdfheute.de/panorama/gta-spiel-des-jahres-game-awards-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;GTA 6&quot; ist Spiel des Jahres</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>Handball - DHB-Frauen bezwingen Auswahl Polens in EM-Hauptrunde</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/dhb-frauen-bezwingen-auswahl-polens-in-em-hauptrunde-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Handball - DHB-Frauen bezwingen Auswahl Polens in EM-Hauptrunde</span></a></li><li><a href="https://www.spiegel.de/sport/handball/handball-deutsches-frauen-team-gewinnt-auftakt-in-em-hauptrunde-gegen-polen-a-5a12dd1b-10be-4f91-a6e3-6d60256215a9#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Handball: Deutsches Frauen-Team gewinnt Auftakt in EM-Hauptrunde gegen Polen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Ukraine-Krieg: Ukraine-Krieg: Auch Selenskyj unterstützt Waffenruhen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/news/2026-12/11/trump-putin-stimmt-zwei-zeitlich-begrenzten-waffenruhen-zu" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Ukraine-Krieg: Ukraine-Krieg: Auch Selenskyj unterstützt Waffenruhen</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b1c3400496b28e5683f2bed/ukraine-krieg-putin-stimmt-mehrtaegiger-waffenruhe-zu-auch-selenskyj-aeussert-sich.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Putin stimmt mehrtägiger Waffenruhe zu – auch Selenskyj äußert sich</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">20</span>
+          <h3>Zweite Liga: Magdeburgs Serie reißt gegen Nürnberg</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/sport/fussball/bundesliga/2-bundesliga-magdeburgs-serie-reisst-gegen-nuernberg-fck-mit-spaetem-2-2-201712127.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Zweite Liga: Magdeburgs Serie reißt gegen Nürnberg</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/zweite-bundesliga-1-fc-magdeburg-1-fc-nuernbeg-tore-ergebnis-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Nürnberg stoppt Niederlagenserie in Magdeburg</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">21</span>
+          <h3>Russische Teams werden von Sportwettbewerben in EU verbannt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Russische Teams werden von Sportwettbewerben in EU verbannt</span></a></li><li><a href="https://www.zdfheute.de/sport/russland-eu-sportwettbewerbe-bann-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Russische Teams von Sportwettbewerben in EU verbannt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">22</span>
+          <h3>Neuaufstellung: Klingbeil gibt SPD-Vorsitz ab</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/politik/inland/lars-klingbeil-gibt-spd-vorsitz-ab-201768408.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Neuaufstellung: Klingbeil gibt SPD-Vorsitz ab</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-schwesig-heil-klingbeil-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bewerber für SPD-Vorsitz: Schwesig, Heil - und was ist mit Klingbeil?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">23</span>
+          <h3>Hinweis auf Pläne für einen Anschlag auf Kölner Weihnachtsmarkt – Polizei nimmt Mann in Gewahrsam</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/vermischtes/kriminalitaet/article6b1c1adb8324fcf23b740a15/koeln-hinweis-auf-anschlagsplaene-auf-den-koelner-weihnachtsmarkt-polizei-nimmt-mann-in-gewahrsam.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Hinweis auf Pläne für einen Anschlag auf Kölner Weihnachtsmarkt – Polizei nimmt Mann in Gewahrsam</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/koeln-polizei-nimmt-mann-wegen-hinweisen-auf-anschlagsplaene-fest-201768355.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Bezug zum IS?: Kölner Polizei nimmt Mann wegen angeblichen Anschlagsplans fest</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">24</span>
+          <h3>Spritpreisdeckel kommt - was sich an der Tankstelle ändert</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Spritpreisdeckel kommt - was sich an der Tankstelle ändert</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Spritpreisdeckel kommt: Was er bringen kann</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html" target="_blank" rel="noopener">El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende</a></li><li><a href="https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html" target="_blank" rel="noopener">Wie stark El Niño jetzt schon wirkt - und was noch droht</a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1699846.html" target="_blank" rel="noopener">tagesschau 20:00 Uhr</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/deutschland/spd-klingbeil-vorsitz-schwesig-100.html" target="_blank" rel="noopener">Weshalb Klingbeil nicht wieder antritt - und wer folgen könnte</a></li><li><a href="https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html" target="_blank" rel="noopener">Klingbeil kandidiert nicht wieder als SPD-Chef</a></li><li><a href="https://www.zdfheute.de/politik/deutschland/faktencheck-klimapolitik-winter-latif-100.html" target="_blank" rel="noopener">AfD-Abgeordneter zitiert Klimaforscher: Warum Kontext fehlt</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/kreml-sagt-befristete-feuerpausen-zu-25-tote-bei-russischen-angriffen-auf-nahverkehr-in-der-ukraine-102.html" target="_blank" rel="noopener">Ukraine-Krieg - Kreml sagt befristete Feuerpausen zu - 25 Tote bei russischen Angriffen auf Nahverkehr in der Ukraine</a></li><li><a href="https://www.deutschlandfunk.de/klingbeil-kandidiert-nicht-erneut-als-spd-vorsitzender-102.html" target="_blank" rel="noopener">Neue Parteispitze - Klingbeil kandidiert nicht erneut als SPD-Vorsitzender</a></li><li><a href="https://www.deutschlandfunk.de/neuer-isralischer-verteidigungsminister-lieberman-will-gegen-radikale-siedler-vorgehen-100.html" target="_blank" rel="noopener">Nach RegierungswechseI - Neuer isralischer Verteidigungsminister Lieberman will gegen radikale Siedler vorgehen</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/mobilitaet/bus-bahn/frankfurt-oder-und-slubice-die-letzte-fahrt-der-linie-983-nach-slubice-a-bbf56dfc-ccdf-4f3b-84c5-ca0c1483154a#ref=rss" target="_blank" rel="noopener">Frankfurt (Oder) und Słubice: Die letzte Fahrt der Linie 983 nach Słubice</a></li><li><a href="https://www.spiegel.de/geschichte/offiziere-im-zweiten-weltkrieg-was-hans-lothar-domroese-mit-dem-spiegel-tool-ueber-seinen-vater-herausfand-a-4fabee3c-dcd2-46f3-ab1f-ed85abfbfee5#ref=rss" target="_blank" rel="noopener">Nazi-Archiv: Was Hans-Lothar Domröse mit dem Tool über seinen Vater herausfand</a></li><li><a href="https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-links-die-designierte-spd-vorsitzende-wirklich-ist-a-76636918-f790-49ed-b862-87c63e0c8e30#ref=rss" target="_blank" rel="noopener">Manuela Schwesig: Wie links die designierte SPD-Vorsitzende wirklich ist</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/news/2026-12/11/studierende-in-frankfurt-protestieren-erneut" target="_blank" rel="noopener">Goethe-Universität: Studierende in Frankfurt protestieren erneut</a></li><li><a href="https://www.zeit.de/news/2026-12/11/darts-profi-hopp-kaempft-sich-bei-wm-in-die-zweite-runde" target="_blank" rel="noopener">Jahreshöhepunkt in London: Darts-WM: Hopp und Littler ziehen in Runde zwei ein</a></li><li><a href="https://www.zeit.de/news/2026-12/11/schalke-schockt-schwachen-hsv-und-beendet-sieglos-serie" target="_blank" rel="noopener">Fußball-Bundesliga: Schalke schockt schwachen HSV und beendet Sieglos-Serie</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-trump-putin-feuerpause-waffenruhe-weihnachten-kiew-li.3585810" target="_blank" rel="noopener">Krieg in der Ukraine: Feuerpausen über Feiertage: Moskau und Kiew zeigen sich offen für Trumps Vorschlag</a></li><li><a href="https://www.sueddeutsche.de/politik/ulrich-siegmund-sachsen-anhalt-afd-haushaltssperre-ministerpraesident-li.3594698" target="_blank" rel="noopener">Sachsen-Anhalt: Siegmund trifft auf den Regierungsalltag</a></li><li><a href="https://www.sueddeutsche.de/muenchen/muenchen-demo-zeit-zum-handeln-geschwister-scholl-platz-li.3594180" target="_blank" rel="noopener">Demonstration auf dem Geschwister-Scholl-Platz: Die Demokratie leuchtet</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/was-bleibt-uebrig-von-der-deutschen-autoindustrie-201755400.html" target="_blank" rel="noopener">Arbeitsplätze verschwinden: Was bleibt übrig von der deutschen Autoindustrie?</a></li><li><a href="https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-siegmunds-innenminister-hat-afd-akten-des-verfassungsschutzes-angefordert-faz-110093143.html" target="_blank" rel="noopener">Deutschland Liveblog: Siegmunds Innenminister hat AfD-Akten des Verfassungsschutzes angefordert</a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-neuer-finanzminister-peter-kurth-verhaengt-haushaltssperre-und-nennt-ausnahmen-201766244.html" target="_blank" rel="noopener">Sachsen-Anhalt: „Es ist richtig, ein Zeichen zu setzen“</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/politik/ausland/article6b1c6cd08324fcf23b7410f1/ukraine-eu-kommission-beklagt-versaeumnisse-bei-reformen-offenbar-in-ungewoehnlich-scharfem-ton.html" target="_blank" rel="noopener">EU-Kommission wirft Ukraine Versäumnisse bei Reformen vor – Ton offenbar ungewöhnlich scharf</a></li><li><a href="https://www.welt.de/politik/ausland/plus6b1c545c85f2bb048745c25c/ukraine-krieg-nach-putins-tv-marathon-zuendet-russland-die-naechste-eskalationsstufe.html" target="_blank" rel="noopener">Nach Putins TV-Marathon zündet Russland die nächste Eskalationsstufe</a></li><li><a href="https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-innenminister-fordert-verfassungsschutz-unterlagen-an-liveticker.html" target="_blank" rel="noopener">„Alle be- und entlastenden Dinge“ – Innenminister fordert Verfassungsschutz-Unterlagen zur AfD an</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Nach-der-Siegmund-Wahl-in-Sachsen-Anhalt/!6234301/" target="_blank" rel="noopener">Nach der Siegmund-Wahl in Sachsen-Anhalt: Zum Glück gibt es linke Spinner, die jetzt Verantwortung übernehmen</a></li><li><a href="https://taz.de/Erste-Pressekonferenz-von-AfD-Regierung/!6238038/" target="_blank" rel="noopener">Erste Pressekonferenz von AfD-Regierung: Die Blauen versprechen das Blaue vom Himmel</a></li><li><a href="https://taz.de/Polizeigewalt-in-Essen/!6234357/" target="_blank" rel="noopener">Polizeigewalt in Essen: Ein Fiebertraum</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.zeit.de/news/2026-12/11/studierende-in-frankfurt-protestieren-erneut" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Goethe-Universität: Studierende in Frankfurt protestieren erneut</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b1c6cd08324fcf23b7410f1/ukraine-eu-kommission-beklagt-versaeumnisse-bei-reformen-offenbar-in-ungewoehnlich-scharfem-ton.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">EU-Kommission wirft Ukraine Versäumnisse bei Reformen vor – Ton offenbar ungewöhnlich scharf</span></a></li><li><a href="https://www.deutschlandfunk.de/neuer-isralischer-verteidigungsminister-lieberman-will-gegen-radikale-siedler-vorgehen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach RegierungswechseI - Neuer isralischer Verteidigungsminister Lieberman will gegen radikale Siedler vorgehen</span></a></li><li><a href="https://www.deutschlandfunk.de/afd-landesregierung-kuendigt-schnelle-umsetzung-ihres-100-tage-programms-an-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sachsen-Anhalt - AfD-Landesregierung kündigt schnelle Umsetzung ihres 100-Tage-Programms an</span></a></li><li><a href="https://www.deutschlandfunk.de/bundestag-darf-afd-mitarbeiter-hausausweis-wegen-russland-kontakten-verweigern-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Gerichtsentscheid - Bundestag darf AfD-Mitarbeiter Hausausweis wegen Russland-Kontakten verweigern</span></a></li><li><a href="https://www.deutschlandfunk.de/bundeslandwirtschaftsminister-rainer-raeumt-verzoegerte-auszahlung-von-eu-duengemittelbeihilfe-ein-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Interview der Woche - Bundeslandwirtschaftsminister Rainer räumt verzögerte Auszahlung von EU-Düngemittelbeihilfe ein</span></a></li><li><a href="https://www.deutschlandfunk.de/verteidigungsminister-pistorius-eroeffnet-neues-innovationszentrum-fuer-die-marine-in-kiel-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundeswehr - Verteidigungsminister Pistorius eröffnet neues Innovationszentrum für die Marine in Kiel</span></a></li><li><a href="https://www.deutschlandfunk.de/braunschweig-ermittlungen-nach-vorfall-mit-marine-soldaten-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Volksverhetzende Parolen - Braunschweig: Ermittlungen nach Vorfall mit Marine-Soldaten</span></a></li><li><a href="https://www.deutschlandfunk.de/eu-finanzminister-legen-hoehere-mindeststeuer-auf-zigaretten-e-zigaretten-und-tabakerhitzer-fest-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Binnenmarkt - EU-Finanzminister legen höhere Mindeststeuer auf Zigaretten, E-Zigaretten und Tabakerhitzer fest</span></a></li><li><a href="https://www.deutschlandfunk.de/putin-usa-wollen-inhaftierten-russischen-korrespondenten-freilassen-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Diplomatie - Putin: USA wollen inhaftierten russischen Korrespondenten freilassen</span></a></li><li><a href="https://www.deutschlandfunk.de/aral-und-freie-tankstellen-reduzieren-nachtoeffnungszeiten-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Mineralölindustrie - Aral und Freie Tankstellen reduzieren Nachtöffnungszeiten</span></a></li><li><a href="https://www.deutschlandfunk.de/linke-versucht-europaeischen-schulterschluss-gegen-rechts-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Parteien - Linke versucht europäischen Schulterschluss gegen rechts</span></a></li><li><a href="https://www.deutschlandfunk.de/franzoesische-regierung-uebersteht-misstrauensvoten-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Paris - Französische Regierung übersteht Misstrauensvoten</span></a></li><li><a href="https://www.deutschlandfunk.de/oelpreise-sinken-deutlich-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wirtschaft - Ölpreise sinken deutlich</span></a></li><li><a href="https://www.deutschlandfunk.de/blick-in-medien-weltweit-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Blick in Medien weltweit</span></a></li><li><a href="https://www.deutschlandfunk.de/vier-festnahmen-nach-mutmasslichem-attentat-auf-kolumbiens-praesidenten-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Südamerika - Vier Festnahmen nach mutmaßlichem Attentat auf Kolumbiens Präsidenten</span></a></li><li><a href="https://www.deutschlandfunk.de/zahl-der-uebernachtungen-in-deutschland-auf-rekordhoehe-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Tourismus - Zahl der Übernachtungen in Deutschland auf Rekordhöhe</span></a></li><li><a href="https://www.deutschlandfunk.de/ursula-von-der-leyen-strebt-keine-dritte-amtszeit-an-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">EU-Kommissionspräsidentin - Ursula von der Leyen strebt keine dritte Amtszeit an</span></a></li><li><a href="https://www.deutschlandfunk.de/thailaendische-regierung-gewinnt-misstrauensvotum-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bangkok - Thailändische Regierung gewinnt Misstrauensvotum</span></a></li><li><a href="https://www.deutschlandfunk.de/repraesentantenhaus-dringt-auf-ende-des-iran-kriegs-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">USA - Repräsentantenhaus dringt auf Ende des Iran-Kriegs</span></a></li><li><a href="https://www.deutschlandfunk.de/schulze-spd-unicef-macht-hervorragende-arbeit-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Kinderhilfswerk - Schulze (SPD): &quot;UNICEF macht hervorragende Arbeit&quot;</span></a></li><li><a href="https://www.deutschlandfunk.de/kuenstler-simeon-barclay-gewinnt-wichtigste-britische-auszeichnung-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Turner Prize - Künstler Simeon Barclay gewinnt wichtigste britische Auszeichnung</span></a></li><li><a href="https://www.deutschlandfunk.de/guggenheim-museum-in-abu-dhabi-oeffnet-fuer-besucher-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Kunst - Guggenheim-Museum in Abu Dhabi öffnet für Besucher</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 11.12.2026 um 23:08 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
