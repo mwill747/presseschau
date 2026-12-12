@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 12.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Saturday, 12. December 2026 &middot; 21:53 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">327 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Serbien - Mindestens elf Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad - Regierung ordnet Staatstrauer an</h3>
+          <div class="zaehler">
+            <b>7</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/mindestens-elf-tote-und-hunderte-verletzte-bei-explosionen-in-sprengstofffabrik-nahe-belgrad-regieru-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Serbien - Mindestens elf Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad - Regierung ordnet Staatstrauer an</span></a></li><li><a href="https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Explosion in Serbien: Tote und Verletzte</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-belgrad-baric-sprengstofffabrik" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Explosion in Serbien: Eine gefährliche Erschütterung für das Land</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700280.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Tote und mehr als 1.600 Verletzte bei verheerender Explosionsserie in einer Munitionsfabrik in Serbien</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Explosion in Serbien: Elf Tote und fast 1.800 Verletzte</span></a></li><li><a href="https://www.sueddeutsche.de/politik/explosion-sprengstofffabrik-belgrad-serbien-prva-iskra-li.3595143" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Serbien: Elf Tote und fast 1800 Verletzte bei Explosion in Munitionsfabrik</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/mehr-als-1000-verletzte-und-viele-tote-nach-explosion-in-munitionsfabrik-in-serbien-accg-201769306.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Serbien: Elf Tote und mehr als 1600 Verletzte nach Explosion in Munitionsfabrik</span></a></li><li><a href="https://www.sueddeutsche.de/panorama/serbien-explosion-munitionsfabrik-baric-verletzte-tote-li.3595094" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Serbien: Explosionen in Munitionsfabrik: Mindestens elf Tote und 1600 Verletzte</span></a></li><li><a href="https://taz.de/Unglueck-in-Serbien/!6238040/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Unglück in Serbien: Über 1.600 Verletzte nach Explosionen in einer Sprengstofffabrik</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Bundesliga: Wieder strauchelt Gladbach in der Schlussphase</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:86%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sueddeutsche.de/sport/bundesliga-gladbach-frankfurt-tabelle-tore-li.3595237" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Bundesliga: Wieder strauchelt Gladbach in der Schlussphase</span></a></li><li><a href="https://www.spiegel.de/sport/fussball/bundesliga-wael-mohya-trifft-sensationell-gladbach-bleibt-nach-remis-gegen-frankfurt-tabellenletzter-a-b6536412-d8f3-4df1-b684-706e5f0a683b#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Bundesliga: Wael Mohya trifft sensationell – Gladbach bleibt nach Remis gegen Frankfurt Tabellenletzter</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-borussia-moenchengladbach-eintracht-frankfurt-tore-ergebnis-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Gladbach verpasst Heimsieg gegen Frankfurt</span></a></li><li><a href="https://www.zeit.de/sport/2026-12/borussia-dortmund-fc-augsburg-1-fc-koeln-rb-leipzig-vfb-stuttgart-union-berlin-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Bundesliga, 13. Spieltag – Samstag: Gladbach und Frankfurt spielen remis – Dortmund schlägt Augsburg</span></a></li><li><a href="https://www.tagesschau.de/inland/regional/hessen/hr-eintracht-frankfurt-laesst-punkte-bei-schlusslicht-gladbach-liegen-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Frankfurt lässt Punkte bei Schlusslicht Gladbach liegen</span></a></li><li><a href="https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundesliga: BVB schlägt Augsburg und verteidigt die Tabellenführung</span></a></li><li><a href="https://www.welt.de/sport/fussball/bundesliga/article6b1d6c4d8324fcf23b741de8/gladbach-eintracht-frankfurt-kein-befreiungsschlag-schlusslicht-verspielt-zwei-fuehrungen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Befreiungsschlag verpasst – Schlusslicht Gladbach verspielt zwei Führungen</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-13-spieltag-borussia-dortmund-augsburg-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">BVB knackt Augsburg mit Standard-Festival</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>Haushaltsstreit - Belgischer König nimmt Rücktrittsgesuch von Ministerpräsident De Wever an</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:86%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/belgischer-koenig-nimmt-ruecktrittsgesuch-von-ministerpraesident-de-wever-an-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Haushaltsstreit - Belgischer König nimmt Rücktrittsgesuch von Ministerpräsident De Wever an</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/belgien-ministerpraesident-de-wever-ruecktritt-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Streit über Haushalt: Belgiens Premier tritt zurück</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/belgien-nach-dem-ruecktritt-von-bart-de-wever-koennte-das-land-vor-einer-neuwahl-stehen-201769964.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Regierungskrise: Steht Belgien nach dem Rücktritt von Bart De Wever vor einer Neuwahl?</span></a></li><li><a href="https://www.sueddeutsche.de/politik/belgien-regierung-ruecktritt-li.3595190" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Belgien: Haushalt gescheitert – Regierung tritt zurück</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b1d295d8324fcf23b741846/streit-mit-koalitionspartnern-haushalt-gescheitert-belgiens-premier-und-die-regierung-treten-zurueck.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Haushalt gescheitert – Belgiens Premier und die Regierung treten zurück</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Rückkehr aus dem Exil - Separatistenführer Puigdemont von Tausenden Anhängern in Katalonien empfangen</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:71%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/separatistenfuehrer-puigdemont-von-tausenden-anhaengern-in-katalonien-empfangen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Rückkehr aus dem Exil - Separatistenführer Puigdemont von Tausenden Anhängern in Katalonien empfangen</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700286.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Katalanischer Separatistenführer Puigdemont aus belgischem Exil nach Spanien zurückgekehrt,</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/separatistenfuehrer-puigdemont-zurueck-in-spanien-accg-201769455.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Nach neun Jahren: Separatistenführer Puigdemont ist wieder in Spanien</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/spanien-separatistenfuehrer-puigdemont-rueckkehr-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Separatistenführer Puigdemont kehrt nach Spanien zurück</span></a></li><li><a href="https://taz.de/Katalanischer-Unabhaengigkeitsverfechter/!6238054/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Katalanischer Unabhängigkeitsverfechter: Puigdemont zurück in Spanien</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700282.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Zehntausende Menschen protestieren Bundesweit gegen die AfD</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Bundesweite Proteste gegen AfD: Zehntausende auf den Straßen</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-zehntausende-demonstrieren-bundesweit-gegen-die-afd-faz-110093143.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Deutschland Liveblog: Zehntausende demonstrieren bundesweit gegen die AfD</span></a></li><li><a href="https://www.sueddeutsche.de/politik/afd-proteste-ulrich-siegmund-sachsen-anhalt-verbotsverfahren-li.3595171" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Bundesweite Proteste: Dutzende Demos gegen die AfD und für die Prüfung eines Verbotsverfahrens</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>Diplomatie - Israels Botschafter Prosor wechselt von Berlin nach Washington</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/israels-botschafter-prosor-wechselt-von-berlin-nach-washington-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Diplomatie - Israels Botschafter Prosor wechselt von Berlin nach Washington</span></a></li><li><a href="https://www.welt.de/politik/article6b1daa78c406446a2f004817/nach-regierungswechsel-ron-prosor-wird-israels-botschafter-in-den-usa-eisenkot-will-beziehungen-zu-washington-vertiefen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Ron Prosor wird Israels Botschafter in den USA – Eisenkot will Beziehungen zu Washington vertiefen</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-botschafter-ron-prosor-wechselt-von-deutschland-in-die-usa-faz-200583539.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Liveblog Nahost: Botschafter Ron Prosor wechselt von Deutschland in die USA</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>USA - &quot;Shutdown&quot; abgewendet: Trump unterschreibt Übergangshaushalt</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/shutdown-abgewendet-trump-unterschreibt-uebergangshaushalt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">USA - &quot;Shutdown&quot; abgewendet: Trump unterschreibt Übergangshaushalt</span></a></li><li><a href="https://taz.de/Haushaltspoltitk-in-den-USA/!6238044/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Haushaltspoltitk in den USA: Shutdown wenige Stunden vor Fristende abgewendet</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/usa-kongress-haushalt-einigung-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Shutdown abgewendet: US-Kongress billigt Haushalt</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>SPD-Präsidium - Künftige Doppelspitze: Schwesig soll Vorschlag für Co-Chef machen</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/kuenftige-doppelspitze-schwesig-soll-vorschlag-fuer-co-chef-machen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">SPD-Präsidium - Künftige Doppelspitze: Schwesig soll Vorschlag für Co-Chef machen</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700278.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">SPD-Führung entscheidet sich geschlossen für Manuela Schwesig als Teil einer künftigen Doppelspitze</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">SPD nominiert Schwesig als &quot;Teil einer Doppelspitze&quot;</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Nach Angriff in den USA - Dachverband der Muslime in Deutschland fordert mehr Schutz</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/dachverband-der-muslime-in-deutschland-fordert-mehr-schutz-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach Angriff in den USA - Dachverband der Muslime in Deutschland fordert mehr Schutz</span></a></li><li><a href="https://www.welt.de/politik/deutschland/article6b1d446cc406446a2f003fa1/nach-attentat-in-usa-muslimischer-dachverband-fordert-mehr-schutz-vor-bedrohungen-in-deutschland.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Muslimischer Dachverband fordert mehr Schutz vor Bedrohungen in Deutschland</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">&quot;Gezielter Angriff auf Muslime&quot;: Anschlag auf islamisches Zentrum in den USA</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Wisconsin - Ein Toter bei Angriff auf Moschee in Milwaukee, Polizei findet Hakenkreuz-Weste</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/ein-toter-bei-angriff-auf-moschee-in-milwaukee-polizei-findet-hakenkreuz-weste-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wisconsin - Ein Toter bei Angriff auf Moschee in Milwaukee, Polizei findet Hakenkreuz-Weste</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/milwaukee-angriff-auf-moschee-schuetze-soll-hakenkreuz-getragen-haben-accg-201769779.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Milwaukee: Angriff auf Moschee in den USA – Schütze soll Hakenkreuz getragen haben</span></a></li><li><a href="https://www.zdfheute.de/panorama/usa-milwaukee-angriff-tote-moschee-wisconsin-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">USA: Tödliche Schüsse an Moschee in Milwaukee</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Fußball-Bundesliga - Dortmund festigt Tabellenführung - Köln besiegt Leipzig deutlich</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/dortmund-festigt-tabellenfuehrung-koeln-besiegt-leipzig-deutlich-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fußball-Bundesliga - Dortmund festigt Tabellenführung - Köln besiegt Leipzig deutlich</span></a></li><li><a href="https://www.zeit.de/news/2026-12/12/dortmund-legt-vor-und-sichert-tabellenfuehrung" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Fußball-Bundesliga: Dortmund legt vor und sichert Tabellenführung</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/bundesliga/1-fc-koeln-gewinnt-4-1-gegen-rb-leipzig-in-fussball-bundesliga-accg-201720308.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">4:1 gegen Leipzig: Köln zeigt sein Feiertagsgesicht</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Tel Aviv - Demonstrationen für und gegen neue Regierung in Israel</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/demonstrationen-fuer-und-gegen-neue-regierung-in-israel-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Tel Aviv - Demonstrationen für und gegen neue Regierung in Israel</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu-regierung-israel-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Proteste in Tel Aviv: Tausende protestieren für und gegen neue Regierung in Israel</span></a></li><li><a href="https://www.zeit.de/news/2026-12/12/demonstrationen-fuer-und-gegen-neue-regierung-in-israel" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Machtwechsel in Israel: Demonstrationen für und gegen neue Regierung in Israel</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Wirtschaftspolitischer Sprecher der EVP-Fraktion - Ferber sieht in digitalem Euro Chance für mehr europäische Unabhängigkeit</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/ferber-sieht-in-digitalem-euro-chance-fuer-mehr-europaeische-unabhaengigkeit-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wirtschaftspolitischer Sprecher der EVP-Fraktion - Ferber sieht in digitalem Euro Chance für mehr europäische Unabhängigkeit</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Was der digitale Euro bringen soll</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Jahrgang 1909 - Britin Ethel Caterham stirbt als ältester Mensch der Welt mit 117 Jahren</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/britin-ethel-caterham-stirbt-als-aeltester-mensch-der-welt-mit-117-jahren-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Jahrgang 1909 - Britin Ethel Caterham stirbt als ältester Mensch der Welt mit 117 Jahren</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/aeltester-mensch-tot-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Ukraine-Krieg - EU-Ratspräsident Costa begrüßt mögliche Feuerpausen über die Feiertage</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/eu-ratspraesident-costa-begruesst-moegliche-feuerpausen-ueber-die-feiertage-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Ukraine-Krieg - EU-Ratspräsident Costa begrüßt mögliche Feuerpausen über die Feiertage</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Feuerpause an den Feiertagen zeichnet sich ab</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>Neue Doppelspitze - Leipziger Oberbürgermeister Jung als SPD-Co-Vorsitzender vorgeschlagen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/leipziger-oberbuergermeister-jung-als-spd-co-vorsitzender-vorgeschlagen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Neue Doppelspitze - Leipziger Oberbürgermeister Jung als SPD-Co-Vorsitzender vorgeschlagen</span></a></li><li><a href="https://www.welt.de/politik/deutschland/article6b1d83d9c406446a2f0045b8/parteifuehrung-kommunen-wollen-leipzigs-oberbuergermeister-jung-an-spd-spitze-neben-schwesig.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Kommunen wollen Leipzigs Oberbürgermeister Jung an SPD-Spitze neben Schwesig</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>In mehr als 40 Städten - Bundesweit Proteste gegen AfD-Regierung in Sachsen-Anhalt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/bundesweit-proteste-gegen-afd-regierung-in-sachsen-anhalt-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">In mehr als 40 Städten - Bundesweit Proteste gegen AfD-Regierung in Sachsen-Anhalt</span></a></li><li><a href="https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238039/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">AfD-Regierung in Sachsen-Anhalt: Vom Neonazi zum Justizminister</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>Nach Regierungswechsel - Wadephul hofft auf engere Beziehungen zu Israel</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/wadephul-hofft-auf-engere-beziehungen-zu-israel-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach Regierungswechsel - Wadephul hofft auf engere Beziehungen zu Israel</span></a></li><li><a href="https://taz.de/Regierungswechsel-in-Israel/!6234356/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Regierungswechsel in Israel: Auf Nimmerwiedersehen!?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Klimaschutz - EU-Mitgliedsländer können sich nicht auf Reform des Emissionshandels einigen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/eu-mitgliedslaender-koennen-sich-nicht-auf-reform-des-emissionshandels-einigen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Klimaschutz - EU-Mitgliedsländer können sich nicht auf Reform des Emissionshandels einigen</span></a></li><li><a href="https://taz.de/EU-und-der-Emissionshandel/!6238052/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">EU und der Emissionshandel: Keine Einigung beim CO2-Ausstoß</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">20</span>
+          <h3>Eiskunstlaufen - Minerva Hase und Nikita Volodin gewinnen das Grand-Prix-Finale im Paarlauf</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/minerva-hase-und-nikita-volodin-gewinnen-das-grand-prix-finale-im-paarlauf-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Eiskunstlaufen - Minerva Hase und Nikita Volodin gewinnen das Grand-Prix-Finale im Paarlauf</span></a></li><li><a href="https://www.welt.de/sport/wintersport/article6b1d596fc7eb3296e00ebeaf/eiskunstlauf-dieser-titel-war-uns-wichtig-hase-volodin-gewinnen-grand-prix-finale.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Dieser Titel war uns wichtig“– Weltmeister Hase/Volodin gewinnen Grand-Prix-Finale</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">21</span>
+          <h3>Rom - Kolosseum wird zur YouTube-Arena: Vermietung der antiken Stätte an &quot;Mr. Beast&quot; sorgt für Kritik</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/kolosseum-wird-zur-youtube-arena-vermietung-der-antiken-staette-an-mr-beast-sorgt-fuer-kritik-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Rom - Kolosseum wird zur YouTube-Arena: Vermietung der antiken Stätte an &quot;Mr. Beast&quot; sorgt für Kritik</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/smalltalk/mrbeast-dreht-im-kolosseum-rom-protestiert-gegen-vermietung-accg-201769673.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Entscheidung „fragwürdig“: Ärger in Rom – Kolosseum an Youtuber vermietet</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">22</span>
+          <h3>Schwarz-rote Koalition - Kanzleramtsministerin Warken sieht Erfolge der Regierungsarbeit nicht ausreichend gewürdigt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/kanzleramtsministerin-warken-sieht-erfolge-der-regierungsarbeit-nicht-ausreichend-gewuerdigt-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Schwarz-rote Koalition - Kanzleramtsministerin Warken sieht Erfolge der Regierungsarbeit nicht ausreichend gewürdigt</span></a></li><li><a href="https://taz.de/Schwarz-rote-Koalition/!6234364/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Schwarz-rote Koalition: Ist schon wieder Wahlkampf?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">23</span>
+          <h3>Sachsen-Anhalt - AfD-Landesregierung kündigt schnelle Umsetzung ihres 100-Tage-Programms an</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/afd-landesregierung-kuendigt-schnelle-umsetzung-ihres-100-tage-programms-an-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sachsen-Anhalt - AfD-Landesregierung kündigt schnelle Umsetzung ihres 100-Tage-Programms an</span></a></li><li><a href="https://www.faz.net/video/siegmund-will-afd-programm-der-ersten-100-tage-schnell-umsetzen-201769699.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Sachsen-Anhalt: Siegmund will AfD-Programm der ersten 100 Tage schnell umsetzen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">24</span>
+          <h3>Aktuelles zum Krieg in der Ukraine</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700284.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Putin soll laut Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt haben</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">25</span>
+          <h3>Demonstrationen gegen die AfD: Es braucht neue Formen des Protests? Erst mal braucht es diesen hier</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/politik/deutschland/2026-12/demonstrationen-berlin-afd-siegmund-banaszak-neubauer" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Demonstrationen gegen die AfD: Es braucht neue Formen des Protests? Erst mal braucht es diesen hier</span></a></li><li><a href="https://www.sueddeutsche.de/muenchen/muenchen-demo-zeit-zum-handeln-pruef-demo-gen-z-regelt-geschwister-scholl-platz-koenigsplatz-li.3594180" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Demonstrationen in München: „Die AfD geht gar nicht“</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">26</span>
+          <h3>Trumps G20-Einladungsliste sorgt für Ärger – Abendessen mit Xi geplant</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/ausland/trumps-g20-einladungsliste-sorgt-fuer-aerger-abendessen-mit-xi-geplant-a-86d32a22-204b-403a-a3e1-c0f627bfd5ce#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Trumps G20-Einladungsliste sorgt für Ärger – Abendessen mit Xi geplant</span></a></li><li><a href="https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-praesident-will-xi-nach-g-20-gipfel-zu-abendessen-empfangen-i-faz-19444916.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">USA unter Trump: Trump will Xi nach G-20-Gipfel zu Abendessen empfangen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">27</span>
+          <h3>Formel 1: Ab 2028 keine Rennen mehr bei RTL und Sky</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/sport/fussball/formel-1-ab-2028-keine-rennen-mehr-bei-rtl-und-sky-a-fe9a5001-8757-42fe-8299-38acd1c06142#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Formel 1: Ab 2028 keine Rennen mehr bei RTL und Sky</span></a></li><li><a href="https://www.faz.net/aktuell/sport/formel-1/rtl-und-sky-ziehen-sich-aus-formel-1-zurueck-accg-201770066.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Fernseh-Sport: RTL und Sky ziehen sich aus Formel 1 zurück</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">28</span>
+          <h3>Suche nach Doppelspitze: Die SPD im Winterblues</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Suche nach Doppelspitze: Die SPD im Winterblues</span></a></li><li><a href="https://www.tagesschau.de/video/video-1700058.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Moritz Rödle, ARD Berlin, mit Informationen zur Suche nach neuer Führungsspitze der SPD</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">29</span>
+          <h3>Nahe Ettenheim: Leichtflugzeug abgestürzt – zwei Tote</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/gesellschaft/ungluecke/leichtflugzeug-stuerzt-bei-ettenheim-ab-zwei-tote-accg-201770148.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Nahe Ettenheim: Leichtflugzeug abgestürzt – zwei Tote</span></a></li><li><a href="https://www.welt.de/vermischtes/article6b1d6f94fac9e9a9dd41e4ea/in-flughafennaehe-zwei-tote-bei-absturz-eines-leichtflugzeugs-in-suedbaden.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Zwei Tote bei Absturz eines Leichtflugzeugs in Südbaden</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">30</span>
+          <h3>US-Medien berichten: Netflix kauft TV-Rechte an der Fußball-WM</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/netflix-kauft-us-rechte-an-fussball-wm-2030-und-2034-accg-201769976.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">US-Medien berichten: Netflix kauft TV-Rechte an der Fußball-WM</span></a></li><li><a href="https://www.sportschau.de/fussball/netflix-kauft-tv-rechte-fuer-maenner-wm,netflix-tv-rechte-wm-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Netflix kauft TV-Rechte für Fußball-WM</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">31</span>
+          <h3>Der erste große Belastungstest für die Regierung Siegmund</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/politik/deutschland/plus6b1be2dec7eb3296e00ea39c/afd-an-der-macht-der-erste-grosse-belastungstest-fuer-die-regierung-siegmund.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Der erste große Belastungstest für die Regierung Siegmund</span></a></li><li><a href="https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-staatssekretaerin-absage-einsparung-li.3591920" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Newsblog zu Sachsen-Anhalt: Staatssekretärin in Siegmunds Regierung tritt Amt nicht an</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">32</span>
+          <h3>Schalke-Sieg beim HSV: Plötzlich trifft Schalke mühelos</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sueddeutsche.de/sport/bundesliga-schalke-muslic-hsv-sieg-li.3595081" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Schalke-Sieg beim HSV: Plötzlich trifft Schalke mühelos</span></a></li><li><a href="https://www.sportschau.de/regional/wdr/wdr-schalke-lebt-glaubt-und-trifft-wieder-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Schalke lebt, glaubt und trifft wieder</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html" target="_blank" rel="noopener">Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren</a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html" target="_blank" rel="noopener">Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?</a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700294.html" target="_blank" rel="noopener">tagesschau 20:00 Uhr</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html" target="_blank" rel="noopener">Suche nach Doppelspitze: Die SPD im Winterblues</a></li><li><a href="https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html" target="_blank" rel="noopener">SPD nominiert Schwesig als &quot;Teil einer Doppelspitze&quot;</a></li><li><a href="https://www.zdfheute.de/politik/deutschland/spd-klingbeil-vorsitz-schwesig-100.html" target="_blank" rel="noopener">Weshalb Klingbeil nicht wieder antritt - und wer folgen könnte</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/leipziger-oberbuergermeister-jung-als-spd-co-vorsitzender-vorgeschlagen-100.html" target="_blank" rel="noopener">Neue Doppelspitze - Leipziger Oberbürgermeister Jung als SPD-Co-Vorsitzender vorgeschlagen</a></li><li><a href="https://www.deutschlandfunk.de/bundesweit-proteste-gegen-afd-regierung-in-sachsen-anhalt-104.html" target="_blank" rel="noopener">In mehr als 40 Städten - Bundesweit Proteste gegen AfD-Regierung in Sachsen-Anhalt</a></li><li><a href="https://www.deutschlandfunk.de/linken-vorstand-beschliesst-positionspapier-zum-umgang-mit-afd-100.html" target="_blank" rel="noopener">&quot;Antifaschistische Wirtschaftspolitik&quot; - Linken-Vorstand beschließt Positionspapier zum Umgang mit AfD</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/politik/deutschland/spd-spitze-des-nrw-landesverbands-will-hubertus-heil-als-parteichef-verhindern-a-82bcaaee-6a3a-48ae-a33f-1cd638c36e01#ref=rss" target="_blank" rel="noopener">SPD: Spitze des NRW-Landesverbands will Hubertus Heil als Parteichef verhindern</a></li><li><a href="https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92#ref=rss" target="_blank" rel="noopener">Serbien: Erst eine fatale Kettenreaktion, dann die Apokalypse</a></li><li><a href="https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt-a-a9f0a988-c679-45db-ba25-ffb3b4f3eeba#ref=rss" target="_blank" rel="noopener">Gertrud Scholtz-Klink: Warum kaum jemand die ranghöchste Nationalsozialistin kennt</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/news/2026-12/12/lastwagen-mit-feuerwerkskoerpern-brennt-in-bremen" target="_blank" rel="noopener">Feuerwehreinsatz: Lastwagen mit Feuerwerkskörpern brennt in Bremen</a></li><li><a href="https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu-regierung-israel-gxe" target="_blank" rel="noopener">Proteste in Tel Aviv: Tausende protestieren für und gegen neue Regierung in Israel</a></li><li><a href="https://www.zeit.de/news/2026-12/12/protest-gegen-wahl-in-sachsen-anhalt-vorzeitig-beendet" target="_blank" rel="noopener">Demo in Bremen: Protest gegen Wahl in Sachsen-Anhalt vorzeitig beendet</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/sport/bundesliga-gladbach-frankfurt-tabelle-tore-li.3595237" target="_blank" rel="noopener">Bundesliga: Wieder strauchelt Gladbach in der Schlussphase</a></li><li><a href="https://www.sueddeutsche.de/politik/explosion-sprengstofffabrik-belgrad-serbien-prva-iskra-li.3595143" target="_blank" rel="noopener">Serbien: Elf Tote und fast 1800 Verletzte bei Explosion in Munitionsfabrik</a></li><li><a href="https://www.sueddeutsche.de/sport/bundesliga-spieltag-bvb-stuttgart-tore-tabelle-li.3595189" target="_blank" rel="noopener">Bundesliga: Dortmund siegt absurd effizient</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/wirtschaft/was-martin-luther-tech-milliardaeren-ueber-reichtum-und-macht-sagen-wuerde-201753892.html" target="_blank" rel="noopener">Die Macht der Superreichen: Was Luther Techmilliardären sagen würde</a></li><li><a href="https://www.faz.net/aktuell/politik/inland/friedrich-merz-und-die-afd-wendet-der-kanzler-bei-der-cdu-brandmauer-die-augen-ab-201759237.html" target="_blank" rel="noopener">Wahl in Magdeburg: Merz entscheidet sich für das Wegsehen</a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/menschen/migranten-in-sachsen-anhalt-angst-vor-der-afd-und-die-frage-nach-plan-b-accg-201758647.html" target="_blank" rel="noopener">Wahl in Sachsen-Anhalt: „Mir wurde empfohlen, schnell in ein anderes Bundesland zu ziehen“</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/vermischtes/article6b1dae598324fcf23b74231d/schauspieler-und-regisseur-die-kohle-haette-ich-jetzt-gerne-til-schweiger-verlor-acht-millionen-euro-mit-restaurant.html" target="_blank" rel="noopener">„Die Kohle hätte ich jetzt gerne“ – Til Schweiger verlor acht Millionen Euro mit Restaurant</a></li><li><a href="https://www.welt.de/politik/article6b1daa78c406446a2f004817/nach-regierungswechsel-ron-prosor-wird-israels-botschafter-in-den-usa-eisenkot-will-beziehungen-zu-washington-vertiefen.html" target="_blank" rel="noopener">Ron Prosor wird Israels Botschafter in den USA – Eisenkot will Beziehungen zu Washington vertiefen</a></li><li><a href="https://www.welt.de/sport/wintersport/article6b1d2f78c7eb3296e00ebb94/ski-alpin-norweger-minutenlang-im-schnee-behandelt-schwere-verletzung-bei-oesterreicher.html" target="_blank" rel="noopener">Schwerer Sturz – Minutenlang wird der Ski-Star im Schnee behandelt</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Nach-der-Wahl-von-Ulrich-Siegmund/!6234409/" target="_blank" rel="noopener">Nach der Wahl von Ulrich Siegmund: Alles im Playbook eingespeist</a></li><li><a href="https://taz.de/Nach-Siegmund-Wahl-in-Sachsen-Anhalt/!6234371/" target="_blank" rel="noopener">Nach Siegmund-Wahl in Sachsen-Anhalt: Singen und stören, bis die Saalordner kommen</a></li><li><a href="https://taz.de/Voelkerrechtlerin-ueber-Verschleppungen/!6234432/" target="_blank" rel="noopener">Völkerrechtlerin über Verschleppungen: „Es gilt, die Würde dieser Kinder wiederherzustellen“</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.deutschlandfunk.de/linken-vorstand-beschliesst-positionspapier-zum-umgang-mit-afd-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">&quot;Antifaschistische Wirtschaftspolitik&quot; - Linken-Vorstand beschließt Positionspapier zum Umgang mit AfD</span></a></li><li><a href="https://www.deutschlandfunk.de/praesidentschaftswahl-in-frankreich-ultraliberaler-kandidat-david-lisnard-holt-in-umfragen-auf-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Konkurrenz für Le Pen? - Präsidentschaftswahl in Frankreich: Ultraliberaler Kandidat David Lisnard holt in Umfragen auf</span></a></li><li><a href="https://www.deutschlandfunk.de/mindestens-51-tote-bei-angriff-auf-gefaengnis-huthi-miliz-macht-saudi-arabien-verantwortlich-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Jemen - Mindestens 51 Tote bei Angriff auf Gefängnis - Huthi-Miliz macht Saudi-Arabien verantwortlich</span></a></li><li><a href="https://www.deutschlandfunk.de/afd-koennte-mitteldeutsche-medienlandschaft-in-juristisches-chaos-stuerzen-kritiker-befuerchten-grav-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sachsen-Anhalt - &quot;AfD könnte mitteldeutsche Medienlandschaft in juristisches Chaos stürzen&quot;: Kritiker befürchten gravierende Folgen der Regierungspläne</span></a></li><li><a href="https://www.deutschlandfunk.de/parlament-des-wortes-nicht-des-rumgebruells-kloeckner-mahnt-erneut-besseren-umgangston-unter-abgeord-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundestag - &quot;Parlament des Wortes, nicht des Rumgebrülls&quot;: Klöckner mahnt erneut besseren Umgangston unter Abgeordneten an</span></a></li><li><a href="https://www.deutschlandfunk.de/hacker-erbeuten-daten-von-575-000-billigflieger-kunden-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Cyberkriminalität - Hacker erbeuten Daten von 575.000 &quot;Billigflieger&quot;-Kunden</span></a></li><li><a href="https://www.deutschlandfunk.de/maenner-und-frauenfussball-laut-studie-kaum-zu-unterscheiden-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sporthochschule Köln - Männer- und Frauenfußball laut Studie kaum zu unterscheiden</span></a></li><li><a href="https://www.deutschlandfunk.de/van-goghs-inspiration-seltener-druck-von-hokusais-legendaerer-grosser-welle-fuer-rekordsumme-verstei-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Japanischer Maler - Van Goghs Inspiration: Seltener Druck von Hokusais legendärer &quot;Großer Welle&quot; für Rekordsumme versteigert</span></a></li><li><a href="https://www.deutschlandfunk.de/indien-und-bangladesch-droht-konflikt-um-ganges-abkommen-ueber-wasseraufteilung-laeuft-ab-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Farakka-Staudamm - Indien und Bangladesch droht Konflikt um Ganges: Abkommen über Wasseraufteilung läuft ab</span></a></li><li><a href="https://www.deutschlandfunk.de/malaysia-schiebt-weitere-1-500-menschen-ins-buergerkriegsland-myanmar-ab-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Rohingya - Malaysia schiebt weitere 1.500 Menschen ins Bürgerkriegsland Myanmar ab</span></a></li><li><a href="https://www.deutschlandfunk.de/braunschweig-ermittlungen-nach-vorfall-mit-marine-soldaten-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Volksverhetzende Parolen - Braunschweig: Ermittlungen nach Vorfall mit Marine-Soldaten</span></a></li><li><a href="https://www.deutschlandfunk.de/bundesverband-freier-tankstellen-warnt-vor-schliessungen-von-betrieben-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Spritpreisdeckel - Bundesverband freier Tankstellen warnt vor Schließungen von Betrieben</span></a></li><li><a href="https://www.deutschlandfunk.de/oelpreise-sinken-deutlich-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wirtschaft - Ölpreise sinken deutlich</span></a></li><li><a href="https://www.deutschlandfunk.de/koalitionspolitiker-unterstuetzen-gruenen-vorstoss-fuer-afd-verbotsverfahren-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach Regierungswechsel in Sachsen-Anhalt - Koalitionspolitiker unterstützen Grünen-Vorstoß für AfD-Verbotsverfahren</span></a></li><li><a href="https://www.deutschlandfunk.de/spd-fraktion-positionspapier-zum-umgang-mit-afd-regierung-in-magdeburg-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sachsen Anhalt - SPD-Fraktion: Positionspapier zum Umgang mit AfD-Regierung in Magdeburg</span></a></li><li><a href="https://www.deutschlandfunk.de/bundeslandwirtschaftsminister-rainer-raeumt-verzoegerte-auszahlung-von-eu-duengemittelbeihilfe-ein-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Interview der Woche - Bundeslandwirtschaftsminister Rainer räumt verzögerte Auszahlung von EU-Düngemittelbeihilfe ein</span></a></li><li><a href="https://www.deutschlandfunk.de/indiens-premier-modi-zu-besuch-in-kanada-neuer-schwung-in-den-beziehungen-beider-laender-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Internationale Politik - Indiens Premier Modi zu Besuch in Kanada - &quot;neuer Schwung&quot; in den Beziehungen beider Länder</span></a></li><li><a href="https://www.deutschlandfunk.de/zahl-der-todesfaelle-durch-dengue-fieber-verdreifacht-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Peru - Zahl der Todesfälle durch Dengue-Fieber verdreifacht</span></a></li><li><a href="https://www.deutschlandfunk.de/neuer-isralischer-verteidigungsminister-lieberman-will-gegen-radikale-siedler-vorgehen-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nach RegierungswechseI - Neuer isralischer Verteidigungsminister Lieberman will gegen radikale Siedler vorgehen</span></a></li><li><a href="https://www.deutschlandfunk.de/von-trump-als-muelleimer-verspottet-von-fachleuten-gefeiert-planer-des-obama-zentrums-erhalten-wicht-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Tsien und Williams - Von Trump als &quot;Mülleimer&quot; verspottet, von Fachleuten gefeiert: Planer des Obama-Zentrums erhalten wichtigsten US-Architekturpreis</span></a></li><li><a href="https://www.deutschlandfunk.de/guggenheim-museum-in-abu-dhabi-oeffnet-fuer-besucher-114.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Kunst - Guggenheim-Museum in Abu Dhabi öffnet für Besucher</span></a></li><li><a href="https://www.deutschlandfunk.de/nachts-viel-regen-und-schneeregen-3-bis-4-grad-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wetter - Nachts viel Regen und Schneeregen, 3 bis -4 Grad</span></a></li><li><a href="https://www.zeit.de/news/2026-12/12/lastwagen-mit-feuerwerkskoerpern-brennt-in-bremen" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Feuerwehreinsatz: Lastwagen mit Feuerwerkskörpern brennt in Bremen</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 12.12.2026 um 21:53 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
