@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 13.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Sunday, 13. December 2026 &middot; 21:04 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">327 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Explosionen in Serbien: Serbien erhöht Schutz für Militär- und Rüstungsanlagen</h3>
+          <div class="zaehler">
+            <b>8</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosionen-serbien-sprengstofffabrik-baric-belgrad-aleksandar-cupic-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Explosionen in Serbien: Serbien erhöht Schutz für Militär- und Rüstungsanlagen</span></a></li><li><a href="https://www.spiegel.de/panorama/gesellschaft/a24-bei-schwerin-zwei-tote-und-27-verletzte-bei-flixbus-unfall-a-a19bc0b5-f20c-4391-88f4-d0f7d26eecbb#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">A24 bei Schwerin: Zwei Tote und 27 Verletzte bei Flixbus-Unfall</span></a></li><li><a href="https://www.zeit.de/news/2026-12/13/mehrere-verletzte-bei-unfall-mit-reisebus-auf-a24" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Unfall auf Autobahn: Zwei Tote bei Busunglück - schwangere Frau schwer verletzt</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700666.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Schweres Busunglück auf A24</span></a></li><li><a href="https://www.deutschlandfunk.de/explosionen-in-sprengstofffabrik-zahl-der-toten-steigt-auf-14-sicherheitsvorkehrungen-werden-verstae-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Serbien - Explosionen in Sprengstofffabrik: Zahl der Toten steigt auf 14 - Sicherheitsvorkehrungen werden verstärkt</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/serbien-die-studentenbewegung-muss-rasch-handeln-201771420.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Explosion in Serbien: Jetzt müssen die Studenten zeigen, was sie können</span></a></li><li><a href="https://www.zdfheute.de/panorama/unfall-bus-a24-mecklenburg-vorpommern-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Zwei Tote bei Busunglück auf A24 - mehrere Verletzte</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/serbien-explosion-ursache-untersuchung-staatstrauer-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Serbien: Drei Tage Staatstrauer nach verheerenden Explosionen</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b1ec1faf3313e1952ccacb3/nach-explosion-in-baric-serbien-verstaerkt-sicherheitsvorkehrungen-an-militaereinrichtungen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/ungluecke/mehrere-verletzte-bei-unfall-mit-reisebus-auf-a24-bei-hagenow-accg-201770968.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Mecklenburg-Vorpommern: Zwei Tote und zwanzig Verletzte bei Unfall mit Reisebus auf A24</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/nach-unglueck-in-serbien-rheinmetall-und-bundeswehr-betonen-strenge-sicherheitsstandards-201771775.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Nach der explosion in Serbien: Deutsche Munitionswerke gelten als sicher</span></a></li><li><a href="https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Schnee und Glätte: Tote und viele Verletzte bei Busunfall</span></a></li><li><a href="https://taz.de/Nach-Explosion-in-Serbien/!6238093/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Nach Explosion in Serbien: Tote, Hunderte Verletzte und jede Menge Spekulationen</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche</span></a></li><li><a href="https://taz.de/Explosion-in-Serbien/!6238085/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Explosion in Serbien: Dreitägige Staatstrauer begonnen</span></a></li><li><a href="https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Explosion in Serbien: Tote und Verletzte</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Hoffenheims Hlozek bestraft verunsicherte Bayern</h3>
+          <div class="zaehler">
+            <b>7</b>
+            <div class="balken"><i style="width:88%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Hoffenheims Hlozek bestraft verunsicherte Bayern</span></a></li><li><a href="https://www.deutschlandfunk.de/hoffenheim-schlaegt-muenchen-mainz-unterliegt-freiburg-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fußball-Bundesliga - Hoffenheim schlägt München, Mainz unterliegt Freiburg</span></a></li><li><a href="https://www.deutschlandfunk.de/bayern-muss-im-viertelfinale-nach-augsburg-kiel-empfaengt-stuttgart-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">DFB-Pokal - Bayern muss im Viertelfinale nach Augsburg - Kiel empfängt Stuttgart</span></a></li><li><a href="https://www.zeit.de/news/2026-12/13/1-3-bei-hoffenheim-bayern-kassiert-erste-saisonniederlage" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Fußball-Bundesliga: «Nicht gut genug»: Bayern kassiert erste Saisonniederlage</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-spieltag-13-26-27-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">FC Bayern verliert in Hoffenheim</span></a></li><li><a href="https://www.zeit.de/sport/2026-12/mainz-05-sc-freiburg-bundesliga-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Bundesliga, 13. Spieltag – Sonntag : München verliert in Hoffenheim – Freiburg gewinnt in Mainz</span></a></li><li><a href="https://www.spiegel.de/sport/fussball/bundesliga-fc-bayern-muenchen-kassiert-gegen-die-tsg-hoffenheim-erste-saisonniederlage-a-a3b255cf-6102-4e8b-9f3a-2cd1615322a4#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Bundesliga: FC Bayern München kassiert gegen die TSG Hoffenheim erste Saisonniederlage</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/bundesliga/fc-bayern-verliert-1-3-bei-der-tsg-hoffenheim-in-der-bundesliga-201720352.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">1:3 in Sinsheim: Der FC Bayern steckt tief im Tief</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/bundesliga/sc-freiburg-gewinnt-4-1-beim-fsv-mainz-05-in-der-fussball-bundesliga-201720348.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">4:1 in Mainz: Freiburg im Stil einer Spitzenmannschaft</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/fc-bayern-muss-im-dfb-pokal-viertelfinale-zum-fc-augsburg-201772350.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">DFB-Pokal: FC Bayern muss nach Augsburg</span></a></li><li><a href="https://www.sportschau.de/fussball/dfbpokal/viertelfinale-im-dfb-pokal-wird-am-13-dezember-ausgelost,auslosung-viertelfinale-120.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bayern in Augsburg, Heimspiel für die Zweitligisten</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-dfb-pokal-frauen-viertelfinale-auslosung-fc-bayern-muenchen-vfl-wolfsburg-eintracht-frankfurt-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Bayern-Männer in Augsburg, Bayern-Frauen gegen Freiburg</span></a></li><li><a href="https://www.welt.de/sport/fussball/article6b1ec730d86eb1fbaaa19418/fc-bayern-muss-im-dfb-pokalviertelfinale-nach-augsburg.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">FC Bayern muss im Pokalviertelfinale nach Augsburg</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-bundesliga-heute-tabelle-und-liveticker-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Freiburg feiert klaren Sieg in Mainz</span></a></li><li><a href="https://www.sportschau.de/regional/swr/swr-abgezockter-sc-freiburg-siegt-im-suedwest-duell-beim-fsv-mainz-05-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Freiburg siegt im Südwest-Duell bei Mainz</span></a></li><li><a href="https://www.welt.de/sport/fussball/article6b1ea93e8324fcf23b743010/fc-bayern-verliert-in-hoffenheim-so-darf-man-sich-nicht-vorfuehren-lassen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„So darf man sich nicht vorführen lassen“ – Bayern verliert in Hoffenheim</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>Tausende protestieren nach Netanjahu-Aufruf gegen neue israelische Regierung</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:75%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700656.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Tausende protestieren nach Netanjahu-Aufruf gegen neue israelische Regierung</span></a></li><li><a href="https://www.deutschlandfunk.de/tausende-gegner-und-unterstuetzer-der-neuen-regierung-demonstrieren-in-tel-aviv-festnahmen-nach-auss-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Israel - Tausende Gegner und Unterstützer der neuen Regierung demonstrieren in Tel Aviv, Festnahmen nach Ausschreitungen</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b1ee82bd86eb1fbaaa19692/katastrophales-missmanagement-israels-neue-regierung-kuendigt-abkehr-von-netanjahus-aussenpolitik-an.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Israels neue Regierung kündigt Abkehr von Netanjahus Außenpolitik an</span></a></li><li><a href="https://taz.de/Gewalt-in-Israel/!6238106/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Gewalt in Israel: Proteste von der anderen Seite</span></a></li><li><a href="https://taz.de/Israels-neue-Regierung/!6237960/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Israels neue Regierung: Neuer Premier, neues Israel?</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Israels Regierung plant Untersuchung des 7. Oktobers</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/netanjahu-proteste-gegen-eisenkot-sind-erst-der-anfang-accg-201771172.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Gewalt gegen Polizei: Für Netanjahu sind die Proteste „erst der Anfang“</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/israel-tel-aviv-wahlen-eisenkot-netanjahu-proteste-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Israel: Ausschreitungen bei Protesten gegen neue Regierung</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>US-Schauspieler Lee Majors gestorben</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:75%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700668.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">US-Schauspieler Lee Majors gestorben</span></a></li><li><a href="https://www.deutschlandfunk.de/schauspieler-lee-majors-ist-tot-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">&quot;Ein Colt für alle Fälle&quot; - Schauspieler Lee Majors ist tot</span></a></li><li><a href="https://www.spiegel.de/kultur/tv/lee-majors-er-war-der-colt-fuer-alle-faelle-us-schauspieler-mit-87-jahren-gestorben-a-bb5050fa-9c28-46af-99a7-6cef89ef684f#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Lee Majors: Er war der Colt für alle Fälle – US-Schauspieler mit 87 Jahren gestorben</span></a></li><li><a href="https://www.zdfheute.de/panorama/prominente/lee-majors-schauspieler-tod-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">US-Schauspieler Lee Majors gestorben</span></a></li><li><a href="https://www.tagesschau.de/kultur/lee-majors-gestorben-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">&quot;Ein Colt für alle Fälle&quot;-Star Lee Majors ist tot</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/schauspieler-lee-majors-gestorben-201772046.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">„Ein Colt für alle Fälle“: Schauspieler Lee Majors gestorben</span></a></li><li><a href="https://www.welt.de/kultur/kino/article6b1eaab1f3313e1952ccaa54/tod-mit-87-jahren-ein-colt-fuer-alle-faelle-trauer-um-schauspieler-lee-majors.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Ein Colt für alle Fälle“ – Trauer um Schauspieler Lee Majors</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Handball-EM der Frauen 2026: Deutsche Handballerinnen schlagen Frankreich</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutsche-handballerinnen-schlagen-frankreich-a-d204bd30-7a6e-455f-9518-6385053ba3f0#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Handball-EM der Frauen 2026: Deutsche Handballerinnen schlagen Frankreich</span></a></li><li><a href="https://www.zeit.de/sport/2026-12/handball-em-frauen-deutschland-frankreich-markus-gaugisch" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Handball-EM der Frauen: Deutschlands Handballerinnen besiegen Olympiazweiten Frankreich</span></a></li><li><a href="https://www.faz.net/aktuell/sport/mehr-sport/deutsche-handball-frauen-bestehen-em-stresstest-gegen-frankreich-201772511.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Handball-EM: Deutsche Frauen bestehen Stresstest gegen Frankreich</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>Neuer Fahrplan der Deutschen Bahn</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700664.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Neuer Fahrplan der Deutschen Bahn</span></a></li><li><a href="https://www.deutschlandfunk.de/neuer-fahrplan-der-deutschen-bahn-das-aendert-sich-im-fern-und-regionalverkehr-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Zugreisen - Neuer Fahrplan der Deutschen Bahn: Das ändert sich im Fern- und Regionalverkehr</span></a></li><li><a href="https://taz.de/Neuer-Fahrplan-der-Deutschen-Bahn/!6238274/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Neuer Fahrplan der Deutschen Bahn: Mehr Sprinter-Linien zwischen Nord und Süd</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Krebszellen entdeckt – Lindsey Vonn erneut operiert</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:38%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/sport/wintersport/article6b1ed32ff3313e1952ccae12/lindsey-vonn-erneut-operiert-krebszellen-entdeckt.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Krebszellen entdeckt – Lindsey Vonn erneut operiert</span></a></li><li><a href="https://www.faz.net/aktuell/sport/wintersport/skistar-lindsey-vonn-wegen-hautkrebs-operiert-201772325.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Der nächste Eingriff: Lindsey Vonn wegen Hautkrebs operiert</span></a></li><li><a href="https://www.spiegel.de/sport/wintersport/lindsey-vonn-wegen-hautkrebs-am-augenlid-operiert-a-42967854-a796-474a-b66d-72bac7c8b4a8#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Lindsey Vonn wegen Hautkrebs am Augenlid operiert</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>Astronomie - Bis zu 80 Sternschnuppen pro Stunde: Geminiden erreichen heute Nacht ihren Höhepunkt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/bis-zu-80-sternschnuppen-pro-stunde-geminiden-erreichen-heute-nacht-ihren-hoehepunkt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Astronomie - Bis zu 80 Sternschnuppen pro Stunde: Geminiden erreichen heute Nacht ihren Höhepunkt</span></a></li><li><a href="https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Geminiden-Sternschnuppen erreichen ihren Höhepunkt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>In mehr als 40 Städten - Zehntausende bei bundesweiten Protesten gegen AfD-Regierung in Sachsen-Anhalt</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/zehntausende-bei-bundesweiten-protesten-gegen-afd-regierung-in-sachsen-anhalt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">In mehr als 40 Städten - Zehntausende bei bundesweiten Protesten gegen AfD-Regierung in Sachsen-Anhalt</span></a></li><li><a href="https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Suche nach SPD-Vorsitz - SPD-Arbeitnehmerflügel stellt sich hinter Kandidatur von Hubertus Heil</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/spd-arbeitnehmerfluegel-stellt-sich-hinter-kandidatur-von-hubertus-heil-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Suche nach SPD-Vorsitz - SPD-Arbeitnehmerflügel stellt sich hinter Kandidatur von Hubertus Heil</span></a></li><li><a href="https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Hubertus Heil: SPD-Arbeitnehmerflügel will Ex-Arbeitsminister als Parteivorsitzenden</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Bericht - Bund gibt bis zu fünf Milliarden Euro für klimafreundliche Industrie</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/bund-gibt-bis-zu-fuenf-milliarden-euro-fuer-klimafreundliche-industrie-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bericht - Bund gibt bis zu fünf Milliarden Euro für klimafreundliche Industrie</span></a></li><li><a href="https://www.welt.de/wirtschaft/article6b1e9720474072c725050ccb/klimaschutzvertraege-bund-will-klimafreundliche-industrie-mit-bis-zu-fuenf-milliarden-euro-foerdern.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Bund will klimafreundliche Industrie mit bis zu fünf Milliarden Euro fördern</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Nahost - Journalistenvereinigung FPA fordert ungehinderten Zugang zum Gazastreifen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/journalistenvereinigung-fpa-fordert-ungehinderten-zugang-zum-gazastreifen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nahost - Journalistenvereinigung FPA fordert ungehinderten Zugang zum Gazastreifen</span></a></li><li><a href="https://taz.de/Pressefreiheit-in-Nahost/!6238283/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Pressefreiheit in Nahost: Journalistenvereinigung fordert Zugang zum Gazastreifen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>DGB - Fahimi kündigt Widerstand gegen AfD-Politik in Sachsen-Anhalt an</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/fahimi-kuendigt-widerstand-gegen-afd-politik-in-sachsen-anhalt-an-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">DGB - Fahimi kündigt Widerstand gegen AfD-Politik in Sachsen-Anhalt an</span></a></li><li><a href="https://taz.de/Regierung-in-Magdeburg/!6238113/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Regierung in Magdeburg: DGB kündigt konkreten Widerstand gegen AfD-Politik an</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?</span></a></li><li><a href="https://www.zdfheute.de/video/lup-medien-polizei-afd-kurs-bedeutet-video-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Wird Sachsen-Anhalt zum politischen Labor für die AfD?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Nach Dopingsperre: Victoria Carl gewinnt Weltcup in Davos</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/sport/wintersport/langlaeuferin-victoria-carl-gewinnt-nach-dopingsperre-weltcup-in-davos-201772088.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Nach Dopingsperre: Victoria Carl gewinnt Weltcup in Davos</span></a></li><li><a href="https://www.sportschau.de/wintersport/langlauf/carl-kroent-langlauf-comeback-in-davos-dann-fliessen-die-traenen,langlauf-carl-112.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Langlauf: Victoria Carl krönt Comeback in Davos</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>Reese trifft nach zehn Sekunden – Wolfsburg springt auf Platz drei</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/sport/fussball/2-bundesliga/article6b1ea9d9474072c725050e31/2-liga-reese-trifft-nach-zehn-sekunden-wolfsburg-springt-auf-platz-drei.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Reese trifft nach zehn Sekunden – Wolfsburg springt auf Platz drei</span></a></li><li><a href="https://www.faz.net/aktuell/sport/fussball/bundesliga/fabien-reese-trifft-fuer-vfl-wolfsburg-in-fuerth-nach-zehn-sekunden-201712176.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Zweite Bundesliga: Reese trifft nach zehn Sekunden – Wolfsburg auf Platz drei</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>„Tatort“ aus Dortmund: Männer am Rande des Wahnsinns</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/dortmund-tatort-kommissare-gehen-sich-an-den-kragen-accg-201765894.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">„Tatort“ aus Dortmund: Männer am Rande des Wahnsinns</span></a></li><li><a href="https://taz.de/Neuer-Dortmund-Tatort/!6234316/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Neuer Dortmund-„Tatort“: Männergehabe mit Spaß</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>Ilia Malinin: „Ich laufe jetzt für mich selbst“</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:25%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sueddeutsche.de/meinung/winterspiele-eislauf-grand-prix-sturz-spruenge-china-usa-ilia-malinin-li.3593997" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Ilia Malinin: „Ich laufe jetzt für mich selbst“</span></a></li><li><a href="https://www.zdfheute.de/panorama/pflegeeltern-leibliche-eltern-elternlos-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">&quot;Ich fühle mich elternlos&quot;</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html" target="_blank" rel="noopener">Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen</a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700672.html" target="_blank" rel="noopener">tagesschau 20:00 Uhr</a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700654.html" target="_blank" rel="noopener">Explosionsunglück in Serbien hinterlässt Trümmerfeld</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/deutschland/markus-soeder-friedrich-merz-union-cdu-csu-afd-reformen-koalition-100.html" target="_blank" rel="noopener">Söder: Dürfen nicht in &quot;innere Hysterie verfallen&quot;</a></li><li><a href="https://www.zdfheute.de/politik/ausland/kuba-usa-trump-moeglicher-angriff-100.html" target="_blank" rel="noopener">Will Trump noch dieses Jahr gegen Kuba vorgehen?</a></li><li><a href="https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-landesregierung-vereine-initiativen-zivilgesellschaft-100.html" target="_blank" rel="noopener">AfD-Regierung: Wie sich Vereine und Initiativen wappnen</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/neuer-aussenminister-lapid-kuendigt-kehrtwende-in-der-diplomatie-an-100.html" target="_blank" rel="noopener">Israel - Neuer Außenminister Lapid kündigt Kehrtwende in der Diplomatie an</a></li><li><a href="https://www.deutschlandfunk.de/grosse-evakuierungsaktion-in-bandenhochburg-100.html" target="_blank" rel="noopener">Haiti - Große Evakuierungsaktion in Bandenhochburg</a></li><li><a href="https://www.deutschlandfunk.de/spd-arbeitnehmerfluegel-stellt-sich-hinter-kandidatur-von-hubertus-heil-100.html" target="_blank" rel="noopener">Suche nach SPD-Vorsitz - SPD-Arbeitnehmerflügel stellt sich hinter Kandidatur von Hubertus Heil</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/netzwelt/web/chatgpt-claude-und-co-bin-ich-ein-schlechter-mensch-weil-ich-ki-chatbots-nutze-a-6074644f-a8fb-4416-9110-a794b090f2c7#ref=rss" target="_blank" rel="noopener">ChatGPT, Claude und Co.: Bin ich ein schlechter Mensch, weil ich KI-Chatbots nutze?</a></li><li><a href="https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss" target="_blank" rel="noopener">Hubertus Heil: SPD-Arbeitnehmerflügel will Ex-Arbeitsminister als Parteivorsitzenden</a></li><li><a href="https://www.spiegel.de/politik/deutschland/afd-proteste-jetzt-muessen-alle-auf-die-strasse-auch-die-cdu-a-e02000f5-b52c-4c71-be74-5783bc90c6c2#ref=rss" target="_blank" rel="noopener">AfD-Proteste: Jetzt müssen alle auf die Straße – auch die CDU</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/news/2026-12/13/wieder-kein-sieg-rb-leipzig-frauen-1-1-in-stuttgart" target="_blank" rel="noopener">Frauenfußball: Wieder kein Sieg: RB Leipzig-Frauen 1:1 in Stuttgart</a></li><li><a href="https://www.zeit.de/news/2026-12/13/explosion-in-indischer-kohlegrube-dutzende-vermisste" target="_blank" rel="noopener">Notfälle: Explosion in indischer Kohlegrube - Dutzende Vermisste</a></li><li><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosionen-serbien-sprengstofffabrik-baric-belgrad-aleksandar-cupic-gxe" target="_blank" rel="noopener">Explosionen in Serbien: Serbien erhöht Schutz für Militär- und Rüstungsanlagen</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/leben/anti-fashion-fast-fashion-grunge-punk-militaermode-interview-li.3566562" target="_blank" rel="noopener">Anti-Fashion: Kann man Rebellion bei H&amp;M kaufen, Frau Weis?</a></li><li><a href="https://www.sueddeutsche.de/leben/geschenke-weihnachten-familie-kinder-2026-li.3590236" target="_blank" rel="noopener">Haben &amp; Sein: Geschenke 2026: Darüber freut sich die ganze Familie</a></li><li><a href="https://www.sueddeutsche.de/sport/premier-league-manchester-city-mancity-finanzskandal-li.3595376" target="_blank" rel="noopener">3:3 zwischen ManCity und Chelsea: Die Party ist vorüber</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/ulrich-siegmund-wirbt-um-elon-musk-als-investor-fuer-sachsen-anhalt-201771646.html" target="_blank" rel="noopener">Sachsen-Anhalt: Kommt Elon Musk nach Magdeburg?</a></li><li><a href="https://www.faz.net/aktuell/finanzen/anleihe-etf-wie-anleger-jetzt-von-steigenden-zinsen-profitieren-accg-201761273.html" target="_blank" rel="noopener">Mehr Zinsen: Warum sich Anleihe-ETF nun für Sparer lohnen können</a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/schneller-schlau/rente-jetzt-schnappt-die-boomer-falle-zu-201752510.html" target="_blank" rel="noopener">F.A.Z.-Serie Schneller schlau: Jetzt schnappt die Boomer-Falle zu</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/politik/ausland/article6b1ee82bd86eb1fbaaa19692/katastrophales-missmanagement-israels-neue-regierung-kuendigt-abkehr-von-netanjahus-aussenpolitik-an.html" target="_blank" rel="noopener">Israels neue Regierung kündigt Abkehr von Netanjahus Außenpolitik an</a></li><li><a href="https://www.welt.de/politik/article6b1edc92d86eb1fbaaa195ce/ringen-um-spd-vorsitz-spd-arbeitnehmerfluegel-unterstuetzt-heil-und-schwesig-und-fordert-kurswechsel.html" target="_blank" rel="noopener">SPD-Arbeitnehmerflügel unterstützt Heil und Schwesig – und fordert Kurswechsel</a></li><li><a href="https://www.welt.de/sport/wintersport/article6b1ed32ff3313e1952ccae12/lindsey-vonn-erneut-operiert-krebszellen-entdeckt.html" target="_blank" rel="noopener">Krebszellen entdeckt – Lindsey Vonn erneut operiert</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Zwangsraeumung-in-Koeln/!6238091/" target="_blank" rel="noopener">Zwangsräumung in Köln: Großaufgebot für eine 91-Jährige</a></li><li><a href="https://taz.de/Linkspartei-nach-Sachsen-Anhalt/!6237950/" target="_blank" rel="noopener">Linkspartei nach Sachsen-Anhalt: „Die Antworten aus der Mitte reichen schon lange nicht mehr“</a></li><li><a href="https://taz.de/Gewalt-in-Israel/!6238106/" target="_blank" rel="noopener">Gewalt in Israel: Proteste von der anderen Seite</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.zeit.de/news/2026-12/13/wieder-kein-sieg-rb-leipzig-frauen-1-1-in-stuttgart" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Frauenfußball: Wieder kein Sieg: RB Leipzig-Frauen 1:1 in Stuttgart</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/ulrich-siegmund-wirbt-um-elon-musk-als-investor-fuer-sachsen-anhalt-201771646.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Sachsen-Anhalt: Kommt Elon Musk nach Magdeburg?</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/tuerkei-gewalt-gegen-frauen-missbrauch-opfer-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Missbrauch, Zwangsprostitution - jetzt kämpft sie für andere</span></a></li><li><a href="https://www.zeit.de/news/2026-12/13/explosion-in-indischer-kohlegrube-dutzende-vermisste" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Notfälle: Explosion in indischer Kohlegrube - Dutzende Vermisste</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700672.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">tagesschau 20:00 Uhr</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12422.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">tagesschau mit Gebärdensprache</span></a></li><li><a href="https://www.zeit.de/politik/ausland/2026-12/krise-republikaner-james-david-vance-alabama-rede" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Krise der Republikaner: Der neue JD Vance</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/ts-82518.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">tagesschau</span></a></li><li><a href="https://www.spiegel.de/netzwelt/web/chatgpt-claude-und-co-bin-ich-ein-schlechter-mensch-weil-ich-ki-chatbots-nutze-a-6074644f-a8fb-4416-9110-a794b090f2c7#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">ChatGPT, Claude und Co.: Bin ich ein schlechter Mensch, weil ich KI-Chatbots nutze?</span></a></li><li><a href="https://www.zdfheute.de/panorama/prominente/no-good-men-afghanistan-sexismus-shahrbanoo-sadat-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Sexismus und Patriarchat: &quot;Das ist nicht nur Afghanistan&quot;</span></a></li><li><a href="https://www.sueddeutsche.de/leben/anti-fashion-fast-fashion-grunge-punk-militaermode-interview-li.3566562" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Anti-Fashion: Kann man Rebellion bei H&amp;M kaufen, Frau Weis?</span></a></li><li><a href="https://www.zeit.de/news/2026-12/13/alba-berlin-erreicht-gegen-hagen-das-pokal-final-four" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Basketball: Alba Berlin erreicht gegen Hagen das Pokal-Final-Four</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/markus-soeder-friedrich-merz-union-cdu-csu-afd-reformen-koalition-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Söder: Dürfen nicht in &quot;innere Hysterie verfallen&quot;</span></a></li><li><a href="https://www.spiegel.de/wissenschaft/botschaften-im-bauch-a-28f0710f-080e-4e84-83f2-06552e766287#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Verdauung: Wie das Zusammenspiel von Leber, Magen, Darm, Bauchspeicheldrüse, Galle uns gesund hält</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700658.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">SPD-Politiker werben für Städtetagspräsident Jung als Co-Parteichef</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1700660.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Mit Putin als Video-Gast: Trump lädt zu G20-Gipfel</span></a></li><li><a href="https://www.deutschlandfunk.de/neuer-aussenminister-lapid-kuendigt-kehrtwende-in-der-diplomatie-an-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Israel - Neuer Außenminister Lapid kündigt Kehrtwende in der Diplomatie an</span></a></li><li><a href="https://www.deutschlandfunk.de/grosse-evakuierungsaktion-in-bandenhochburg-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Haiti - Große Evakuierungsaktion in Bandenhochburg</span></a></li><li><a href="https://www.deutschlandfunk.de/brantner-gruene-kritisiert-regierung-wegen-niedrigen-fuellstands-der-gasspeicher-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Energieversorgung - Brantner (Grüne) kritisiert Regierung wegen niedrigen Füllstands der Gasspeicher</span></a></li><li><a href="https://www.deutschlandfunk.de/g20-gipfel-in-trumps-golfclub-das-sind-die-gaeste-und-themen-in-miami-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">USA - G20-Gipfel in Trumps Golfclub: Das sind die Gäste und Themen in Miami</span></a></li><li><a href="https://www.deutschlandfunk.de/putin-nimmt-per-videokonferenz-am-g20-gipfel-teil-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">USA - Putin nimmt per Videokonferenz am G20-Gipfel teil</span></a></li><li><a href="https://www.deutschlandfunk.de/schnee-und-glaette-sorgen-fuer-unfaelle-und-ausfaelle-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Norddeutschland - Schnee und Glätte sorgen für Unfälle und Ausfälle</span></a></li><li><a href="https://www.deutschlandfunk.de/politologin-roemmele-demokratie-in-sachsen-anhalt-hat-schlagseite-hin-zu-autoritaeren-strukturen-bek-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Neue AfD-Landesregierung - Politologin Römmele: &quot;Demokratie in Sachsen-Anhalt hat Schlagseite hin zu autoritären Strukturen bekommen&quot;</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 13.12.2026 um 21:04 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
