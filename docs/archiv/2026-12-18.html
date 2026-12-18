@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 18.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Friday, 18. December 2026 &middot; 12:27 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">349 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren</h3>
+          <div class="zaehler">
+            <b>9</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren</span></a></li><li><a href="https://www.zeit.de/news/2026-12/18/schnieder-pruefung-eines-afd-verbots-bleibt-ergebnisoffen" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Bundesrat: Schnieder: Prüfung eines AfD-Verbots bleibt ergebnisoffen</span></a></li><li><a href="https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Entscheidungen im Bundesrat: Bundesrat stimmt Spritpreisdeckel und Energiegesetzen zu</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b2515ebc07b4235d0165b79/deutliche-mehrheit-bundesrat-stimmt-fuer-arbeitsgruppe-die-afd-verbot-pruefen-soll.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Bundesrat stimmt für Arbeitsgruppe, die AfD-Verbot prüfen soll</span></a></li><li><a href="https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens</span></a></li><li><a href="https://www.deutschlandfunk.de/spritpreisdeckel-soll-erstmals-am-6-januar-greifen-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundesrat - Spritpreisdeckel soll erstmals am 6. Januar greifen</span></a></li><li><a href="https://www.zeit.de/news/2026-12/18/bund-und-laender-steuern-auf-einigung-bei-spritpreisdeckel-zu" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Tankstellen: Spritpreisdeckel kommt - Bundesrat gibt grünes Licht</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-bundesrat-beschliesst-plan-zur-pruefung-eines-afd-verbots-faz-110093143.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Deutschland Liveblog: Bundesrat beschließt Plan zur Prüfung eines AfD-Verbots</span></a></li><li><a href="https://www.welt.de/politik/deutschland/article6b2515d86c464769a4e83e62/bundesrat-beschliesst-arbeitsgruppe-fuer-afd-pruefverfahren.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren</span></a></li><li><a href="https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-kommission-die-afd-verbot-pruefen-soll-a-87f1e547-f3d2-4961-abf1-e0048267dcbc#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Bundesrat stimmt für Kommission, die AfD-Verbot prüfen soll</span></a></li><li><a href="https://www.zeit.de/politik/deutschland/2026-12/bundesrat-beschliesst-pruefung-von-afd-verbotsverfahren" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">AfD-Verbotsantrag: Bundesrat beschließt Prüfung von AfD-Verbotsverfahren</span></a></li><li><a href="https://www.welt.de/politik/deutschland/article6b24fdd86ec86d15206c538e/tanken-bundesrat-gibt-gruenes-licht-fuer-spritpreisdeckel-zum-6-januar.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Bundesrat gibt grünes Licht für Spritpreisdeckel zum 6. Januar</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Spritpreisdeckel kommt: Was kann er bringen?</span></a></li><li><a href="https://taz.de/Entscheidung-im-Bundesrat/!6239688/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Entscheidung im Bundesrat: Grünes Licht für Spritpreisdeckel ab Januar</span></a></li><li><a href="https://www.sueddeutsche.de/politik/bundesregierung-liveblog-spritpreisdeckel-bundesrat-li.3587609" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Bundespolitik: Bundesrat stimmt über Prüfung eines AfD-Verbotsverfahrens ab</span></a></li><li><a href="https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Spritpreise: Bundesrat beschließt Spritpreisdeckel ab Januar</span></a></li><li><a href="https://www.tagesschau.de/video/video-1703380.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundesrat beschäftigt sich mit Antrag auf Prüfung von AfD-Verbotsverfahren durch Arbeitsgruppe</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Krieg in der Ukraine: Verkehr auf Krim-Brücke nach Angriffen komplett eingestellt</h3>
+          <div class="zaehler">
+            <b>6</b>
+            <div class="balken"><i style="width:67%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-krim-bruecke-verkehr-gesperrt-angriffe-li.3597521" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Krieg in der Ukraine: Verkehr auf Krim-Brücke nach Angriffen komplett eingestellt</span></a></li><li><a href="https://www.deutschlandfunk.de/neuer-angriff-auf-krim-bruecke-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Ukraine-Krieg - Neuer Angriff auf Krim-Brücke</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Krim-Brücke: Ukraine greift offenbar erneut an</span></a></li><li><a href="https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6239661/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">+++ Nachrichten im Ukraine-Krieg +++: Ukraine greift erneut Krim-Brücke an</span></a></li><li><a href="https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-bruecke-a-6edd16ce-eee4-435d-b4d8-b83577ee8526#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Ukraine-Krieg: Verkehr auf Krimbrücke nach erneutem Angriff eingestellt</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>Eingriff in den Datenschutz: Bundestag beschließt Gesetz zur Speicherung von IP-Adressen</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:44%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Eingriff-in-den-Datenschutz/!6239693/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Eingriff in den Datenschutz: Bundestag beschließt Gesetz zur Speicherung von IP-Adressen</span></a></li><li><a href="https://www.deutschlandfunk.de/bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Internet - Bundestag beschließt Speicherpflicht für IP-Adressen</span></a></li><li><a href="https://www.deutschlandfunk.de/nagelstudios-baugewerbe-prostitution-bundestag-beschliesst-neue-massnahmen-gegen-menschenhandel-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Berlin - Nagelstudios, Baugewerbe, Prostitution: Bundestag beschließt neue Maßnahmen gegen Menschenhandel</span></a></li><li><a href="https://www.deutschlandfunk.de/investitionspflicht-fuer-streamingportale-beschlossen-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundestag - Investitionspflicht für Streamingportale beschlossen</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b24f359c696b5361dcb37a4/kriminalitaetsbekaempfung-gesetz-ist-dringend-notwendig-bundestag-stimmt-ueber-anlasslose-speicherung-von-ip-adressen-ab.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Gesetz ist dringend notwendig“ – Bundestag stimmt über anlasslose Speicherung von IP-Adressen ab</span></a></li><li><a href="https://www.tagesschau.de/video/video-1703360.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundestag beschließt Stärkung der Bundeswehr-Reserve</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundestag beschließt Investitionspflicht für Streamingdienste</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:44%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?</span></a></li><li><a href="https://www.faz.net/video/kongress-ueberstimmt-trump-201787965.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Zweidrittelmehrheit Erreicht: US-Kongress überstimmt Trumps Veto zu Epstein-Akten deutlich</span></a></li><li><a href="https://taz.de/Kongress-ueberstimmt-Trump-Veto/!6239644/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Kongress überstimmt Trump-Veto: Epstein-Gesetz kann in Kraft treten</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Auch US-Senat überstimmt Trumps Epstein-Veto</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>DFB-Bundestag: Meister steigen auf: DFB beschließt Regionalliga-Reform</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:44%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/news/2026-12/18/kompassmodell-kommt-dfb-beschliesst-regionalliga-reform" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">DFB-Bundestag: Meister steigen auf: DFB beschließt Regionalliga-Reform</span></a></li><li><a href="https://www.deutschlandfunk.de/dfb-beschliesst-reform-der-fussball-regionalligen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sport - DFB beschließt Reform der Fußball-Regionalligen</span></a></li><li><a href="https://www.zdfheute.de/sport/fussball-regionalligareform-kompassmodell-dfb-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">DFB beschließt Regionalliga-Reform</span></a></li><li><a href="https://www.sportschau.de/fussball/kompassmodell-einziger-antrag-beim-dfb-bundestag,regionalliga-reform-kompassmodell-zugestimmt-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">DFB beschließt Regionalliga-Reform - Kompassmodell kommt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>Flüchtlinge - Mindestens 14 Tote bei Bootsunglück vor Lampedusa</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:33%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/mindestens-14-tote-bei-bootsunglueck-vor-lampedusa-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Flüchtlinge - Mindestens 14 Tote bei Bootsunglück vor Lampedusa</span></a></li><li><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/lampedusa-fluechtlinge-schiffbruch-mittelmeer-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Lampedusa: Mindestens 14 Tote bei Bootsunglück vor Lampedusa</span></a></li><li><a href="https://www.faz.net/video/mindestens-acht-tote-bei-russischen-angriffen-201785080.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Ukrainekrieg: Mindestens acht Tote bei russischen Angriffen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Ex-Kanzler Schröder lässt Aufsichtsratsamt in Russland ruhen</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:33%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/politik/article6b2509b66c464769a4e83b6c/wegen-eu-sanktionen-ex-kanzler-schroeder-laesst-aufsichtsratsamt-in-russland-ruhen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Ex-Kanzler Schröder lässt Aufsichtsratsamt in Russland ruhen</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-schroeder-verlaesst-aufsichtsrat-in-russland-wegen-sanktionen-faz-110683325.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Liveblog Ukrainekrieg: Gerhard Schröder verlässt Aufsichtsrat in Russland wegen Sanktionen</span></a></li><li><a href="https://www.spiegel.de/politik/deutschland/russland-gerhard-schroeder-legt-amt-als-aufsichtsrat-beim-russischen-ableger-der-deutschen-supermarktkette-globus-nieder-a-ba45af19-5c23-4b63-82db-d74eeff99801#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Russland: Gerhard Schröder legt Amt als Aufsichtsrat beim russischen Ableger der deutschen Supermarktkette Globus nieder</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>Donald Trump: Wie fit ist der US-Präsident wirklich?</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:33%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/ausland/donald-trump-die-usa-spekulieren-ueber-seinen-geisteszustand-a-7d7dd463-e097-4269-9382-e1202120c0d9#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Donald Trump: Wie fit ist der US-Präsident wirklich?</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert</span></a></li><li><a href="https://www.sueddeutsche.de/politik/usa-trump-kongress-niederlage-epstein-files-republikaner-li.3597751" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Epstein-Akten: Sogar die eigenen Leute fertigen Donald Trump ab</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Israel und Deutschland besiegeln Milliarden-Rüstungsdeal</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:33%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Israel und Deutschland besiegeln Milliarden-Rüstungsdeal</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen</span></a></li><li><a href="https://taz.de/Deutsch-israelische-Waffengeschaefte/!6239619/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Deutsch-israelische Waffengeschäfte: Historischer Milliarden-Rüstungsdeal mit Israel</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Bundesrat: Siegmund im Bundesrat: «Kommen Sie zur Vernunft»</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/news/2026-12/18/siegmund-im-bundesrat-kommen-sie-zur-vernunft" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Bundesrat: Siegmund im Bundesrat: «Kommen Sie zur Vernunft»</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b250fe1c07b4235d0165a20/ulrich-siegmund-kommen-sie-zur-vernunft-lassen-sie-uns-wieder-ueber-inhalte-und-argumente-sprechen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Kommen Sie zur Vernunft, lassen Sie uns wieder über Inhalte und Argumente sprechen“</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b24ebac6c464769a4e83709/laender-antrag-zur-afd-wir-verteidigen-heute-als-land-sachsen-anhalt-die-demokratie-im-bundesrat-sagt-siegmund.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Wir verteidigen heute als Land Sachsen-Anhalt die Demokratie im Bundesrat“, sagt Siegmund</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1703278.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">EU verhängt Rekordstrafe gegen TikTok</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Befragung im Bankenausschuss - US-Handelsminister Lutnick verteidigt sich gegen Vorwürfe im Fall von Nvidia-Chef Huang</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/us-handelsminister-lutnick-verteidigt-sich-gegen-vorwuerfe-im-fall-von-nvidia-chef-huang-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Befragung im Bankenausschuss - US-Handelsminister Lutnick verteidigt sich gegen Vorwürfe im Fall von Nvidia-Chef Huang</span></a></li><li><a href="https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Tote und Verletzte - EU will 60 Millionen Euro als Nothilfe nach Explosion in serbischer Fabrik bereitstellen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/eu-will-60-millionen-euro-als-nothilfe-nach-explosion-in-serbischer-fabrik-bereitstellen-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Tote und Verletzte - EU will 60 Millionen Euro als Nothilfe nach Explosion in serbischer Fabrik bereitstellen</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Peru: Tote und Verletzte durch Erdrutsch</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Finanzen - EZB hebt Leitzins auf 2,75 Prozent an</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/ezb-hebt-leitzins-auf-2-75-prozent-an-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Finanzen - EZB hebt Leitzins auf 2,75 Prozent an</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>AfD und BSW - Nach Vorbild Sachsen-Anhalts: Brandenburg berät über Kündigung der Rundfunkstaatsverträge</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/nach-vorbild-sachsen-anhalts-brandenburg-beraet-ueber-kuendigung-der-rundfunkstaatsvertraege-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">AfD und BSW - Nach Vorbild Sachsen-Anhalts: Brandenburg berät über Kündigung der Rundfunkstaatsverträge</span></a></li><li><a href="https://www.zdfheute.de/video/afd-sachsen-anhalt-siegmund-regierung-drotschmann-xplained-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Die AfD an der Macht: Wie es in Sachsen-Anhalt weitergeht</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>SPD - Schwesig und Heil präsentieren sich in Berlin</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/schwesig-und-heil-praesentieren-sich-in-berlin-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">SPD - Schwesig und Heil präsentieren sich in Berlin</span></a></li><li><a href="https://www.sueddeutsche.de/politik/sz-podcast-spd-manuela-schwesig-hubertus-heil-doppelspitze-li.3597719" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Podcast: „Auf den Punkt“: Schwesig + Heil = Aufbruch: Geht die Rechnung der SPD auf?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>Jerusalem - Erneut Zusammenstöße zwischen Regierungsgegnern und Polizei in Israel</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/erneut-zusammenstoesse-zwischen-regierungsgegnern-und-polizei-in-israel-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Jerusalem - Erneut Zusammenstöße zwischen Regierungsgegnern und Polizei in Israel</span></a></li><li><a href="https://taz.de/Proteste-in-Israel/!6239654/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Proteste in Israel: Zusammenstöße zwischen Regierungsgegnern und Polizei</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>TSG Hoffenheim: Dietmar Hopp gibt alle Anteile zurück und zahlt noch 70 Millionen Euro</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/sport/fussball/tsg-hoffenheim-dietmar-hopp-gibt-alle-anteile-zurueck-und-zahlt-noch-70-millionen-euro-a-f70c40d6-1483-4723-8fe7-21500726da1c#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">TSG Hoffenheim: Dietmar Hopp gibt alle Anteile zurück und zahlt noch 70 Millionen Euro</span></a></li><li><a href="https://www.welt.de/sport/fussball/bundesliga/1899-hoffenheim/article6b24e05a6c464769a4e83627/hoffenheim-zeitenwende-dietmar-hopp-gibt-alle-anteile-zurueck.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Zeitenwende in Hoffenheim – Hopp gibt alle Anteile zurück</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Bundespräsidentenwahl 2027: Linke nominiert Başay-Yıldız</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Bundespraesidentenwahl-2027/!6239643/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Bundespräsidentenwahl 2027: Linke nominiert Başay-Yıldız</span></a></li><li><a href="https://www.tagesschau.de/video/video-1703394.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Linke nominiert Seda Başay-Yıldız als Kandidatin für Bundespräsidentenamt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">20</span>
+          <h3>TV-KRITIK: MAYBRIT ILLNER: Schwesig überrascht mit einem Ja zur Kapitalrente</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/manuela-schwesig-bei-maybrit-illner-sanfte-toene-als-designierte-neue-spd-vorsitzende-accg-201787116.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">TV-KRITIK: MAYBRIT ILLNER: Schwesig überrascht mit einem Ja zur Kapitalrente</span></a></li><li><a href="https://www.sueddeutsche.de/medien/spp-kanzler-koalition-rente-wahlkampf-regierung-stillstand-li.3597300" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Talkshow „Maybrit Illner“: Schwesig stichelt, Warken rollt mit den Augen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">21</span>
+          <h3>Wehrübungen für Reservisten werden verpflichtend</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zdfheute.de/politik/deutschland/reserve-bundeswehr-gesetz-uebungen-verstaerkung-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Wehrübungen für Reservisten werden verpflichtend</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">22</span>
+          <h3>Conference League: Freiburg ohne Umweg im Achtelfinale</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/sport/fussball/sc-freiburg-gewinnt-in-conference-league-gegen-fk-kauno-zalgiris-201305725.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Conference League: Freiburg ohne Umweg im Achtelfinale</span></a></li><li><a href="https://www.sportschau.de/regional/swr/swr-sc-freiburg-qualifiziert-sich-direkt-fuers-achtelfinale-der-conference-league-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Conference League: Freiburg schlägt Kauno Zalgiris nach Torwart-Schock</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">23</span>
+          <h3>Strafe für Tiktok: Änderungen nur scheibchenweise</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:22%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Strafe-fuer-Tiktok/!6239360/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Strafe für Tiktok: Änderungen nur scheibchenweise</span></a></li><li><a href="https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">TikTok soll laut EU-Kommission 1,9 Milliarden Euro Strafe zahlen</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html" target="_blank" rel="noopener">Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?</a></li><li><a href="https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html" target="_blank" rel="noopener">US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert</a></li><li><a href="https://www.tagesschau.de/video/video-1703380.html" target="_blank" rel="noopener">Bundesrat beschäftigt sich mit Antrag auf Prüfung von AfD-Verbotsverfahren durch Arbeitsgruppe</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html" target="_blank" rel="noopener">Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren</a></li><li><a href="https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html" target="_blank" rel="noopener">Umgang mit AfD: Warum der Ländervorstoß umstritten ist</a></li><li><a href="https://www.zdfheute.de/politik/ausland/lanz-gathmann-varwick-major-ronzheimer-putin-ukraine-krieg-russland-100.html" target="_blank" rel="noopener">Reporter: Putin reicht es, die Ukraine zu zerstören</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html" target="_blank" rel="noopener">Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens</a></li><li><a href="https://www.deutschlandfunk.de/linke-will-anwaeltin-basay-yildiz-als-bundespraesidentin-102.html" target="_blank" rel="noopener">Parteien - Linke will Anwältin Basay-Yildiz als Bundespräsidentin</a></li><li><a href="https://www.deutschlandfunk.de/pistorius-afd-aussagen-zu-juedischem-leben-sind-luege-und-heuchelei-100.html" target="_blank" rel="noopener">Berlin - Pistorius: AfD-Aussagen zu jüdischem Leben sind Lüge und Heuchelei</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-kommission-die-afd-verbot-pruefen-soll-a-87f1e547-f3d2-4961-abf1-e0048267dcbc#ref=rss" target="_blank" rel="noopener">Bundesrat stimmt für Kommission, die AfD-Verbot prüfen soll</a></li><li><a href="https://www.spiegel.de/wirtschaft/service/rente-clemens-fuest-kritisiert-friedrich-merz-und-spd-fuer-kurs-in-der-alterssicherung-a-cf24ebc7-a95d-48d3-8dec-60882c499734#ref=rss" target="_blank" rel="noopener">Rente: Clemens Fuest kritisiert Friedrich Merz und SPD für Kurs in der Alterssicherung</a></li><li><a href="https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966#ref=rss" target="_blank" rel="noopener">Spritpreise: Bundesrat beschließt Spritpreisdeckel ab Januar</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/news/2026-12/18/oezdemir-will-teilverbot-gegen-voelkische-afd-verbaende" target="_blank" rel="noopener">Bundesrat: Özdemir will Teilverbot gegen «völkische» AfD-Verbände</a></li><li><a href="https://www.zeit.de/news/2026-12/18/mehrere-festnahmen-nach-einbruechen-in-handwerkerfahrzeuge" target="_blank" rel="noopener">Kriminalität: Mehrere Festnahmen nach Einbrüchen in Handwerkerfahrzeuge</a></li><li><a href="https://www.zeit.de/news/2026-12/18/bvb-will-tabellenfuehrung-in-leipzig-festigen" target="_blank" rel="noopener">Fußball-Bundesliga: BVB will Tabellenführung in Leipzig festigen</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-krim-bruecke-verkehr-gesperrt-angriffe-li.3597521" target="_blank" rel="noopener">Krieg in der Ukraine: Verkehr auf Krim-Brücke nach Angriffen komplett eingestellt</a></li><li><a href="https://www.sueddeutsche.de/bayern/bayern-afd-hausverbot-gruft-franz-josef-strauss-li.3598264" target="_blank" rel="noopener">Nach erneuten Provokationen: AfD-Politiker bekommt Hausverbot in der Gruft von Franz Josef Strauß</a></li><li><a href="https://www.sueddeutsche.de/sport/darts-wm-2027-martin-schindler-chancen-li.3596723" target="_blank" rel="noopener">Martin Schindler bei der Darts-WM: Der erste deutsche Titelkandidat</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-bundesrat-beschliesst-plan-zur-pruefung-eines-afd-verbots-faz-110093143.html" target="_blank" rel="noopener">Deutschland Liveblog: Bundesrat beschließt Plan zur Prüfung eines AfD-Verbots</a></li><li><a href="https://www.faz.net/premium/einspruch/exklusiv/pruefung-eines-afd-verbots-niemand-wird-durch-ein-verbot-zum-demokraten-201786705.html" target="_blank" rel="noopener">Einspruch Exklusiv: Niemand wird durch ein Verbot zum Demokraten</a></li><li><a href="https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/warum-alles-fuer-ein-afd-verbot-spricht-201781635.html" target="_blank" rel="noopener">Debatte um Verbotsverfahren: Alles spricht für ein AfD-Verbot</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/politik/deutschland/video6b2515ebc07b4235d0165b79/deutliche-mehrheit-bundesrat-stimmt-fuer-arbeitsgruppe-die-afd-verbot-pruefen-soll.html" target="_blank" rel="noopener">Bundesrat stimmt für Arbeitsgruppe, die AfD-Verbot prüfen soll</a></li><li><a href="https://www.welt.de/politik/deutschland/article6b2515d86c464769a4e83e62/bundesrat-beschliesst-arbeitsgruppe-fuer-afd-pruefverfahren.html" target="_blank" rel="noopener">Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren</a></li><li><a href="https://www.welt.de/politik/deutschland/video6b250e6ac07b4235d01659e5/cem-oezdemir-radikale-entzaubern-zu-wollen-geht-fast-immer-schief-denn-sie-spielen-nicht-mit-offenen-karten.html" target="_blank" rel="noopener">„Radikale entzaubern zu wollen, geht fast immer schief. Denn sie spielen nicht mit offenen Karten“</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Reform-des-Polizeigesetzes/!6239663/" target="_blank" rel="noopener">Reform des Polizeigesetzes: Asylrecht unter Druck</a></li><li><a href="https://taz.de/Eingriff-in-den-Datenschutz/!6239693/" target="_blank" rel="noopener">Eingriff in den Datenschutz: Bundestag beschließt Gesetz zur Speicherung von IP-Adressen</a></li><li><a href="https://taz.de/Proteste-gegen-Siegmund-Wahl/!6238971/" target="_blank" rel="noopener">Proteste gegen Siegmund-Wahl: Schmerzgriffe gegen Abgeordneten</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.zeit.de/news/2026-12/18/oezdemir-will-teilverbot-gegen-voelkische-afd-verbaende" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Bundesrat: Özdemir will Teilverbot gegen «völkische» AfD-Verbände</span></a></li><li><a href="https://www.zeit.de/news/2026-12/18/mehrere-festnahmen-nach-einbruechen-in-handwerkerfahrzeuge" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Kriminalität: Mehrere Festnahmen nach Einbrüchen in Handwerkerfahrzeuge</span></a></li><li><a href="https://taz.de/Reform-des-Polizeigesetzes/!6239663/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Reform des Polizeigesetzes: Asylrecht unter Druck</span></a></li><li><a href="https://www.tagesschau.de/video/video-1703518.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Internetanbieter müssen künftig IP-Adressen ihrer Kunden für drei Monate speichern</span></a></li><li><a href="https://www.zeit.de/news/2026-12/18/bvb-will-tabellenfuehrung-in-leipzig-festigen" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Fußball-Bundesliga: BVB will Tabellenführung in Leipzig festigen</span></a></li><li><a href="https://www.spiegel.de/sport/wintersport/lindsey-vonn-schwerer-olympia-sturz-und-hautkrebs-comeback-plaene-bleiben-a-5e3eb36c-2446-4088-b208-2094fda003ec#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Lindsey Vonn: Schwerer Olympia-Sturz und Hautkrebs – Comeback-Pläne bleiben</span></a></li><li><a href="https://www.zeit.de/news/2026-12/18/spielzeug-importe-kommen-vor-allem-aus-china" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Spielwarenbranche: Spielzeug-Importe kommen vor allem aus China</span></a></li><li><a href="https://www.deutschlandfunk.de/linke-will-anwaeltin-basay-yildiz-als-bundespraesidentin-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Parteien - Linke will Anwältin Basay-Yildiz als Bundespräsidentin</span></a></li><li><a href="https://www.deutschlandfunk.de/pistorius-afd-aussagen-zu-juedischem-leben-sind-luege-und-heuchelei-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Berlin - Pistorius: AfD-Aussagen zu jüdischem Leben sind Lüge und Heuchelei</span></a></li><li><a href="https://www.deutschlandfunk.de/reiche-cdu-buerger-haben-sich-laengst-auf-energiesparen-eingerichtet-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Kein Sparappell beim Heizen - Reiche (CDU): Bürger haben sich längst auf Energiesparen eingerichtet</span></a></li><li><a href="https://www.deutschlandfunk.de/japan-treibt-groesste-militaerische-aufruestung-seit-zweitem-weltkrieg-voran-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Verteidigungspolitik - Japan treibt größte militärische Aufrüstung seit Zweitem Weltkrieg voran</span></a></li><li><a href="https://www.deutschlandfunk.de/abschaffung-des-house-of-lords-politologe-haelt-erneuerung-fuer-notwendig-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Großbritannien - Abschaffung des &quot;House of Lords&quot;: Politologe hält Erneuerung für notwendig</span></a></li><li><a href="https://www.deutschlandfunk.de/rekordeinnahmen-fuer-das-mittelamerikanische-land-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Panamakanal - Rekordeinnahmen für das mittelamerikanische Land</span></a></li><li><a href="https://www.deutschlandfunk.de/schwere-vorwuerfe-gegen-britischen-bergbaukonzern-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Chile - Schwere Vorwürfe gegen britischen Bergbaukonzern</span></a></li><li><a href="https://www.deutschlandfunk.de/acht-aussenminister-beraten-ueber-sichere-handelsschifffahrt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Berlin - Acht Außenminister beraten über sichere Handelsschifffahrt</span></a></li><li><a href="https://www.deutschlandfunk.de/cdu-politiker-sassenrath-erwartet-bessere-planbarkeit-bei-autobahnbau-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundestagsbeschluss - CDU-Politiker Sassenrath erwartet bessere Planbarkeit bei Autobahnbau</span></a></li><li><a href="https://www.deutschlandfunk.de/zahl-der-wohnungsbau-genehmigungen-steigt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wirtschaft - Zahl der Wohnungsbau-Genehmigungen steigt</span></a></li><li><a href="https://www.deutschlandfunk.de/nach-scheidung-nachtraeglicher-ausgleich-bei-renten-moeglich-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundestag - Nach Scheidung nachträglicher Ausgleich bei Renten möglich</span></a></li><li><a href="https://www.deutschlandfunk.de/bericht-regierung-will-grundsicherung-fuer-per-haftbefehl-gesuchte-stoppen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Koalition - Bericht: Regierung will Grundsicherung für per Haftbefehl Gesuchte stoppen</span></a></li><li><a href="https://www.deutschlandfunk.de/designierte-spd-parteichefin-schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Reformpolitik - Designierte SPD-Parteichefin Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren</span></a></li><li><a href="https://www.deutschlandfunk.de/bundestag-stimmt-fuer-reservestaerkung-und-aenderung-beim-allgemeinen-gleichstellungsgesetz-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Berlin - Bundestag stimmt für Reservestärkung und Änderung beim Allgemeinen Gleichstellungsgesetz</span></a></li><li><a href="https://www.deutschlandfunk.de/israel-schussfehler-fuehrte-zu-tod-von-uno-blauhelmen-in-syrien-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Nahost - Israel: Schussfehler führte zu Tod von UNO-Blauhelmen in Syrien</span></a></li><li><a href="https://www.deutschlandfunk.de/sexualverbrechen-an-kindern-koennen-in-frankreich-nicht-mehr-verjaehren-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Strafverschärfung - Sexualverbrechen an Kindern können in Frankreich nicht mehr verjähren</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 18.12.2026 um 12:27 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
