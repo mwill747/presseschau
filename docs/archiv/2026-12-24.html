@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 24.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Thursday, 24. December 2026 &middot; 13:37 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">338 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von Bruch</h3>
+          <div class="zaehler">
+            <b>7</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/zweitaegige-waffenruhe-ueber-weihnachten-in-kraft-getreten-russland-spricht-bereits-von-bruch-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von Bruch</span></a></li><li><a href="https://www.zeit.de/video/2026-12/waffenruhe-weihnachten-russland-ukraine-feuerpause" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Ukrainekrieg: Tote vor 48-stündiger Waffenruhe zwischen Russland und der Ukraine</span></a></li><li><a href="https://www.welt.de/politik/article6b2cf4465a25007e0a36a30f/trotz-weihnachts-waffenstillstand-russland-meldet-mehr-als-300-verstoesse-gegen-waffenruhe.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Russland meldet mehr als 300 Verstöße gegen Waffenruhe</span></a></li><li><a href="https://www.tagesschau.de/video/video-1706516.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">&quot;Wort Waffenruhe zynisch&quot;, Mariia Fedorova, ARD Kiew, zur Feuerpause zwischen Russland und Ukraine</span></a></li><li><a href="https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-waffenruhe-li.3597521" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Krieg in der Ukraine: Weihnachtliche Waffenruhe in Kraft</span></a></li><li><a href="https://taz.de/Krieg-in-der-Ukraine/!6240875/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Krieg in der Ukraine: Vorweihnachtliche „Grüße“ aus Moskau</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Außenhandel - USA und China verlängern Frist im Zollstreit</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:71%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/usa-und-china-verlaengern-frist-im-zollstreit-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Außenhandel - USA und China verlängern Frist im Zollstreit</span></a></li><li><a href="https://taz.de/Handelsstreit/!6240940/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Handelsstreit: USA pausieren Strafzölle gegen China um weitere sechs Monate</span></a></li><li><a href="https://www.zdfheute.de/wirtschaft/usa-trump-handelsstreit-pause-china-verlaengert-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">USA und China verlängern Pause im Zollstreit um sechs Monate</span></a></li><li><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-zoelle-pause-li.3593852" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">USA: USA und China verlängern Pause im Zollstreit um sechs Monate</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Außenhandel: USA und China verlängern Pause im Zollstreit</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:57%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement</span></a></li><li><a href="https://www.tagesschau.de/video/video-1706518.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">In seiner letzten Weihnachtsansprache würdigt Bundespräsident Steinmeier den Wert gesellschaftlichen Engagements</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">&quot;Gegenmittel zu Hass und Wut&quot; - Steinmeier ermutigt zur Dankbarkeit</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/steinmeiers-weihnachtsansprache-dankbarkeit-ist-mittel-gegen-hass-201803423.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Weihnachtsansprache: Steinmeier: Dankbarkeit ist das Gegenmittel zu Hass und Wut</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Weihnachtsansprache: Steinmeier wirbt für Dankbarkeit</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Konflikt mit Afghanistan - Mindestens 27 Tote nach mutmaßlichem Selbstmordattentat in Pakistan</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/mindestens-27-tote-nach-mutmasslichem-selbstmordattentat-in-pakistan-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Konflikt mit Afghanistan - Mindestens 27 Tote nach mutmaßlichem Selbstmordattentat in Pakistan</span></a></li><li><a href="https://www.deutschlandfunk.de/verschuettete-bergleute-in-bolivien-gerettet-mindestens-61-tote-nach-schlammlawine-in-peru-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">El Niño - Verschüttete Bergleute in Bolivien gerettet - Mindestens 61 Tote nach Schlammlawine in Peru</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Mehrere Tote durch Selbstmordanschlag in Pakistan</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/selbstmordanschlag-in-pakistan-mindestens-17-tote-bei-trauerfeier-accg-201804263.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Terroranschlag: Mindestens 17 Tote bei Selbstmordanschlag in Pakistan</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/ungluecke/schlammlawine-in-peru-61-tote-und-60-vermisste-nach-erdrutsch-in-den-anden-accg-201804117.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Nach starkem Regen: Schlammlawine in Peru – Zahl der Toten steigt auf 61</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/ungluecke/bolivien-bergleute-aus-ueberfluteter-goldmine-gerettet-accg-201803857.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Bolivien: Dutzende Bergleute aus überfluteter Goldmine gerettet</span></a></li><li><a href="https://www.faz.net/video/mindestens-23-tote-durch-erdrutsch-201802893.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">PERU: Mindestens 23 Tote durch Erdrutsch</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/digital/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden</span></a></li><li><a href="https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Urteil - Amsterdamer Gericht verbietet Verkauf von Meta-Kamerabrille in den Niederlanden</span></a></li><li><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Business-Ticker: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/ungluecke/schneestuerme-in-den-usa-tausende-fluege-zu-weihnachten-verspaetet-oder-gestrichen-accg-201804177.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">USA: Schneestürme durchkreuzen an Weihnachten Reisepläne von Millionen Menschen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Vereinte Nationen - Diplomatin Pollard als kommissarische UNO-Generalsekretärin bestätigt</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/diplomatin-pollard-als-kommissarische-uno-generalsekretaerin-bestaetigt-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Vereinte Nationen - Diplomatin Pollard als kommissarische UNO-Generalsekretärin bestätigt</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/catherine-pollard-kommissarische-un-generalsekretaerin-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">UN bestätigen Pollard als kommissarische Generalsekretärin</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>Weihnachten - Millionen Christen feiern weltweit Heiligabend</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/millionen-christen-feiern-weltweit-heiligabend-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Weihnachten - Millionen Christen feiern weltweit Heiligabend</span></a></li><li><a href="https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Warum Weihnachten kein Dickmacher sein muss</span></a></li><li><a href="https://www.zdfheute.de/wissen/weihnachten-fest-faq-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Warum wir Weihnachten feiern</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Darts-WM: Niko Springer und Max Hopp erreichen dritte Runde</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:43%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde-a-9034d6a6-accf-49aa-af7b-98b1abd3ae95#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Darts-WM: Niko Springer und Max Hopp erreichen dritte Runde</span></a></li><li><a href="https://www.faz.net/aktuell/sport/mehr-sport/darts-wm-springer-und-hopp-folgen-schindler-in-runde-drei-201803548.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Darts-WM: Springer und Hopp folgen Schindler in Runde drei</span></a></li><li><a href="https://www.zdfheute.de/sport/darts-wm-london-springer-hopp-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Springer und Hopp folgen Schindler in Runde drei</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder</span></a></li><li><a href="https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">AfD-Innenminister stoppt Waffenentzug für AfD-Mitglieder</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Fünf Tage nach Unfall - Bahnstrecke bei Potsdam nach ICE-Unfall wieder frei</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/bahnstrecke-bei-potsdam-nach-ice-unfall-wieder-frei-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Fünf Tage nach Unfall - Bahnstrecke bei Potsdam nach ICE-Unfall wieder frei</span></a></li><li><a href="https://www.tagesschau.de/inland/regional/brandenburg/rbb-reparaturen-an-der-strecke-nach-ice-unfall-am-bahnuebergang-in-golm-abgeschlossen-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bahnstrecke bei Potsdam nach ICE-Unfall wieder frei</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Chefin der Wirtschaftsweisen - Schnitzer für schärfere Pflegereform: &quot;Haus-Verkauf ist zumutbar&quot;</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/schnitzer-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Chefin der Wirtschaftsweisen - Schnitzer für schärfere Pflegereform: &quot;Haus-Verkauf ist zumutbar&quot;</span></a></li><li><a href="https://www.zeit.de/wirtschaft/2026-12/pflegefinanzierung-monika-schnitzer-eigenheim-pflegeheim-kosten-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Monika Schnitzer: Wirtschaftsweise hält Hausverkauf im Pflegefall für zumutbar</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Innenministerium - Polen begrüßt Lockerung deutscher Grenzkontrollen ab Januar</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/polen-begruesst-lockerung-deutscher-grenzkontrollen-ab-januar-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Innenministerium - Polen begrüßt Lockerung deutscher Grenzkontrollen ab Januar</span></a></li><li><a href="https://taz.de/Nach-Ankuendigung-des-Innenministeriums/!6240898/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Nach Ankündigung des Innenministeriums: Polen begrüßt Änderungen bei deutschen Grenzkontrollen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/news/2026-12/24/48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst</span></a></li><li><a href="https://www.welt.de/politik/article6b2cde8ea11b8fcd31847c86/zwei-wochen-waffenstillstand-selenskyj-will-waffenruhe-verlaengern-und-danach-besser-nicht-wieder-in-den-krieg-zurueckkehren.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Selenskyj will Waffenruhe verlängern – und danach „besser nicht wieder in den Krieg zurückkehren“</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Presseausweis: Frankreich: Festnahme nach Cyberangriff auf über 150.000 Konten von Journalisten</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/frankreich-cyberangriff-auf-journalisten-datenbank-accg-201804314.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Presseausweis: Frankreich: Festnahme nach Cyberangriff auf über 150.000 Konten von Journalisten</span></a></li><li><a href="https://www.zdfheute.de/panorama/frankreich-hack-datenbank-journalisten-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Frankreich: Festnahme nach Hack von Journalisten-Datenbank</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>Ehemaliger Notenbanker Dejan Soskic wird neuer Regierungschef in Serbien</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/tagesthemen/video-1706410.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Ehemaliger Notenbanker Dejan Soskic wird neuer Regierungschef in Serbien</span></a></li><li><a href="https://www.sueddeutsche.de/politik/serbien-dejan-soskic-regierungschef-studentenliste-parlamentswahl-li.3600553" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">EU-Beitrittskandidat Serbien: Dejan Šoškić soll Serbiens neuer Regierungschef werden</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>Zum Tod von Clint Eastwood: Ein zäher Antiheld</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:29%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://taz.de/Zum-Tod-von-Clint-Eastwood/!6240847/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Zum Tod von Clint Eastwood: Ein zäher Antiheld</span></a></li><li><a href="https://www.tagesschau.de/kultur/clint-eastwood-nachruf-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Zum Tod von Clint Eastwood - So unverwüstlich wie kein anderer</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html" target="_blank" rel="noopener">EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine</a></li><li><a href="https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html" target="_blank" rel="noopener">Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?</a></li><li><a href="https://www.tagesschau.de/video/video-1706518.html" target="_blank" rel="noopener">In seiner letzten Weihnachtsansprache würdigt Bundespräsident Steinmeier den Wert gesellschaftlichen Engagements</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/wirtschaft/geld-effektiver-altruismus-bankman-fried-mathematik-spenden-100.html" target="_blank" rel="noopener">Spenden mit System: Viel verdienen, um viel zu geben</a></li><li><a href="https://www.zdfheute.de/video/heute-nachrichten/album-2026-jahresrueckblick-100.html" target="_blank" rel="noopener">Das war 2026 - Bilder eines Jahres</a></li><li><a href="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html" target="_blank" rel="noopener">Selenskyj schlägt Ausweitung von Feuerpause vor</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/zweitaegige-waffenruhe-ueber-weihnachten-in-kraft-getreten-russland-spricht-bereits-von-bruch-100.html" target="_blank" rel="noopener">Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von Bruch</a></li><li><a href="https://www.deutschlandfunk.de/millionen-christen-feiern-weltweit-heiligabend-104.html" target="_blank" rel="noopener">Weihnachten - Millionen Christen feiern weltweit Heiligabend</a></li><li><a href="https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-100.html" target="_blank" rel="noopener">Urteil - Amsterdamer Gericht verbietet Verkauf von Meta-Kamerabrille in den Niederlanden</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss" target="_blank" rel="noopener">Rente: Beamte in die Rentenversicherung – hohe Hürden, Nutzen für spätere Generationen</a></li><li><a href="https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac#ref=rss" target="_blank" rel="noopener">»Breaking Bad«, »Fargo« und Co.: Das sind die besten Serien des 21. Jahrhunderts</a></li><li><a href="https://www.spiegel.de/wissenschaft/mensch/mutterschaft-die-macht-der-muetter-und-ihre-unterschaetzten-superkraefte-a-29994b2e-05ff-4349-be16-142ccd16040a#ref=rss" target="_blank" rel="noopener">Mutterschaft: Die Macht der Mütter und ihre unterschätzten Superkräfte</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/2026/55/polykrise-zeitenwende-moros-han-dynastie-wang-mang-varusschlacht" target="_blank" rel="noopener">Polykrisen in der Antike: Es gibt ein Leben nach dem Weltuntergang</a></li><li><a href="https://www.zeit.de/digital/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe" target="_blank" rel="noopener">Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden</a></li><li><a href="https://www.zeit.de/news/2026-12/24/feuerwehr-bringt-lagerhallenbrand-unter-kontrolle" target="_blank" rel="noopener">Brände: Feuerwehr bringt Lagerhallenbrand unter Kontrolle</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/medien/emily-in-paris-sechste-letzte-staffel-philosophie-kritik-li.3587467" target="_blank" rel="noopener">Streaming: Emily kommt, um zu zerstören</a></li><li><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-zoelle-pause-li.3593852" target="_blank" rel="noopener">USA: USA und China verlängern Pause im Zollstreit um sechs Monate</a></li><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-waffenruhe-li.3597521" target="_blank" rel="noopener">Krieg in der Ukraine: Weihnachtliche Waffenruhe in Kraft</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/russlands-wirtschaft-stagniert-putin-spart-nicht-am-krieg-accg-201795107.html" target="_blank" rel="noopener">Russische Stagnation: Putin spart, aber nicht am Krieg</a></li><li><a href="https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-spacex-gesteht-drosselung-des-ukrainischen-satelliteninternets-ein-faz-110683325.html" target="_blank" rel="noopener">Liveblog Ukrainekrieg: SpaceX gesteht Drosselung des ukrainischen Satelliteninternets ein</a></li><li><a href="https://www.faz.net/aktuell/politik/inland/kirchenmusik-sparplaene-bedrohen-ausbildung-von-musikern-accg-201778110.html" target="_blank" rel="noopener">Trotz Popularität: Die Kirche spart ausgerechnet an der Musik</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/politik/deutschland/article6b2ce8e9a11b8fcd31847d4c/nrw-innenminister-diejenigen-die-von-cdu-pur-geplaudert-haben-sind-die-ersten-die-das-maul-aufreissen-ruegt-reul.html" target="_blank" rel="noopener">„Diejenigen, die von ‚CDU pur‘ geplaudert haben, sind die ersten, die das Maul aufreißen“, rügt Reul</a></li><li><a href="https://www.welt.de/politik/deutschland/video6b2d04c45a25007e0a36a411/krise-der-cdu-man-muss-ausloten-ob-es-bei-der-vision-fuer-deutschland-schnittstellen-mit-der-afd-gibt.html" target="_blank" rel="noopener">„Man muss ausloten, ob es bei der Vision für Deutschland Schnittstellen mit der AfD gibt“</a></li><li><a href="https://www.welt.de/politik/article6b2d0a4415b26432e505775e/berlin-brandenburger-landesbischof-es-regiert-eine-partei-die-an-vielen-stellen-unsere-liberale-demokratie-angreift-mahnt-staeblein.html" target="_blank" rel="noopener">„Es regiert eine Partei, die an vielen Stellen unsere liberale Demokratie angreift“, mahnt Stäblein</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Kinder-in-Kriegs--und-Krisengebieten/!6235369/" target="_blank" rel="noopener">Kinder in Kriegs- und Krisengebieten: Trotz allem</a></li><li><a href="https://taz.de/Vierjaehrige-im-Grenzverfahren/!6240941/" target="_blank" rel="noopener">Vierjährige im Grenzverfahren: UN zwingt Deutschland zur Einhaltung der Kinderrechte</a></li><li><a href="https://taz.de/Tourismus-in-Nahost/!6239335/" target="_blank" rel="noopener">Tourismus in Nahost: „Wir brauchen die Mitarbeiter aus dem Westjordanland“</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.faz.net/aktuell/wissen/erde-klima/wann-bricht-ein-supervulkan-aus-seismische-wellen-liefern-neue-antworten-accg-201778429.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Schlafende Supervulkane: Wann explodiert ein Feuerberg?</span></a></li><li><a href="https://www.zeit.de/2026/55/polykrise-zeitenwende-moros-han-dynastie-wang-mang-varusschlacht" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Polykrisen in der Antike: Es gibt ein Leben nach dem Weltuntergang</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/menschen/prinz-andrew-wird-belaestigt-und-bedroht-angreifer-schuldig-gesprochen-accg-201801428.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Bei Hofe: Andrew wird belästigt und muss vor Gericht aussagen</span></a></li><li><a href="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Produzieren Rüstungsfirmen bald auf Kölner Ford-Gelände?</span></a></li><li><a href="https://www.tagesschau.de/video/video-1706548.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Schneemassen und Starkregen führen zu Reisechaos in den USA</span></a></li><li><a href="https://taz.de/Tourismus-in-Nahost/!6239335/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Tourismus in Nahost: „Wir brauchen die Mitarbeiter aus dem Westjordanland“</span></a></li><li><a href="https://taz.de/Kinder-in-Kriegs--und-Krisengebieten/!6235369/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Kinder in Kriegs- und Krisengebieten: Trotz allem</span></a></li><li><a href="https://www.faz.net/aktuell/sport/handball-wm/handball-wm-2027-mathis-haeseler-fehlt-deutschland-nach-verletzung-accg-201804366.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Handball-Heimturnier: Verletzung sorgt für WM-Aus von Nationalspieler Häseler</span></a></li><li><a href="https://www.welt.de/politik/deutschland/article6b2ce8e9a11b8fcd31847d4c/nrw-innenminister-diejenigen-die-von-cdu-pur-geplaudert-haben-sind-die-ersten-die-das-maul-aufreissen-ruegt-reul.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Diejenigen, die von ‚CDU pur‘ geplaudert haben, sind die ersten, die das Maul aufreißen“, rügt Reul</span></a></li><li><a href="https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Hisbollah kündigt Protestpause über Weihnachten an</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b2d04c45a25007e0a36a411/krise-der-cdu-man-muss-ausloten-ob-es-bei-der-vision-fuer-deutschland-schnittstellen-mit-der-afd-gibt.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Man muss ausloten, ob es bei der Vision für Deutschland Schnittstellen mit der AfD gibt“</span></a></li><li><a href="https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/maler-cesar-klein-seine-kunst-hat-den-sound-ihrer-zeit-201790210.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Maler Cesar Klein: Seine Kunst hat den Sound ihrer Zeit</span></a></li><li><a href="https://taz.de/Vierjaehrige-im-Grenzverfahren/!6240941/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Vierjährige im Grenzverfahren: UN zwingt Deutschland zur Einhaltung der Kinderrechte</span></a></li><li><a href="https://www.zeit.de/news/2026-12/24/feuerwehr-bringt-lagerhallenbrand-unter-kontrolle" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Brände: Feuerwehr bringt Lagerhallenbrand unter Kontrolle</span></a></li><li><a href="https://www.deutschlandfunk.de/kirchen-rufen-zu-zuversicht-und-naechstenliebe-auf-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Weihnachten - Kirchen rufen zu Zuversicht und Nächstenliebe auf</span></a></li><li><a href="https://www.deutschlandfunk.de/nach-medienberichten-ueber-vorbestraften-afd-bueroleiter-richterbund-fordert-erklaerung-von-justizmi-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Sachsen-Anhalt - Nach Medienberichten über vorbestraften AfD-Büroleiter - Richterbund fordert Erklärung von Justizminister</span></a></li><li><a href="https://www.deutschlandfunk.de/spacex-bestaetigt-erstmals-haben-satellitennetzwerk-starlink-fuer-die-ukraine-eingeschraenkt-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">&quot;Unerlaubte Nutzung&quot; - SpaceX bestätigt erstmals: Haben Satellitennetzwerk Starlink für die Ukraine eingeschränkt</span></a></li><li><a href="https://www.deutschlandfunk.de/chilenische-staatsanwaltschaft-ermittelt-nach-schwerer-umweltverschmutzung-gegen-betreiber-von-kupfe-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bergbaukonzern - Chilenische Staatsanwaltschaft ermittelt nach schwerer Umweltverschmutzung gegen Betreiber von Kupfermine</span></a></li><li><a href="https://www.deutschlandfunk.de/europaabgeordneter-gahler-fordert-zusammenarbeit-mit-den-usa-nach-exportbeschraenkungen-fuer-compute-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Beziehungen zu China - Europaabgeordneter Gahler fordert Zusammenarbeit mit den USA nach Exportbeschränkungen für Computerchips</span></a></li><li><a href="https://www.deutschlandfunk.de/praesidentin-von-katholischem-laiengremium-warnt-vor-anbiederung-an-rechten-zeitgeist-kritik-an-jd-v-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Religion - Präsidentin von katholischem Laiengremium warnt vor Anbiederung an rechten Zeitgeist - Kritik an JD Vance</span></a></li><li><a href="https://www.deutschlandfunk.de/supermond-war-vor-allem-im-norden-deutschlands-zu-sehen-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Himmelsereignis - Supermond war vor allem im Norden Deutschlands zu sehen</span></a></li><li><a href="https://www.deutschlandfunk.de/mehr-angriffe-auf-beschaeftigte-im-bahnverkehr-als-im-vorjahreszeitraum-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Zahlen der Bundespolizei - Mehr Angriffe auf Beschäftigte im Bahnverkehr als im Vorjahreszeitraum</span></a></li><li><a href="https://www.deutschlandfunk.de/asyl-klagen-dauer-der-verfahren-nimmt-wieder-zu-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bundesinnenministerium - Asyl-Klagen: Dauer der Verfahren nimmt wieder zu</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 24.12.2026 um 13:37 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
