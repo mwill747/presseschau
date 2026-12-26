@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau — 26.12.2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F6F7F9;--surface:#FFFFFF;--ink:#161B22;--ink-soft:#4B5563;
+  --ink-faint:#7A8592;--line:#DDE2E8;--line-soft:#E9EDF1;--accent:#125C6E;
+  --bar-bg:#E4E9EE;--warn:#9A6109;--warn-bg:#F7EEDC;--ok:#2F6B45;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+    --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+    --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#101418;--surface:#171C22;--ink:#E8ECF1;--ink-soft:#AAB4C0;
+  --ink-faint:#7C8794;--line:#2A323B;--line-soft:#222931;--accent:#63BACC;
+  --bar-bg:#252D36;--warn:#D9A441;--warn-bg:#33280F;--ok:#79C295;
+}
+*{box-sizing:border-box;}
+body{background:var(--ground);color:var(--ink);margin:0;padding:0 20px 80px;
+ font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:16.5px;line-height:1.6;}
+.wrap{max-width:840px;margin:0 auto;}
+header{padding:48px 0 20px;border-bottom:2px solid var(--ink);margin-bottom:12px;}
+.datum{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;
+ text-transform:uppercase;color:var(--accent);margin:0 0 14px;}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:clamp(2rem,5.5vw,2.9rem);line-height:1.05;margin:0 0 12px;
+ letter-spacing:-.015em;}
+.unterzeile{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;
+ color:var(--ink-soft);margin:0;max-width:60ch;}
+.methode{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ color:var(--ink-faint);padding-top:12px;margin:0 0 44px;}
+section{margin-bottom:52px;}
+h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.55rem;
+ margin:0 0 4px;}
+.hinweis{font-size:.92rem;color:var(--ink-faint);margin:0 0 24px;
+ padding-bottom:12px;border-bottom:1px solid var(--line);max-width:64ch;}
+.thema{background:var(--surface);border:1px solid var(--line);
+ padding:22px 24px;margin-bottom:14px;}
+.kopf{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;}
+.nr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-faint);
+ padding-top:6px;}
+.thema h3{font-family:"Newsreader",Georgia,serif;font-weight:600;
+ font-size:1.3rem;line-height:1.22;margin:0;flex:1;text-wrap:balance;}
+.zaehler{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
+ min-width:92px;padding-top:4px;}
+.zaehler b{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;
+ font-weight:500;color:var(--accent);line-height:1;
+ font-variant-numeric:tabular-nums;}
+.zaehler span{font-family:"IBM Plex Mono",monospace;font-size:9.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.balken{width:92px;height:4px;background:var(--bar-bg);}
+.balken i{display:block;height:100%;background:var(--accent);}
+ul.belege,ul.einzeln{list-style:none;margin:0;padding:14px 0 0;
+ border-top:1px solid var(--line-soft);display:flex;flex-direction:column;}
+ul.einzeln{border-top:none;padding-top:0;}
+ul.belege li,ul.einzeln li{border-bottom:1px solid var(--line-soft);}
+ul.belege li:last-child,ul.einzeln li:last-child{border-bottom:none;}
+ul.belege a,ul.einzeln a{display:grid;grid-template-columns:125px 1fr;gap:14px;
+ padding:9px 0;text-decoration:none;color:var(--ink-soft);
+ transition:color .12s;}
+ul.belege a:hover,ul.einzeln a:hover{color:var(--accent);}
+ul.belege a:focus-visible,ul.einzeln a:focus-visible{outline:2px solid var(--accent);
+ outline-offset:2px;}
+.medium{font-family:"IBM Plex Mono",monospace;font-size:11px;
+ letter-spacing:.04em;color:var(--ink-faint);padding-top:3px;}
+.schlagzeile{font-size:.95rem;}
+.spalten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+ gap:14px;}
+.spalte{background:var(--surface);border:1px solid var(--line);padding:16px 18px;}
+.spalte h4{font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+ letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+ margin:0 0 10px;font-weight:500;}
+.spalte ol{margin:0;padding-left:18px;font-size:.9rem;}
+.spalte li{margin-bottom:8px;}
+.spalte li:last-child{margin:0;}
+.spalte a{color:var(--ink-soft);text-decoration:none;}
+.spalte a:hover{color:var(--accent);}
+.fehlt{color:var(--ink-faint);list-style:none;margin-left:-18px;}
+.warnung{background:var(--warn-bg);border-left:3px solid var(--warn);
+ padding:16px 20px;font-size:.92rem;}
+.warnung p{margin:0 0 8px;}
+.warnung ul{margin:0;padding-left:20px;}
+.ok{font-size:.92rem;color:var(--ok);margin:0;}
+.leer{color:var(--ink-soft);}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:.83rem;
+ color:var(--ink-faint);max-width:66ch;}
+@media (max-width:520px){
+  ul.belege a,ul.einzeln a{grid-template-columns:1fr;gap:2px;}
+  .medium{padding-top:0;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="datum">Saturday, 26. December 2026 &middot; 12:47 Uhr</p>
+  <h1>Presseschau</h1>
+  <p class="unterzeile">Sortiert danach, wie viele Redaktionen dasselbe Thema führen.</p>
+</header>
+<p class="methode">245 Meldungen aus 9 Quellen &middot; Zeitfenster 26 Stunden</p>
+
+<section>
+  <h2>Was mehrere bringen</h2>
+  <p class="hinweis">Der Balken zeigt die Zahl der Redaktionen. Darunter jede Schlagzeile einzeln — so siehst du, wie unterschiedlich dieselbe Meldung betitelt wird.</p>
+  
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">01</span>
+          <h3>Brandenburg: Mann in Therme angeschossen und schwer verletzt</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/schuesse-bad-saarow-therme-brandenburg-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Brandenburg: Mann in Therme angeschossen und schwer verletzt</span></a></li><li><a href="https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt</span></a></li><li><a href="https://www.welt.de/vermischtes/video6b2f908ca11b8fcd31849620/bad-saarow-unbekannte-schiessen-in-wellnessanlage-auf-gast-moegliche-taeter-fluechten-in-bademaenteln.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Unbekannte schießen in Wellnessanlage auf Gast – mögliche Täter flüchten in Bademänteln</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/kriminalitaet/bad-saarow-mann-durch-schuesse-in-therme-schwer-verletzt-accg-201806086.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Brandenburg: Mann durch Schüsse in Therme schwer verletzt</span></a></li><li><a href="https://www.spiegel.de/panorama/justiz/bad-saarow-schuesse-in-therme-unbekannte-fluechten-in-bademaenteln-a-c85ac604-2344-42f1-b5d9-c1d28b51d04a#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Bad Saarow: Schüsse in Therme – Unbekannte flüchten in Bademänteln</span></a></li><li><a href="https://www.welt.de/vermischtes/kriminalitaet/article6b2f82a1a11b8fcd3184950a/bad-saarow-unbekannte-schiessen-in-wellnessanlage-auf-gast-moegliche-taeter-fluechten-in-bademaenteln.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Unbekannte schießen in Wellnessanlage auf Gast – mögliche Täter flüchten in Bademänteln</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">02</span>
+          <h3>Vatikan - Papst Leo XIV. spendet Weihnachtssegen</h3>
+          <div class="zaehler">
+            <b>5</b>
+            <div class="balken"><i style="width:100%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/papst-leo-xiv-spendet-weihnachtssegen-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Vatikan - Papst Leo XIV. spendet Weihnachtssegen</span></a></li><li><a href="https://www.tagesschau.de/tagesschau_20_uhr/video-1706880.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Papst Leo XIV. hält seine Weihnachtsbotschaft und spendet den Segen &quot;Urbi et Orbi&quot;</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden</span></a></li><li><a href="https://taz.de/Weihnachtsbotschaft-des-Papstes/!6240955/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Weihnachtsbotschaft des Papstes: Leo XIV. appelliert an Menschlichkeit und warnt vor KI</span></a></li><li><a href="https://www.faz.net/video/papst-leo-xiv-spendet-weihnachtssegen-201805362.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">VATIKAN : Papst Leo XIV. spendet Weihnachtssegen</span></a></li><li><a href="https://www.zdfheute.de/panorama/papst-leo-weihnachtspredigt-ki-gefahren-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Papst Leo XIV. prangert Leid von Kindern in Kriegen an</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">03</span>
+          <h3>Finnland meldet Luftraumverletzung durch Russland</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:80%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/video/video-1706962.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Finnland meldet Luftraumverletzung durch Russland</span></a></li><li><a href="https://www.welt.de/politik/ausland/video6b2f851da11b8fcd31849543/finnland-luftraumverletzung-durch-russland-das-ist-eine-klare-provokation.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Luftraumverletzung durch Russland – „Das ist eine klare Provokation“</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Finnland meldet Luftraumverletzung durch Russland</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Finnland: Weitere Luftraumverletzung nach Raketenabschuss</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ukraine/russischer-marschflugkoerper-ueber-finnland-war-es-ein-gezielter-angriff-accg-201805484.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Finnland: Ist der Marschflugkörper eine weitere Eskalation in Russlands hybridem Krieg?</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">04</span>
+          <h3>Starke Schneefälle und Lawinengefahr in Österreich</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:80%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/video/video-1706968.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Starke Schneefälle und Lawinengefahr in Österreich</span></a></li><li><a href="https://www.deutschlandfunk.de/starke-schneefaelle-schneiden-orte-in-tirol-von-aussenwelt-ab-104.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Winter - Starke Schneefälle schneiden Orte in Tirol von Außenwelt ab</span></a></li><li><a href="https://www.welt.de/vermischtes/video6b2f87dea11b8fcd3184956d/salzburger-land-extreme-schneefaelle-in-oesterreich-mehrere-skifahrer-von-lawinen-mitgerissen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Extreme Schneefälle in Österreich – mehrere Skifahrer von Lawinen mitgerissen</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte</span></a></li><li><a href="https://www.faz.net/aktuell/gesellschaft/oesterreich-gesperrte-strassen-und-grosse-lawinengefahr-nach-heftigem-schneefall-accg-201805653.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Österreich: Gesperrte Straßen und große Lawinengefahr nach heftigem Schneefall</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">05</span>
+          <h3>Krieg gegen die Ukraine: Russland attackiert ukrainische Energie-Infrastruktur</h3>
+          <div class="zaehler">
+            <b>4</b>
+            <div class="balken"><i style="width:80%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Krieg gegen die Ukraine: Russland attackiert ukrainische Energie-Infrastruktur</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Russland greift Kiew nach Weihnachtswaffenruhe an</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelles zum Krieg in der Ukraine</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an</span></a></li><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-angriffe-russland-li.3597521" target="_blank" rel="noopener"><span class="medium">Süddeutsche</span><span class="schlagzeile">Krieg in der Ukraine: Nach Ende der Waffenruhe: Russische Luftangriffe auf die Ukraine, Kiew meldet Opfer</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">06</span>
+          <h3>US-Kriegsschiff zwölf Kilometer vor Kubas Küste gesichtet</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:60%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/politik/ausland/video6b2f9f43e3d762664c61f87f/sorge-vor-militaerschlag-us-kriegsschiff-zwoelf-kilometer-vor-kubas-kueste-gesichtet.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">US-Kriegsschiff zwölf Kilometer vor Kubas Küste gesichtet</span></a></li><li><a href="https://www.welt.de/politik/ausland/article6b2f7f40c540f627b5537e70/schwimmender-stuetzpunkt-us-kriegsschiff-vor-kuba-gesichtet-sorge-vor-militaerschlag-waechst.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">US-Kriegsschiff vor Kuba gesichtet – Sorge vor Militärschlag wächst</span></a></li><li><a href="https://www.spiegel.de/ausland/kuba-und-usa-im-konflikt-touristen-sichten-us-kriegsschiff-vor-inselstaat-a-c6206d16-99d7-4de9-9936-f830d27f3fda#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Kuba und USA im Konflikt: Touristen sichten US-Kriegsschiff vor Inselstaat</span></a></li><li><a href="https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-kriegsschiff-vor-kuba-gesichtet-sorge-vor-militaerschlag-waechst-faz-19444916.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">USA unter Trump: US-Kriegsschiff vor Kuba gesichtet – Sorge vor Militärschlag wächst</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">07</span>
+          <h3>Zahl der Ebola-Toten im Kongo steigt auf mehr als 7000</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:60%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/video/video-1706964.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Zahl der Ebola-Toten im Kongo steigt auf mehr als 7000</span></a></li><li><a href="https://www.deutschlandfunk.de/zahl-der-ebola-toten-im-kongo-steigt-auf-mehr-als-7000-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Viruskrankheit - Zahl der Ebola-Toten im Kongo steigt auf mehr als 7000</span></a></li><li><a href="https://www.zeit.de/gesundheit/2026-12/ebola-ausbruch-kongo-demokratische-republik-nord-kivu-todesopfer-sterblichkeitsrate-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Ebola-Epidemie: Zahl der Ebola-Toten in der DR Kongo steigt auf mehr als 7.000</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">08</span>
+          <h3>Tschad - Terror-Miliz Boko Haram greift Armee-Patrouille an - 56 getötete Soldaten</h3>
+          <div class="zaehler">
+            <b>3</b>
+            <div class="balken"><i style="width:60%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/terror-miliz-boko-haram-greift-armee-patrouille-an-56-getoetete-soldaten-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Tschad - Terror-Miliz Boko Haram greift Armee-Patrouille an - 56 getötete Soldaten</span></a></li><li><a href="https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Viele Tote bei Gefechten mit Boko Haram im Tschad</span></a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/islamisten-miliz-boko-haram-toetet-56-soldaten-im-tschad-accg-201805947.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Tschad: 56 Soldaten bei Angriff von Islamisten-Miliz Boko Haram getötet</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">09</span>
+          <h3>Wildberger - Digitalminister: Bei KI nicht von China und den USA abhängen lassen - Handwerk ist sichere Berufswahl</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/digitalminister-bei-ki-nicht-von-china-und-den-usa-abhaengen-lassen-handwerk-ist-sichere-berufswahl-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Wildberger - Digitalminister: Bei KI nicht von China und den USA abhängen lassen - Handwerk ist sichere Berufswahl</span></a></li><li><a href="https://www.deutschlandfunk.de/koenig-charles-warnt-vor-folgen-von-kuenstliches-intelligenz-auf-menschlichkeit-106.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Vereinigtes Königreich - König Charles warnt vor Folgen von künstliches Intelligenz auf Menschlichkeit</span></a></li><li><a href="https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">10</span>
+          <h3>Irankrieg: Irakische Miliz reklamiert Angriff auf US-Basis in Kuwait für sich</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.zeit.de/politik/ausland/2026-12/kataib-hisbollah-drohnenangriff-kuwait-irak-usa-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Irankrieg: Irakische Miliz reklamiert Angriff auf US-Basis in Kuwait für sich</span></a></li><li><a href="https://www.deutschlandfunk.de/kuwait-macht-irakische-milizen-fuer-luftangriffe-verantwortlich-102.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">&quot;Verstoß gegen Völkerrecht&quot; - Kuwait macht irakische Milizen für Luftangriffe verantwortlich</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">11</span>
+          <h3>Provinz Esmeraldas - 17 Tote in Ecuador nach Erdrutschen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/17-tote-in-ecuador-nach-erdrutschen-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Provinz Esmeraldas - 17 Tote in Ecuador nach Erdrutschen</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">12</span>
+          <h3>Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens eine Tote</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-eine-tote-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens eine Tote</span></a></li><li><a href="https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">13</span>
+          <h3>Naher Osten - Eisenkot kündigt regelmäßige Treffen mit Netanjahu an</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/eisenkot-kuendigt-regelmaessige-treffen-mit-netanjahu-an-108.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Naher Osten - Eisenkot kündigt regelmäßige Treffen mit Netanjahu an</span></a></li><li><a href="https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Eisenkot kündigt regelmäßige Treffen mit Netanjahu an</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">14</span>
+          <h3>Bericht der Funke Medien - DIHK warnt vor Vergesellschaftung von größeren Wohnungsbeständen</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.deutschlandfunk.de/dihk-warnt-vor-vergesellschaftung-von-groesseren-wohnungsbestaenden-100.html" target="_blank" rel="noopener"><span class="medium">Deutschlandfunk</span><span class="schlagzeile">Bericht der Funke Medien - DIHK warnt vor Vergesellschaftung von größeren Wohnungsbeständen</span></a></li><li><a href="https://www.welt.de/wirtschaft/video6b2f6ae9a11b8fcd318493a0/hilft-nicht-gegen-wohnungsnot-dihk-warnt-vor-folgen-einer-vergesellschaftung-von-wohnungsbestaenden.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">DIHK warnt vor Folgen einer Vergesellschaftung von Wohnungsbeständen</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">15</span>
+          <h3>Basketball in NBA: „Wie im eigenen Garten“: LeBron James gewinnt Vater-Sohn-Duell</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/aktuell/sport/mehr-sport/lebron-james-gegen-bronny-james-erstes-vater-sohn-duell-in-nba-accg-201806099.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Basketball in NBA: „Wie im eigenen Garten“: LeBron James gewinnt Vater-Sohn-Duell</span></a></li><li><a href="https://www.spiegel.de/sport/basketball/nba-lebron-james-gewinnt-erstes-vater-sohn-duell-mit-bronny-james-a-8d756992-1443-4dbd-81de-59be668b51e5#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">NBA: LeBron James gewinnt erstes Vater-Sohn-Duell mit Bronny James</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">16</span>
+          <h3>Wochenlang im Transitbereich ausgeharrt – Mutter und Tochter erneut für Rückflug nach Syrien gebucht</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/vermischtes/article6b2f8e595a25007e0a36bc43/flughafen-muenchen-wochenlang-im-transitbereich-ausgeharrt-mutter-und-tochter-erneut-fuer-rueckflug-nach-syrien-gebucht.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Wochenlang im Transitbereich ausgeharrt – Mutter und Tochter erneut für Rückflug nach Syrien gebucht</span></a></li><li><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/flughafen-muenchen-syrien-transit-abschiebung-syrian-airlines-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Asyl: Abschiebung von Mutter und Tochter nach Syrien vermutlich gestartet</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">17</span>
+          <h3>„Ganz besonderer Charme“ – Nordkoreas Machthaber Kim eröffnet mit Tochter Skiresort</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.welt.de/wirtschaft/article6b2f6a965a25007e0a36b9b8/an-der-grenze-zu-china-ganz-besonderer-charme-nordkoreas-machthaber-kim-eroeffnet-mit-tochter-skiresort.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Ganz besonderer Charme“ – Nordkoreas Machthaber Kim eröffnet mit Tochter Skiresort</span></a></li><li><a href="https://www.spiegel.de/ausland/nordkorea-kim-jong-un-zeigt-sich-mit-seiner-tochter-in-skiresort-a-5d4ad4a4-8a86-493c-a52d-df47d67acc43#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Nordkorea: Kim Jong Un zeigt sich mit seiner Tochter in Skiresort</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">18</span>
+          <h3>Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.spiegel.de/politik/deutschland/andrij-melnyk-nennt-afd-fuenfte-kolonne-wladimir-putins-in-deutschland-a-1b985ee3-70ae-4371-8bab-6fadd2eb5ee3#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland</span></a></li><li><a href="https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-melnyk-nennt-afd-fuenfte-kolonne-putins-in-deutschland-faz-110093143.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Deutschland Liveblog: Melnyk nennt AfD „fünfte Kolonne“ Putins in Deutschland</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">19</span>
+          <h3>Weihnachtsansprache des Bundespräsidenten Steinmeier</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.tagesschau.de/video/video-1706892.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Weihnachtsansprache des Bundespräsidenten Steinmeier</span></a></li><li><a href="https://taz.de/Bundespraesident-kurz-vor-seinem-Abgang/!6235334/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Bundespräsident kurz vor seinem Abgang: Hoffnung! Nie mehr eine Weihnachtsrede von Steinmeier</span></a></li></ul>
+      </article>
+
+      <article class="thema">
+        <div class="kopf">
+          <span class="nr">20</span>
+          <h3>BERLIN : Steinmeier preist Stärke der Demokratie</h3>
+          <div class="zaehler">
+            <b>2</b>
+            <div class="balken"><i style="width:40%"></i></div>
+            <span>Medien</span>
+          </div>
+        </div>
+        <ul class="belege"><li><a href="https://www.faz.net/video/steinmeier-preist-staerke-der-demokratie-201805361.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">BERLIN : Steinmeier preist Stärke der Demokratie</span></a></li><li><a href="https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Steinmeiers Weihnachtsansprache: &quot;Unsere Demokratie ist stärker, als manche glauben&quot;</span></a></li></ul>
+      </article>
+</section>
+
+<section>
+  <h2>Die Aufmacher je Medium</h2>
+  <p class="hinweis">Die jeweils ersten drei Meldungen aus jedem Feed, unabhängig vom Ranking oben.</p>
+  <div class="spalten"><div class="spalte"><h4>tagesschau</h4><ol><li><a href="https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html" target="_blank" rel="noopener">Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba</a></li><li><a href="https://www.tagesschau.de/video/video-1706962.html" target="_blank" rel="noopener">Finnland meldet Luftraumverletzung durch Russland</a></li><li><a href="https://www.tagesschau.de/video/video-1706964.html" target="_blank" rel="noopener">Zahl der Ebola-Toten im Kongo steigt auf mehr als 7000</a></li></ol></div><div class="spalte"><h4>ZDFheute</h4><ol><li><a href="https://www.zdfheute.de/wissen/lebenserwartung-geburtenrate-deutschland-kreis-demografie-check-100.html" target="_blank" rel="noopener">Geburten bis Lebenserwartung: Ihr Kreis im Demografie-Check</a></li><li><a href="https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html" target="_blank" rel="noopener">Russland greift Kiew nach Weihnachtswaffenruhe an</a></li><li><a href="https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html" target="_blank" rel="noopener">Finnland: Weitere Luftraumverletzung nach Raketenabschuss</a></li></ol></div><div class="spalte"><h4>Deutschlandfunk</h4><ol><li><a href="https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-eine-tote-100.html" target="_blank" rel="noopener">Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens eine Tote</a></li><li><a href="https://www.deutschlandfunk.de/zahl-der-ebola-toten-im-kongo-steigt-auf-mehr-als-7000-100.html" target="_blank" rel="noopener">Viruskrankheit - Zahl der Ebola-Toten im Kongo steigt auf mehr als 7000</a></li><li><a href="https://www.deutschlandfunk.de/direktorin-des-juedischen-museums-in-frankfurt-kritisiert-fehlenden-einsatz-der-zivilgesellschaft-100.html" target="_blank" rel="noopener">Antisemitismus - Direktorin des Jüdischen Museums in Frankfurt kritisiert fehlenden Einsatz der Zivilgesellschaft</a></li></ol></div><div class="spalte"><h4>Spiegel</h4><ol><li><a href="https://www.spiegel.de/mobilitaet/bus-bahn/oepnv-so-gut-sind-sie-mit-bus-und-bahn-angebunden-interaktive-karte-a-c224a659-179f-48d5-8b9c-be292f00705a#ref=rss" target="_blank" rel="noopener">ÖPNV: So gut sind Sie mit Bus und Bahn angebunden – interaktive Karte</a></li><li><a href="https://www.spiegel.de/ausland/kuba-und-usa-im-konflikt-touristen-sichten-us-kriegsschiff-vor-inselstaat-a-c6206d16-99d7-4de9-9936-f830d27f3fda#ref=rss" target="_blank" rel="noopener">Kuba und USA im Konflikt: Touristen sichten US-Kriegsschiff vor Inselstaat</a></li><li><a href="https://www.spiegel.de/politik/deutschland/andrij-melnyk-nennt-afd-fuenfte-kolonne-wladimir-putins-in-deutschland-a-1b985ee3-70ae-4371-8bab-6fadd2eb5ee3#ref=rss" target="_blank" rel="noopener">Andrij Melnyk nennt AfD »fünfte Kolonne« Wladimir Putins in Deutschland</a></li></ol></div><div class="spalte"><h4>Zeit Online</h4><ol><li><a href="https://www.zeit.de/news/2026-12/25/kurz-nach-waffenruhe-ende-explosionen-in-kiew-gemeldet" target="_blank" rel="noopener">Ukraine-Krieg: Nach Weihnachtspause schießt Russland wieder mit Raketen</a></li><li><a href="https://www.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte" target="_blank" rel="noopener">Geiseltalsee: Auto von Familie landet im See – zwei Tote</a></li><li><a href="https://www.zeit.de/news/2026-12/26/bis-zu-12-grad-aber-wenig-sonne-in-berlin-und-brandenburg" target="_blank" rel="noopener">Wetterausblick: Kein Wellness-Wetter: Vor Jahreswechsel ist es nass und kühl</a></li></ol></div><div class="spalte"><h4>Süddeutsche</h4><ol><li><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-angriffe-russland-li.3597521" target="_blank" rel="noopener">Krieg in der Ukraine: Nach Ende der Waffenruhe: Russische Luftangriffe auf die Ukraine, Kiew meldet Opfer</a></li><li><a href="https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203" target="_blank" rel="noopener">Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen</a></li></ol></div><div class="spalte"><h4>FAZ</h4><ol><li><a href="https://www.faz.net/aktuell/finanzen/altersvorsorgedepot-die-besten-angebote-im-vergleich-accg-201797507.html" target="_blank" rel="noopener">Das Depot startet: Die besten Angebote für die Altersvorsorge</a></li><li><a href="https://www.faz.net/aktuell/politik/ausland/ukraine-krieg-immer-mehr-suedostasiaten-kaempfen-in-russlands-armee-accg-201783225.html" target="_blank" rel="noopener">Putins Zwangsrekruten: „Wir sind die Ersten, die in den Kampf geschickt werden“</a></li><li><a href="https://www.faz.net/aktuell/finanzen/ki-assistenten-im-test-was-koennen-muse-dots-und-instinct-wirklich-accg-201762806.html" target="_blank" rel="noopener">Muse, Dots und Co.: Wie gut funktioniert ein persönlicher KI-Assistent?</a></li></ol></div><div class="spalte"><h4>Welt</h4><ol><li><a href="https://www.welt.de/politik/deutschland/video6b2fa34e5a25007e0a36bdbf/bundespraesident-steinmeiers-letzte-weihnachtsansprache-zehn-jahre-ohne-ruck.html" target="_blank" rel="noopener">Steinmeiers letzte Weihnachtsansprache – Zehn Jahre ohne Ruck</a></li><li><a href="https://www.welt.de/sport/fussball/article6b21ab01f68742fe093f0f54/icke-haessler-ist-jetzt-kneipenwirt-ein-ueberraschungsgast-ruehrt-den-weltmeister.html" target="_blank" rel="noopener">Tränen bei „Icke“ Häßler – Ein Überraschungsgast rührte den Weltmeister</a></li><li><a href="https://www.welt.de/sport/video6b2f9f06a11b8fcd31849719/kimi-antonelli-was-schumacher-geleistet-hat-war-magisch.html" target="_blank" rel="noopener">„Was Schumacher geleistet hat, war magisch“</a></li></ol></div><div class="spalte"><h4>taz</h4><ol><li><a href="https://taz.de/Krankenhausreform-trifft-Inselklinik/!6236246/" target="_blank" rel="noopener">Krankenhausreform trifft Inselklinik: Eine Insel, eine Klinik, keine Notaufnahme?</a></li><li><a href="https://taz.de/Jahresrueckblick-auf-taz-Recherchen/!6239169/" target="_blank" rel="noopener">Jahresrückblick auf taz-Recherchen: Was wurde aus …?</a></li><li><a href="https://taz.de/Deutsche-Migrationspolitik/!6240966/" target="_blank" rel="noopener">Deutsche Migrationspolitik: Vierjährige trotz UN-Verbot nach Syrien zurückgeschoben</a></li></ol></div></div>
+</section>
+
+<section>
+  <h2>Nur bei einem Haus</h2>
+  <p class="hinweis">Meldungen, die heute sonst niemand führt.</p>
+  <ul class="einzeln"><li><a href="https://3d.zdf.de/nachrichten-studio-design/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Entdecken Sie das ZDF-Nachrichtenstudio</span></a></li><li><a href="https://presseportal.zdf.de/pressemitteilungen/" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Aktuelle Pressemitteilungen des ZDF</span></a></li><li><a href="https://www.welt.de/politik/deutschland/video6b2fa34e5a25007e0a36bdbf/bundespraesident-steinmeiers-letzte-weihnachtsansprache-zehn-jahre-ohne-ruck.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Steinmeiers letzte Weihnachtsansprache – Zehn Jahre ohne Ruck</span></a></li><li><a href="https://www.tagesschau.de/video/video-1706966.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Zahl der Toten nach Überschwemmungen in Ecuador steigt auf 17</span></a></li><li><a href="https://www.faz.net/aktuell/rhein-main/kultur/dinosaurier-als-haustiere-warum-ki-videos-gerade-das-internet-erobern-accg-201766661.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Internettrend: Die Dinos sind unter uns</span></a></li><li><a href="https://www.zeit.de/news/2026-12/25/kurz-nach-waffenruhe-ende-explosionen-in-kiew-gemeldet" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Ukraine-Krieg: Nach Weihnachtspause schießt Russland wieder mit Raketen</span></a></li><li><a href="https://www.welt.de/sport/fussball/article6b21ab01f68742fe093f0f54/icke-haessler-ist-jetzt-kneipenwirt-ein-ueberraschungsgast-ruehrt-den-weltmeister.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Tränen bei „Icke“ Häßler – Ein Überraschungsgast rührte den Weltmeister</span></a></li><li><a href="https://www.welt.de/sport/video6b2f9f06a11b8fcd31849719/kimi-antonelli-was-schumacher-geleistet-hat-war-magisch.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Was Schumacher geleistet hat, war magisch“</span></a></li><li><a href="https://www.tagesschau.de/tagesschau/ts-82780.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">tagesschau</span></a></li><li><a href="https://www.spiegel.de/netzwelt/charlie-the-unicorn-zynisches-einhorn-sendet-botschaft-an-junge-trans-menschen-a-0941ac91-c7b8-4118-a91b-05a9f39395c5#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">Charlie the Unicorn: Zynisches Einhorn sendet Botschaft an junge trans Menschen</span></a></li><li><a href="https://www.welt.de/politik/ausland/plus6b2be3e9e9cfd9da2668f42b/ukraine-schlacht-die-ueber-den-ausgang-des-krieges-entscheidet-nun-beginnt-die-neue-phase-an-der-front.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">„Schlacht, die über den Ausgang des Krieges entscheidet“ – Nun beginnt die neue Phase an der Front</span></a></li><li><a href="https://www.zeit.de/news/2026-12/25/auto-von-familie-landet-im-see-ein-toter-und-verletzte" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Geiseltalsee: Auto von Familie landet im See – zwei Tote</span></a></li><li><a href="https://www.zeit.de/news/2026-12/26/bis-zu-12-grad-aber-wenig-sonne-in-berlin-und-brandenburg" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Wetterausblick: Kein Wellness-Wetter: Vor Jahreswechsel ist es nass und kühl</span></a></li><li><a href="https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html" target="_blank" rel="noopener"><span class="medium">tagesschau</span><span class="schlagzeile">Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba</span></a></li><li><a href="https://www.faz.net/aktuell/besser-leben/essen/warum-guenther-jauchs-weine-keine-sympathietraeger-sind-aber-trotzdem-grandios-accg-201725783.html" target="_blank" rel="noopener"><span class="medium">FAZ</span><span class="schlagzeile">Reife Leistung: Warum die Weine von Günther Jauch keine Sympathieträger sind – aber trotzdem grandios</span></a></li><li><a href="https://www.zeit.de/news/2026-12/26/spd-und-linke-kritik-an-rueckweisung-von-mutter-und-tochter" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Flughafen München: SPD- und Linke-Kritik an Rückweisung von Mutter und Tochter</span></a></li><li><a href="https://www.zeit.de/news/2026-12/26/interne-loesung-herdling-wird-neuer-waldhof-trainer" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">3. Fußball-Liga: Interne Lösung: Herdling wird neuer Waldhof-Trainer</span></a></li><li><a href="https://www.zeit.de/news/2026-12/26/fussfessel-schlaegt-alarm-polizei-ueberprueft-gefaehrderin" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Terrorgefahr: Islamistischer Gefährder in Berlin wieder frei</span></a></li><li><a href="https://www.zeit.de/news/2026-12/26/mutter-und-tochter-sollten-nach-syrien-zurueckgebracht-werden" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Flughafen München: Mutter und Tochter haben vermutlich Deutschland verlassen</span></a></li><li><a href="https://taz.de/Letzter-Wien-Tatort-Fellner-und-Eisner/!6235419/" target="_blank" rel="noopener"><span class="medium">taz</span><span class="schlagzeile">Letzter Wien-„Tatort“ Fellner und Eisner: Sag zum Abschied gerne Servus</span></a></li><li><a href="https://www.welt.de/vermischtes/article6b2f948fa11b8fcd31849658/berlin-besetzte-rigaer-strasse-94-eigentuemer-laesst-in-24-von-30-wohnungen-den-strom-abstellen.html" target="_blank" rel="noopener"><span class="medium">Welt</span><span class="schlagzeile">Besetzte Rigaer Straße 94 – Eigentümer lässt in 24 von 30 Wohnungen den Strom abstellen</span></a></li><li><a href="https://www.zeit.de/arbeit/2026-12/karsten-wildberger-digitalminister-cdu-ki-arbeitsmarkt-gxe" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Karsten Wildberger: Bundesdigitalminister rät jungen Menschen zu handwerklichen Berufen</span></a></li><li><a href="https://www.spiegel.de/mobilitaet/bus-bahn/oepnv-so-gut-sind-sie-mit-bus-und-bahn-angebunden-interaktive-karte-a-c224a659-179f-48d5-8b9c-be292f00705a#ref=rss" target="_blank" rel="noopener"><span class="medium">Spiegel</span><span class="schlagzeile">ÖPNV: So gut sind Sie mit Bus und Bahn angebunden – interaktive Karte</span></a></li><li><a href="https://www.zeit.de/news/2026-12/26/wartechaos-am-duesseldorfer-flughafen-gepaeckaufgabe-gestoert" target="_blank" rel="noopener"><span class="medium">Zeit Online</span><span class="schlagzeile">Technische Störung: Wartechaos am Düsseldorfer Flughafen - Gepäckaufgabe gestört</span></a></li><li><a href="https://www.zdfheute.de/wissen/lebenserwartung-geburtenrate-deutschland-kreis-demografie-check-100.html" target="_blank" rel="noopener"><span class="medium">ZDFheute</span><span class="schlagzeile">Geburten bis Lebenserwartung: Ihr Kreis im Demografie-Check</span></a></li></ul>
+</section>
+
+<section>
+  <h2>Quellenstatus</h2>
+  <p class="hinweis">Damit du merkst, wenn ein Feed stillschweigend ausfällt.</p>
+  <p class="ok">Alle Quellen haben geantwortet.</p>
+</section>
+
+<footer>
+  Automatisch erzeugt am 26.12.2026 um 12:47 Uhr.
+  Ausgegeben werden ausschließlich Überschriften, Medienname und Link —
+  kein Artikeltext. Zusammengefasst wird nichts.
+</footer>
+
+</div>
+</body>
+</html>
